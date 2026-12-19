@@ -2,6 +2,10 @@
 
 Versioning: the master framework drives the baseline version. Each operational asset carries its own version and declares the master version it is compatible with.
 
+## Unreleased
+
+- **DLF on a page deprecated (2026-12-19):** the one-page summary in `docs/` (EN and IT) had fallen behind the framework text and is no longer maintained. GitHub Pages now shows only a notice that points to this repository; the links in the READMEs are removed. No change to the framework text.
+
 ## DLF v2.4.1 — packaging fix (2026-10-26)
 
 No change to the framework text: all assets keep the versions of v2.4.
