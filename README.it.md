@@ -35,6 +35,7 @@ Il DLF è un **framework di applicazione del lean thinking, non una nuova scuola
 | Muda Checklist | 2.3 | [framework/it/muda-checklist-v2.3.md](framework/it/muda-checklist-v2.3.md) |
 | Sprint Kaizen | 2.2 | [framework/it/sprint-kaizen-v2.2.md](framework/it/sprint-kaizen-v2.2.md) |
 | Workflow Legge Zero | 2.1 | [framework/it/legge-zero-workflow-v2.1.md](framework/it/legge-zero-workflow-v2.1.md) |
+| AI Readiness Assessment (bozza) | 0.1 | [framework/it/ai-readiness-assessment-v0.1.md](framework/it/ai-readiness-assessment-v0.1.md) |
 | Lean Advisor (Claude, IT / EN) | DLF 2.4 | [skills/claude](skills/claude) |
 | Lean Advisor (Gemini Gem, IT / EN) | DLF 2.4 | [skills/gemini](skills/gemini) |
 

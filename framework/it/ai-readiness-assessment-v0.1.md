@@ -1,0 +1,360 @@
+---
+asset: ai-readiness-assessment
+version: 0.1
+status: bozza
+compatible-with: DLF v2.4 · Guida Operativa v1.4
+author: Alessio Setaro
+license: CC BY-NC-ND 4.0
+---
+
+# AI Readiness Assessment — Bozza (v0.1)
+
+Asset operativo del track **AI Adoption** del DLF. Serve a rispondere a due domande su **un processo**:
+
+1. **Quanto è pronto per l'AI?** Non in astratto, ma oggi, in questa organizzazione, con questi dati e queste persone.
+2. **Qual è il modello di applicazione dell'AI più adatto?** Conversazionale, AI in un passo del flusso, agentico;
+   modello di frontiera o locale; fornitore esterno o soluzione costruita in casa. E con quale roadmap ci si arriva.
+
+> **Stato: bozza v0.1.** Il percorso e le scale sono una prima proposta, da provare sul campo prima di diventare
+> stabili. Non c'è ancora un indice composito: la v0.1 produce un **profilo** per dimensione e una decisione
+> motivata (vedi "Perché ancora nessun indice composito").
+
+**Posizione nel framework.** L'asset estende il track AI Adoption (DLF v2.4 Sez 12.4, Guida Operativa v1.4 Sez 6.4)
+e ne applica la regola "process before model". Si mette fra il "processo pulito" (Legge Zero, Assessment DLI, Sprint
+Kaizen) e la scelta di "quale AI metterci". Non sostituisce nessun asset esistente e non cambia valori, pillar, muda né
+la formula del DLI.
+
+**Cosa non è.** Non è una valutazione della maturità AI di un'intera azienda (quella entra solo come uno dei vincoli,
+Step 4), non è una gara fra fornitori e non è un business case finanziario completo. È una lente lean su un processo.
+
+---
+
+## Prerequisiti
+
+| Prerequisito | Perché |
+|---|---|
+| Processo identificato, con unità di flusso e confini (Assessment DLI, Step 0A) | Si valuta un processo, non "l'AI in azienda" |
+| Value Stream Map disponibile, anche grezza (Assessment DLI, Step 2) | Serve sapere dove sta il bottleneck e se è cognitivo |
+| Un DLI di partenza, se c'è | Fa da baseline per misurare il ritorno di valore (Step 7) |
+
+Se manca la mappa del processo, si parte da lì: senza mappa questo assessment produce opinioni, non decisioni.
+
+---
+
+## Il percorso in sintesi
+
+| Step | Domanda | Esito |
+|---|---|---|
+| **0. Legge Zero** | Il processo è stato semplificato? Il bottleneck è cognitivo e ripetibile? | Cancello: se no, prima uno Sprint Kaizen, niente AI |
+| **1. Processo** | Volume, ripetitività, variabilità, eccezioni, costo dell'errore | Idoneità del processo |
+| **2. Dati** | Struttura, qualità, disponibilità, classificazione, dati personali | Vincoli sul tipo di modello e su dove gira |
+| **3. Rischio e autonomia** | Quanto è critico l'output? Serve la validazione umana? Si può fermare la linea? | Livello di autonomia ammesso |
+| **4. Maturità AI dell'organizzazione** | Competenze, governance, strumenti, esperienza | Quanto in alto si può andare oggi |
+| **5. Costo totale** | Quanto costa, in denaro e in persone, costruirlo e tenerlo in vita? | Costo economico e costo umano stimati |
+| **6. Lock-in e sourcing** | AI esterna o modello locale? Fornitore o costruzione in casa? Quanto è reversibile? | Livello di lock-in e contromisure |
+| **7. Ritorno di valore** | Cosa produce di misurabile, anche non economico? Ripaga il costo totale? | Ritorno atteso con baseline e metrica |
+| **8. Impatto del cambiamento** | Chi cambia lavoro, come, con quale fatica? | Livello di impatto e piano per le persone |
+| **9. Modello di applicazione** | Incrocio degli Step 1-8 | Modello raccomandato e alternative scartate, con motivo |
+| **10. Roadmap** | Da dove si parte e cosa sblocca il gradino successivo | Gradini con iniziative, metriche e condizioni di passaggio |
+
+Ogni step si valuta su una scala a quattro livelli (0-3) con una motivazione di una riga. Le scale servono a
+ragionare, non a sommare: lo Step 9 le legge come vincoli.
+
+---
+
+## Step 0 — Legge Zero (cancello)
+
+Prima semplifica, poi digitalizza, poi automatizza. L'AI su un processo rotto produce risultati sporchi più in fretta
+e somiglia a un successo (DLF Sez 12.4).
+
+| Domanda | Se la risposta è no |
+|---|---|
+| Il processo è stato mappato e i muda gravi sono stati aggrediti? | Assessment DLI e Sprint Kaizen prima di tutto |
+| Il bottleneck del processo è un'attività cognitiva e ripetibile? | L'AI non muove il throughput: si interviene sul vero bottleneck |
+| Il bisogno diretto è chiaro (tempo, qualità decisionale, carico cognitivo)? | Torna a VALUE: senza bisogno chiaro è AI washing |
+| Il problema resterebbe anche senza AI, cioè c'è un problema prima della tecnologia? | Se l'AI è la soluzione in cerca di un problema, fermati |
+
+**Esito:** `passa` oppure `non passa` (con l'azione lean da fare prima). Un processo che non passa può comunque
+ottenere una roadmap (Step 10), il cui primo gradino non è AI.
+
+---
+
+## Step 1 — Idoneità del processo
+
+| Fattore | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| **Volume** | Occasionale | Settimanale | Giornaliero | Continuo, molte istanze al giorno |
+| **Ripetitività** | Ogni caso è diverso | Schema riconoscibile, molte variazioni | Schema stabile con varianti note | Schema stabile e standardizzato |
+| **Variabilità degli input** | Imprevedibile | Alta | Media, con categorie note | Bassa |
+| **Eccezioni** | Sono la regola | Frequenti | Rare e riconoscibili | Rarissime e gestite da regola |
+| **Costo dell'errore** | Grave e irreversibile | Grave ma recuperabile | Moderato | Basso e subito visibile |
+
+**Esito:** idoneità del processo (bassa, media, alta) e il passo del flusso in cui l'AI avrebbe più leva. La leva
+massima è sul bottleneck cognitivo ripetibile (Guida Operativa Sez 6.4).
+
+---
+
+## Step 2 — Dati
+
+La catena interna del track è data → preprocessing → modello → output → validazione umana → uso operativo: dati sporchi
+al primo anello generano bisogni indiretti lungo tutta la catena (DLF Sez 12.4).
+
+| Fattore | Domanda |
+|---|---|
+| **Struttura** | Dati strutturati, semi-strutturati (documenti, email) o non strutturati (voce, immagini)? |
+| **Qualità** | Completi, coerenti, aggiornati? Chi ne è il proprietario? |
+| **Disponibilità** | Si raggiungono con un'integrazione stabile o servono passaggi a mano? |
+| **Classificazione** | Pubblici, interni, riservati, segreti? Ci sono dati personali o di categorie particolari? |
+| **Vincoli di residenza** | Possono uscire dal perimetro dell'organizzazione? Da quale giurisdizione? |
+
+**Esito:** qualità dei dati (0-3) e **vincolo sul modello**:
+
+| Vincolo | Significato |
+|---|---|
+| `nessuno` | Si può usare qualunque modello, anche di frontiera via servizio esterno |
+| `contrattuale` | Servizio esterno solo con garanzie (nessun addestramento sui dati, residenza, cancellazione) |
+| `perimetro` | I dati non escono: modello locale o in un ambiente dedicato dell'organizzazione |
+
+---
+
+## Step 3 — Rischio e autonomia
+
+Il Pillar 5 (Jidoka digitale) chiede di vedere l'anomalia e di poter fermare la linea. Più l'output è critico, più
+serve la persona nel giro, e più serve poter fermare l'AI quando devia.
+
+| Livello di autonomia | Descrizione | Ammesso se |
+|---|---|---|
+| **A0 — Assistenza** | L'AI propone, la persona decide e agisce | Sempre |
+| **A1 — Bozza validata** | L'AI produce l'output, una persona lo valida prima dell'uso | Output verificabile in poco tempo |
+| **A2 — Esecuzione supervisionata** | L'AI agisce, la persona controlla a campione e sulle anomalie | Errore recuperabile, anomaly detection attiva, stop-the-line possibile |
+| **A3 — Esecuzione autonoma** | L'AI agisce da sola entro confini definiti | Errore a basso costo e subito visibile, monitoraggio continuo, rollback |
+
+**Esito:** livello massimo di autonomia ammesso dal rischio, e i dispositivi Jidoka richiesti (monitoraggio
+dell'output, soglie, stop-the-line, validazione umana).
+
+---
+
+## Step 4 — Maturità AI dell'organizzazione
+
+La maturità non si valuta in assoluto: si valuta per capire quanto in alto si può andare **oggi** su questo processo.
+
+| Livello | Competenze | Governance | Strumenti ed esperienza |
+|---|---|---|---|
+| **0 — Assente** | Nessuno sa usare l'AI nel lavoro | Nessuna regola | Uso sporadico e personale |
+| **1 — Esplorazione** | Alcune persone la usano bene | Regole di base sull'uso dei dati | Assistenti conversazionali adottati |
+| **2 — Integrazione** | Un gruppo sa costruire flussi con AI | Regole, responsabilità e revisione dei casi d'uso | AI dentro alcuni processi, con metriche |
+| **3 — Orchestrazione** | Competenze per agenti, valutazione e monitoraggio | Gestione del rischio AI, inventario dei casi d'uso, audit | Agenti in produzione, valutati e monitorati |
+
+**Esito:** livello di maturità (0-3) e i gap che bloccano il gradino successivo.
+
+---
+
+## Step 5 — Costo totale (economico e umano)
+
+Il costo di un'AI non è la licenza. Il DLF conta anche i bisogni indiretti che l'AI genera: validazione manuale,
+gestione delle eccezioni, formazione continua (DLF Sez 12.4). E conta le persone: il valore culturale della sobrietà
+di risorse (Sez 4.3) vale anche per l'energia delle persone.
+
+**Costo economico**, stimato per 12 mesi:
+
+| Voce | Esempi |
+|---|---|
+| Uso del modello | Licenze per persona, consumo a token o a chiamata, hardware per il modello locale |
+| Costruzione | Integrazione con i sistemi, preparazione dei dati, prompt e flussi, test |
+| Esercizio | Monitoraggio, aggiornamento dei modelli, manutenzione dei flussi, supporto |
+| Validazione umana | Ore delle persone che controllano l'output (spesso la voce più sottovalutata) |
+| Uscita | Quanto costerebbe cambiare soluzione (si collega allo Step 6) |
+
+**Costo umano**, valutato con le persone che fanno il lavoro:
+
+| Voce | Domanda |
+|---|---|
+| Apprendimento | Quanto tempo e fatica servono per lavorare bene con la nuova soluzione? |
+| Carico cognitivo | Il controllo dell'output sostituisce lavoro o si aggiunge? |
+| Fiducia | Le persone si fideranno dell'output, o lo rifaranno da capo per sicurezza? |
+| Competenze | Quali competenze si perdono se l'AI fa il lavoro (rischio di de-skilling)? |
+| Senso del lavoro | Il ruolo resta riconoscibile e con un valore che la persona sente suo? |
+
+**Esito:** costo economico stimato (con fascia di incertezza) e costo umano (basso, medio, alto) con la motivazione.
+Un costo umano alto non è un veto, ma entra nello Step 8 e nella roadmap.
+
+---
+
+## Step 6 — Lock-in e sourcing
+
+Due assi indipendenti, da decidere in modo esplicito e non per inerzia:
+
+| Asse | Opzioni |
+|---|---|
+| **Dove gira il modello** | Modello di frontiera via servizio esterno · modello aperto in un ambiente dell'organizzazione · modello locale sul dispositivo o sul server · ibrido (locale per i dati vincolati, frontiera per il resto) |
+| **Chi costruisce la soluzione** | Prodotto di un fornitore, configurato (buy) · piattaforma di un fornitore con flussi propri (assemble) · soluzione costruita in casa (make) |
+
+**Fattori di lock-in** (0 = nessuno, 3 = forte):
+
+| Fattore | Domanda |
+|---|---|
+| Portabilità dei dati | Dati, configurazioni e storico escono in formati aperti? |
+| Portabilità della logica | Prompt, flussi e regole sono nostri e riusabili su un altro modello? |
+| Dipendenza da funzioni proprietarie | La soluzione usa funzioni che esistono solo da quel fornitore? |
+| Costo di uscita | Quanto costa, in tempo e denaro, cambiare modello o fornitore? |
+| Controllo dei cambiamenti | Chi decide quando il modello cambia versione e comportamento? |
+| Sovranità | Giurisdizione, residenza dei dati, continuità del fornitore |
+
+**Esito:** livello di lock-in (basso, medio, alto), scelta motivata sui due assi e **contromisure**: uno strato fra
+processo e modello che permetta di cambiarlo, un insieme di casi di prova proprio con cui confrontare i modelli, dati
+e prompt in formati aperti, una clausola di uscita. Un lock-in alto può essere accettato, ma va scritto come
+decisione, con il suo motivo.
+
+---
+
+## Step 7 — Ritorno di valore
+
+VALUE nel track AI Adoption: "non 'abbiamo l'AI' ma 'l'AI produce questo risultato misurabile su questo processo
+specifico'" (DLF Sez 12.4). Il ritorno non è per forza economico.
+
+| Tipo di ritorno | Metrica di esempio |
+|---|---|
+| Tempo | Ore risparmiate per ciclo, throughput time, Flow Ratio |
+| Qualità | Tasso di errore e di rework, decisioni corrette, Defects |
+| Carico cognitivo | Tempo su attività a basso valore cognitivo, percezione del carico |
+| Rischio | Errori evitati, controlli che prima non si facevano |
+| Esperienza del cliente | Tempi di risposta, soddisfazione del cliente interno o esterno |
+| Apprendimento | Competenze nuove, capacità di replicare la soluzione su altri processi |
+| Economico | Costo per unità di flusso, costi evitati |
+
+**Regole:**
+
+- **Baseline prima, misura dopo.** Si misura la metrica scelta prima dell'intervento e a ogni Sprint Kaizen.
+- **Netto dei bisogni indiretti.** Il tempo risparmiato si conta al netto della validazione e delle eccezioni.
+- **Confronto con il costo totale.** Il ritorno si legge contro il costo dello Step 5, umano compreso. Il ritorno
+  economico (ROI) si calcola quando ha senso, ma non è l'unico criterio.
+- **Una metrica principale.** Una sola metrica decide se il gradino ha funzionato; le altre accompagnano.
+
+**Esito:** ritorno atteso (basso, medio, alto) con metrica principale, baseline e soglia di successo.
+
+---
+
+## Step 8 — Impatto del cambiamento
+
+L'AI cambia il lavoro delle persone prima di cambiare il processo. È il punto di contatto con il track
+Leadership & People (DLF Sez 12.3).
+
+| Fattore | Domanda |
+|---|---|
+| Persone toccate | Quanti ruoli e quante persone cambiano il loro modo di lavorare? |
+| Profondità | Cambia uno strumento, un'attività o il ruolo? |
+| Competenze nuove | Cosa devono imparare (usare, controllare, correggere l'AI)? |
+| Resistenza attesa | Paure (sul lavoro, sul controllo, sull'errore), esperienze passate |
+| Responsabilità | Chi risponde dell'output quando l'AI sbaglia? |
+| Comunicazione | Come e quando lo si dice, con quale coinvolgimento di chi fa il lavoro? |
+
+**Esito:** livello di impatto (basso, medio, alto) e le azioni per le persone che entrano nella roadmap
+(coinvolgimento, formazione, ruoli e responsabilità, tempi di adozione).
+
+---
+
+## Step 9 — Modello di applicazione
+
+Si incrociano gli step precedenti. Prima i **vincoli**, che escludono opzioni; poi le **preferenze**, che scelgono fra
+quelle rimaste.
+
+**Il modello di interazione:**
+
+| Modello | Cosa fa l'AI | Autonomia tipica |
+|---|---|---|
+| **Conversazionale** | Assiste la persona su richiesta (domande, bozze, sintesi) | A0 |
+| **AI in un passo del flusso** | Esegue un passo definito del processo (classificare, estrarre, redigere) dentro un flusso governato da regole | A1-A2 |
+| **Agentico supervisionato** | Pianifica ed esegue più passi con strumenti, con una persona sulle anomalie | A2 |
+| **Agentico autonomo** | Porta a termine il lavoro entro confini definiti | A3 |
+
+**Il modello e dove gira:** frontiera esterno, aperto in ambiente dedicato, locale, ibrido (Step 2 e Step 6).
+
+**Regole di decisione (v0.1):**
+
+1. **Cancello.** Se lo Step 0 non passa, nessun modello: la raccomandazione è lean.
+2. **Autonomia.** L'autonomia raccomandata non supera il minimo fra quella ammessa dal rischio (Step 3) e quella
+   sostenibile dalla maturità (Step 4: maturità 0-1 → A0-A1; 2 → fino ad A2; 3 → fino ad A3).
+3. **Dati.** Vincolo `perimetro` → modello locale o in ambiente dedicato; vincolo `contrattuale` → servizio esterno solo
+   con garanzie scritte.
+4. **Idoneità.** Idoneità del processo bassa → al massimo conversazionale, finché il processo non si standardizza.
+5. **Costo e ritorno.** Se il ritorno atteso non supera il costo totale (Step 5 e Step 7), si scende di un gradino o si
+   cambia processo.
+6. **Lock-in.** A parità di esito si preferisce l'opzione più reversibile.
+7. **Impatto.** Impatto alto → si parte dal gradino più basso e si sale con le persone, non prima di loro.
+
+**Esito:** modello raccomandato (interazione × dove gira × sourcing), le alternative scartate con il motivo e i
+dispositivi Jidoka richiesti.
+
+---
+
+## Step 10 — Roadmap
+
+La roadmap è una scala di gradini, ognuno con un'iniziativa piccola, una metrica e una condizione per salire.
+
+| Gradino | Iniziativa | Metrica principale | Condizione per salire |
+|---|---|---|---|
+| 0 | Semplificazione pre-AI (Sprint Kaizen), se lo Step 0 non è passato | DLI, Flow Ratio | Step 0 passato |
+| 1 | Pilota sul modello raccomandato, su 1-2 casi d'uso | Metrica dello Step 7 | Soglia di successo raggiunta per due sprint |
+| 2 | Estensione al processo intero, con i dispositivi Jidoka | Metrica dello Step 7 netta dei bisogni indiretti | Anomalie sotto soglia, persone formate |
+| 3 | Gradino di autonomia successivo, se rischio e maturità lo ammettono | Metrica dello Step 7 e tasso di intervento umano | Nuova valutazione degli Step 3-4 |
+
+Ogni gradino è un ciclo di Sprint Kaizen con il Lean Test (DLF Sez 3.6): l'iniziativa deve risalire a un principio e a
+un valore, altrimenti è teatro.
+
+**Roadmap suggerita da una skill o da un agente.** La roadmap può essere proposta da una skill (per esempio il Lean
+Advisor) o da un agente, a partire dal Report qui sotto. La proposta resta una bozza: la decidono il practitioner e chi
+possiede il processo. Per questo il Report ha una forma fissa, leggibile anche da uno strumento di mappatura dei
+processi che usi l'AI readiness come lente sopra la mappa.
+
+---
+
+## Report AI Readiness
+
+Un report per processo. I campi sono pensati per essere letti da una persona e da uno strumento.
+
+| Campo | Contenuto |
+|---|---|
+| Processo | Nome, unità di flusso, confini, data della valutazione |
+| Step 0 — Legge Zero | `passa` / `non passa` e azione lean richiesta |
+| Step 1 — Idoneità | Bassa · media · alta, con il passo a leva massima |
+| Step 2 — Dati | Qualità 0-3 · vincolo `nessuno` / `contrattuale` / `perimetro` |
+| Step 3 — Autonomia ammessa | A0-A3 e dispositivi Jidoka richiesti |
+| Step 4 — Maturità | 0-3 e gap principali |
+| Step 5 — Costo totale | Economico (fascia, 12 mesi) · umano (basso, medio, alto) |
+| Step 6 — Lock-in | Basso · medio · alto, scelta sui due assi, contromisure |
+| Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia |
+| Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
+| Step 9 — Modello | Interazione × dove gira × sourcing, alternative scartate |
+| Step 10 — Roadmap | Gradini con iniziativa, metrica e condizione per salire |
+
+---
+
+## Perché ancora nessun indice composito
+
+Il DLI è un indice composito perché le sue dimensioni sono state messe alla prova sul campo. Qui non ancora: un numero
+unico darebbe una precisione falsa e nasconderebbe proprio i vincoli (dati, rischio, persone) che devono decidere.
+Nella v0.1 l'esito è il profilo e la decisione dello Step 9. Un indice potrà arrivare dopo le prime applicazioni, se
+serve davvero a confrontare processi.
+
+---
+
+## Anti-pattern
+
+| Anti-pattern | Segnale | Contromisura |
+|---|---|---|
+| **AI washing** | Il valore è poter dire "abbiamo l'AI" | Step 0 e metrica principale dello Step 7 |
+| **Prima l'agente** | Si sceglie l'agente e si cerca il processo | Regola 2 dello Step 9: autonomia ≤ rischio e maturità |
+| **Lock-in silenzioso** | Nessuno ha deciso il fornitore, è successo | Step 6 scritto come decisione, con contromisure |
+| **ROI di sole ore** | Le ore risparmiate non tolgono validazione ed eccezioni | Ritorno netto dei bisogni indiretti |
+| **Costo umano invisibile** | Il business case ignora fatica, fiducia e competenze | Step 5 costo umano e Step 8 impatto |
+| **Fuori dal bottleneck** | L'AI accelera un passo che non governa il throughput | Step 0 e leva massima dello Step 1 |
+
+---
+
+## Domande aperte per la v0.2
+
+- Le scale 0-3 sono le giuste? Vanno provate su almeno tre processi di track diversi.
+- Serve un indice composito, o basta il profilo con le regole dello Step 9?
+- Il costo umano va misurato con le persone (un breve questionario) o stimato dal practitioner?
+- Le regole dello Step 9 vanno tradotte in una tabella di decisione completa?
+- Come si inserisce il percorso nella skill Lean Advisor e nella Guida Operativa (Sez 6.4)?

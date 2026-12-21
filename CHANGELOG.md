@@ -4,6 +4,7 @@ Versioning: the master framework drives the baseline version. Each operational a
 
 ## Unreleased
 
+- **AI Readiness Assessment v0.1, draft (2026-12-21):** new operational asset of the AI Adoption track, Italian only (`framework/it/ai-readiness-assessment-v0.1.md`). For one process it assesses Law Zero, process fit, data, risk and autonomy, organizational AI maturity, total cost (economic and human), lock-in and sourcing (external or local model, buy or make), return of value (not only economic), change impact, and derives the application model and a stepwise roadmap that a skill or an agent can propose. Profile only, no composite index yet. Compatible with DLF v2.4 and Operating Guide v1.4; no change to the framework text.
 - **DLF on a page deprecated (2026-12-19):** the one-page summary in `docs/` (EN and IT) had fallen behind the framework text and is no longer maintained. GitHub Pages now shows only a notice that points to this repository; the links in the READMEs are removed. No change to the framework text.
 
 ## DLF v2.4.1 — packaging fix (2026-10-26)

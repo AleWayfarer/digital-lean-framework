@@ -49,6 +49,7 @@ digital-lean-framework/
 | Muda Checklist | 2.3 | Diagnostic questions, scoring and indirect needs for the 9 muda |
 | Sprint Kaizen | 2.2 | Rituals, templates and the Lean Test |
 | Law Zero Workflow | 2.1 | Decision workflow with three paths (A: not digitized · B: remediation · C: human processes) |
+| AI Readiness Assessment | 0.1 (draft, Italian only) | AI Adoption track: how ready a process is for AI and which application model fits, with cost, lock-in, return of value, change impact and roadmap |
 
 PDF editions with figures: [pdf/it/](pdf/it/). The English PDF editions will follow.
 
