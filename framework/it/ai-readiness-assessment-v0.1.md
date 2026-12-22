@@ -54,8 +54,8 @@ Se manca la mappa del processo, si parte da lì: senza mappa questo assessment p
 | **6. Lock-in e sourcing** | AI esterna o modello locale? Fornitore o costruzione in casa? Quanto è reversibile? | Livello di lock-in e contromisure |
 | **7. Ritorno di valore** | Cosa produce di misurabile, anche non economico? Ripaga il costo totale? | Ritorno atteso con baseline e metrica |
 | **8. Impatto del cambiamento** | Chi cambia lavoro, come, con quale fatica? | Livello di impatto e piano per le persone |
-| **9. Modello di applicazione** | Incrocio degli Step 1-8 | Modello raccomandato e alternative scartate, con motivo |
-| **10. Roadmap** | Da dove si parte e cosa sblocca il gradino successivo | Gradini con iniziative, metriche e condizioni di passaggio |
+| **9. Modello di applicazione** | Incrocio degli Step 1-8 | Verdetto, modello raccomandato e alternative scartate, con motivo |
+| **10. Roadmap** | Cosa blocca l'adozione, come si toglie, da dove si parte | Piano di sblocco e gradini, oppure perché l'adozione è sconsigliata |
 
 Ogni step ha il suo esito: un cancello (Step 0), un livello 0-3, un livello di autonomia A0-A3 oppure
 basso/medio/alto. Ogni esito porta una motivazione di una riga e la sua fonte: dato misurato, documento, intervista o
@@ -64,11 +64,23 @@ stima. Le scale servono a ragionare, non a sommare: lo Step 9 le legge come vinc
 **Decide la persona.** Per l'idoneità del processo (Step 1) e il lock-in (Step 6) la regola propone un livello a partire
 dal fattore peggiore. Chi conduce l'assessment può cambiarlo, in più o in meno, scrivendo il motivo. Il report riporta
 il livello della regola, quello scelto, chi ha deciso e perché. Una skill o un agente può proporre la modifica, non
-deciderla.
+deciderla. I vincoli dello Step 9 non si possono superare così.
+
+**Se manca un dato, si scrive `non valutato`.** Non si riempie il vuoto con una stima ottimista. Se manca un esito che
+serve allo Step 9, la raccomandazione resta condizionata e il pilota non parte: raccogliere quel dato diventa un blocco
+da rimuovere (Step 10).
 
 ---
 
 ## Step 0 — Legge Zero (cancello)
+
+**Prima domanda: dove sta l'AI oggi?**
+
+| Situazione | Come si legge l'assessment |
+|---|---|
+| `assente` | Si valuta se introdurla. Valgono tutte le domande qui sotto |
+| `già nel processo` | Si valuta se tenerla com'è, correggerla, ridurla o estenderla. Il cancello vale per l'estensione; gli Step 2-8 si applicano a ciò che è già in uso |
+| `parte del prodotto` | L'AI è ciò che il cliente riceve, non un modo per produrlo. Per quella parte le domande su bottleneck e "problema senza AI" non si applicano; valgono gli Step 2-8. Il processo intorno si valuta a parte |
 
 Prima semplifica, poi digitalizza, poi automatizza. L'AI su un processo rotto produce risultati sporchi più in fretta
 e somiglia a un successo (DLF Sez 12.4).
@@ -80,7 +92,7 @@ e somiglia a un successo (DLF Sez 12.4).
 | Il bisogno diretto è chiaro (tempo, qualità decisionale, carico cognitivo)? | Torna a VALUE: senza bisogno chiaro è AI washing |
 | Il problema resterebbe anche senza AI, cioè c'è un problema prima della tecnologia? | Se l'AI è la soluzione in cerca di un problema, fermati |
 
-**Esito:** `passa` oppure `non passa` (con l'azione lean da fare prima). Un processo che non passa può comunque
+**Esito:** la situazione di partenza, e `passa` oppure `non passa` (con l'azione lean da fare prima). Un processo che non passa può comunque
 ottenere una roadmap (Step 10), il cui primo gradino non è AI.
 
 ---
@@ -139,6 +151,18 @@ deve leggere, non la media:
 | `nessuno` | Si può usare qualunque modello, anche di frontiera via servizio esterno |
 | `contrattuale` | Servizio esterno solo con garanzie (nessun addestramento sui dati, residenza, cancellazione) |
 | `perimetro` | I dati non escono: modello locale o in un ambiente dedicato dell'organizzazione |
+
+**Dalla classificazione al vincolo** (punto di partenza: leggi, contratti e regole interne più severe prevalgono):
+
+| Dati | Vincolo |
+|---|---|
+| Pubblici | `nessuno` |
+| Interni o personali | `contrattuale` |
+| Riservati | Lo decide l'organizzazione, `contrattuale` o `perimetro`; finché non decide, `perimetro` |
+| Segreti o di categorie particolari | `perimetro` |
+
+Il vincolo vale per ogni servizio che tocca i dati, compresi trascrizione e piani gratuiti: un piano che permette al
+fornitore di usare i dati per migliorare i suoi prodotti non rispetta il vincolo `contrattuale`.
 
 ---
 
@@ -301,11 +325,13 @@ quelle rimaste.
 
 **Regole di decisione (v0.1):**
 
-1. **Cancello.** Se lo Step 0 non passa, nessun modello: la raccomandazione è lean.
+1. **Cancello.** Se lo Step 0 non passa, nessuna AI nuova: la raccomandazione è lean. L'AI già in uso si tiene solo se
+   rispetta le regole 2 e 3; altrimenti si corregge, si riduce o si spegne.
 2. **Autonomia.** L'autonomia raccomandata non supera il minimo fra quella ammessa dal rischio (Step 3) e quella
    sostenibile dalla maturità (Step 4: 0 → A0; 1 → fino ad A1; 2 → fino ad A2; 3 → fino ad A3).
-3. **Dati.** Qualità 0 → prima si sistemano i dati, niente pilota; qualità 1 → al massimo A1. Vincolo `perimetro` → modello locale o in ambiente dedicato; vincolo `contrattuale` → servizio esterno solo
-   con garanzie scritte.
+3. **Dati.** Qualità 0 → prima si sistemano i dati, niente pilota; qualità 1 → al massimo A1. Vincolo
+   `perimetro` → modello locale o in ambiente dedicato; vincolo `contrattuale` → servizio esterno solo con garanzie
+   scritte.
 4. **Idoneità.** Idoneità del processo bassa → al massimo conversazionale, finché il processo non si standardizza.
 5. **Costo e ritorno.** Ritorno e costo totale (Step 5 e Step 7) si confrontano sugli stessi 12 mesi. Se il ritorno è
    economico, si confrontano le cifre; se non lo è, chi possiede il processo scrive perché vale quel costo, umano
@@ -314,12 +340,60 @@ quelle rimaste.
 7. **Impatto.** Impatto alto → il pilota parte da A0, anche se è ammesso di più, e si sale con le persone, non prima
    di loro.
 
-**Esito:** modello raccomandato (interazione × dove gira × sourcing), le alternative scartate con il motivo e i
-dispositivi Jidoka richiesti.
+**Verdetto sull'adozione:** ogni assessment si chiude con uno di questi tre.
+
+| Verdetto | Quando | Cosa segue |
+|---|---|---|
+| `procedi` | Nessun vincolo aperto, ritorno che regge il costo | Roadmap di adozione (Step 10) |
+| `rimuovi i blocchi` | L'AI avrebbe senso, ma uno o più vincoli oggi la fermano e si possono togliere | Piano di sblocco, poi roadmap (Step 10) |
+| `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
+
+**Esito:** verdetto, modello raccomandato (interazione × dove gira × sourcing), le alternative scartate con il motivo e i
+dispositivi Jidoka richiesti. Con `sconsigliata` il modello raccomandato è "nessuno".
 
 ---
 
 ## Step 10 — Roadmap
+
+Il contenuto dipende dal verdetto dello Step 9: un piano di sblocco, una roadmap di adozione, o il motivo per cui
+l'adozione è sconsigliata. Un "no" senza una di queste tre cose non è un esito valido.
+
+### Piano di sblocco
+
+Una riga per ogni blocco emerso negli Step 0-8, in ordine: prima ciò che espone dati o persone, poi il bottleneck, poi il
+resto.
+
+| Campo | Contenuto |
+|---|---|
+| Blocco | Cosa ferma l'adozione, e lo step da cui viene |
+| Azione | La più piccola che lo toglie; se è lean, uno Sprint Kaizen |
+| Chi | Chi la fa e chi la decide |
+| Prova di sblocco | Il fatto misurabile che dice che il blocco non c'è più |
+| Scadenza | Data della verifica: se il blocco è ancora lì, si rivaluta il verdetto |
+
+**Esempio** (richieste IT della Guida Operativa, Sez 2.8):
+
+| Blocco | Azione | Chi | Prova di sblocco | Scadenza |
+|---|---|---|---|---|
+| Il bottleneck è l'attesa dell'approvazione (Step 0) | Delegare al Tier 1 le approvazioni sotto soglia | IT Service Manager | Ticket che passano dal manager dall'80% al 20% | Fine del terzo sprint |
+| Nessuno stop-the-line (Step 3) | Dichiarare chi può fermare la lavorazione e quando | IT Service Manager | Almeno un fermo reale, gestito e registrato | Fine del terzo sprint |
+| Costi e maturità `non valutato` (Step 4-5) | Raccogliere i dati mancanti | Chi conduce l'assessment | Esiti compilati, con la fonte | Prima del pilota |
+
+### Adozione sconsigliata
+
+| Motivo | Segnale | Alternativa da proporre |
+|---|---|---|
+| Manca il bisogno | Nessun problema misurabile senza nominare l'AI | Nessun intervento, o torna a VALUE |
+| Basta meno | Una regola, un modulo o l'eliminazione del passo danno lo stesso risultato | Quella soluzione, con la sua metrica |
+| Il bottleneck resta umano per scelta | La decisione deve restare a una persona (responsabilità, legge, fiducia) | Ridurre e raggruppare le decisioni, non automatizzarle |
+| Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice | Cambiare processo |
+| Il rischio non è accettabile | Errore grave e irreversibile, o uso vietato da leggi o contratti | Processo umano con controlli migliori |
+| I blocchi non si tolgono | Servirebbe più tempo o denaro di quanto vale il ritorno | Rivalutare a una data o a una condizione scritta |
+
+Si scrivono sempre tre cose: il motivo con la sua fonte, l'alternativa consigliata e **cosa dovrebbe cambiare** per
+riaprire la valutazione.
+
+### Roadmap di adozione
 
 La roadmap è una scala di gradini, ognuno con un'iniziativa piccola, una metrica e una condizione per salire.
 
@@ -343,12 +417,13 @@ processi che usi l'AI readiness come lente sopra la mappa.
 ## Report AI Readiness
 
 Un report per processo. I campi sono pensati per essere letti da una persona e da uno strumento. Accanto a ogni esito si
-scrivono la motivazione e la fonte, così chi legge distingue un dato misurato da una stima.
+scrivono la motivazione e la fonte, così chi legge distingue un dato misurato da una stima. Ogni esito può essere
+`non valutato`.
 
 | Campo | Contenuto |
 |---|---|
 | Processo | Nome, unità di flusso, confini, data della valutazione |
-| Step 0 — Legge Zero | `passa` / `non passa` e azione lean richiesta |
+| Step 0 — Legge Zero | AI oggi: `assente` / `già nel processo` / `parte del prodotto` · `passa` / `non passa` e azione lean richiesta |
 | Step 1 — Idoneità | Bassa · media · alta, con il passo a leva massima; se cambiata: livello della regola, chi ha deciso, motivo |
 | Step 2 — Dati | Qualità 0-3 · vincolo `nessuno` / `contrattuale` / `perimetro` |
 | Step 3 — Autonomia ammessa | A0-A3 e dispositivi Jidoka richiesti |
@@ -357,8 +432,8 @@ scrivono la motivazione e la fonte, così chi legge distingue un dato misurato d
 | Step 6 — Lock-in | Basso · medio · alto, scelta sui due assi, contromisure; se cambiato: livello della regola, chi ha deciso, motivo |
 | Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
-| Step 9 — Modello | Interazione × dove gira × sourcing, alternative scartate |
-| Step 10 — Roadmap | Gradini con iniziativa, metrica e condizione per salire |
+| Step 9 — Verdetto e modello | `procedi` / `rimuovi i blocchi` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
+| Step 10 — Roadmap | Piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire |
 
 ---
 
@@ -380,6 +455,7 @@ serve davvero a confrontare processi.
 | **Lock-in silenzioso** | Nessuno ha deciso il fornitore, è successo | Step 6 scritto come decisione, con contromisure |
 | **ROI di sole ore** | Le ore risparmiate non tolgono validazione ed eccezioni | Ritorno netto dei bisogni indiretti |
 | **Costo umano invisibile** | Il business case ignora fatica, fiducia e competenze | Step 5 costo umano e Step 8 impatto |
+| **Automatizzare il sintomo** | L'AI risponde a un bisogno indiretto (per esempio un chatbot per "a che punto è il mio ticket?") | Togliere la causa dell'attesa: il bisogno indiretto sparisce (DLF Sez 8) |
 | **Fuori dal bottleneck** | L'AI accelera un passo che non governa il throughput | Step 0 e leva massima dello Step 1 |
 
 ---
