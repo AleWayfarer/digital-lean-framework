@@ -532,6 +532,28 @@ processi che usi l'AI readiness come lente sopra la mappa.
 
 ---
 
+## Linguaggio dell'assessment e dei risultati
+
+Domande, esiti, report, piani e indicazioni operative seguono regole ispirate allo standard aeronautico ASD-STE100
+(Simplified Technical English), adattate all'italiano. Un risultato che non si capisce crea un bisogno indiretto: la
+richiesta di chiarimento.
+
+| Regola | Come si applica |
+|---|---|
+| Una sola idea per frase | Massimo 20 parole nelle istruzioni, 25 nelle descrizioni |
+| Forma attiva | Si scrive chi fa l'azione |
+| Un termine per concetto | Sempre lo stesso; sigle e termini lean spiegati al primo uso |
+| Niente parole vaghe | Un fatto, un numero o una data al posto di "ottimizzare", "a breve", "adeguato" |
+| Un'azione per passo | Inizia con il verbo; condizioni e avvertenze prima dell'azione |
+| Azione completa | Chi la fa, entro quando, come si verifica che è finita |
+| Risultato completo | Valore, significato, prova, conseguenza, prossimo passo |
+| Dato, stima o giudizio | Sempre dichiarato; se manca, `non valutato` e come ottenerlo |
+
+**Prova di chiarezza:** chi non conosce il DLF legge il report e dice il verdetto, il motivo e la sua prossima azione. Se
+non ci riesce, si riscrive il report.
+
+---
+
 ## Report AI Readiness
 
 Un report per processo; gli Step 9 e 10 si ripetono per ogni parte. I campi sono pensati per essere letti da una persona
