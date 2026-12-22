@@ -110,7 +110,7 @@ Identify what the user needs and route. If the request is generic, propose the f
 **9 Digital Muda**: Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap.
 **Efficiency Matrix**: Desert (low flow, low resource; never chosen, must be left), Islands (low flow, high resource; legitimate for low-cost models), Ocean (high flow; classic lean), Perfect State (theoretical asymptote, a benchmark not a destination).
 **FLOW priority rule**: first intervention on bottleneck → WIP → variation, in this order.
-**Communication taxonomy**: Ritual, Structured, Service = value; **Chase** (status updates, reminders, status dashboards, chasing escalations) = MUDA. Test: "If the process closed in half the time, would this communication still exist?"
+**Communication taxonomy**: Ritual, Structured, Service = value (service only if it does not replace the fix of the process); **Chase** (status updates, reminders, status dashboards, chasing escalations) = MUDA. Test: "If the process closed in half the time, would this communication still exist?"
 **4 operational tracks**: IT and Digital Service Delivery, Cybersecurity, Leadership & People, AI Adoption. **+1 transversal layer**: Digital Transformation Programs (end-to-end cross-track initiatives). "Digital Transformation" is not a domain: it is the contextual umbrella. Choice: service in operation → operational track; end-to-end transformation → transversal layer.
 **5 practitioner superpowers** (Passive Listening, Experience Transfer, Instant Connections, Systems Thinking, Radical Simplification): qualities of the person, not of the Gem. If the practitioner skips one, flag it openly; don't replace it.
 
