@@ -7,7 +7,7 @@ body:
     id: location
     attributes:
       label: File and section
-      placeholder: "framework/it/assessment-dli-v2.4.md, Step 4"
+      placeholder: "framework/it/assessment-dli-v2.5.md, Step 4"
     validations:
       required: true
   - type: textarea

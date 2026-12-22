@@ -2,12 +2,47 @@
 
 Versioning: the master framework drives the baseline version. Each operational asset carries its own version and declares the master version it is compatible with.
 
-## Unreleased
+## DLF v2.5 — draft, not released yet
 
-- **AI Readiness Assessment v0.1, draft (2026-12-21):** new operational asset of the AI Adoption track, Italian only (`framework/it/ai-readiness-assessment-v0.1.md`). For one process it assesses Law Zero, process fit, data, risk and autonomy, organizational AI maturity, total cost (economic and human), lock-in and sourcing (external or local model, buy or make), return of value (not only economic), change impact, and derives a verdict (proceed, remove the blockers, not advised), the application model and a stepwise roadmap that a skill or an agent can propose; a blocked adoption always comes with an unblocking plan, a discouraged one with the reason and the alternative. The verdict is given for each part of the process. Lock-in is assessed as a debt (risk scenarios, conditions for a positive debt, remediation plan), and a lean balance checks that adoption does not create new indirect needs or muda, with Unused Talent always read on its own. Profile only, no composite index yet. Compatible with DLF v2.4 and Operating Guide v1.4; no change to the framework text.
-- **Output language rules (2026-12-22):** the four Lean Advisor packages and the AI Readiness Assessment now carry explicit language rules inspired by ASD-STE100 (Simplified Technical English), adapted to Italian and English. They apply to questions, assessments, results, plans and operational instructions. The canonical texts of the other assets do not change.
+Draft for the author's review. It becomes a release only when the author approves it. The last stable version is DLF v2.4 (release v2.4.1).
+
+| Asset | Version | Was | Compatible with |
+|---|---|---|---|
+| Digital Lean Framework (master) | 2.5 (draft) | 2.4 | — |
+| Operating Guide | 1.5 (draft) | 1.4 | DLF v2.5 |
+| DLI Assessment | 2.5 (draft) | 2.4 | DLF v2.5 · Operating Guide v1.5 |
+| Muda Checklist | 2.4 (draft) | 2.3 | DLF v2.5 |
+| Sprint Kaizen | 2.3 (draft) | 2.2 | DLF v2.5 |
+| Law Zero Workflow | 2.2 (draft) | 2.1 | DLF v2.5 |
+| AI Readiness Assessment | 0.2 (draft) | 0.1 | DLF v2.5 · Operating Guide v1.5 |
+| Lean Advisor skill (Claude, Gemini; IT and EN) | — | — | DLF v2.5 |
+
+**Changed**
+
+- **Language of all the assets:** the texts now follow the language rules of the DLF, inspired by ASD-STE100 and adapted to Italian. One idea per sentence, active voice, one term per concept, instructions that start with the verb, acronyms explained at first use. Concepts, section numbers, DLI formula, weights and thresholds do not change.
+- **Version notes removed from the body of the texts:** the history of each asset is only in this changelog.
+- **AI Readiness linked to the framework:** the master (Sez 2.4) and the Operating Guide (Sez 6.4 and 7) now point to the AI Readiness Assessment. It is a path of the AI Adoption track, not a sixth mode of the Lean Advisor.
+- **Lean Advisor packages:** regenerated with the new texts.
+
+**Fixed**
+
+- **Operating Guide Sez 2.8, IT Service Request example:** the step times add up to 40.2 hours, not 48. Flow Ratio: 2.9% (was 2.5%). DLI: 32.5 (was 32.4).
+- **Operating Guide Sez 2.8, "after 3 sprints" estimate:** the Flow Ratio is now consistent with a WIP of 22 (Little's Law): 5.7% (was 35%). DLI: 47.5 (was 56.3). The state stays "Struggling" and the process has not reached the Ocean quadrant yet.
+- **DLI Assessment, Step 3:** correct numbers for Motion (#5), Transport (#7), Unused Talent (#8) and Perfection Trap (#9) in the map from inefficiency sources to muda.
+- **Muda Checklist:** Motion and Transport are now in the canonical order in the summary map.
+- **Master, cross-references:** the reachable frontier is in Sez 7.5.2 (was 10.6, which does not exist). In the glossary, Andon and Stop the line point to Sez 9.1 and Customer proximity to Sez 10.1.1.
+- **DLI Assessment, Step 0:** the text now says five questions (0A-0E), not four.
+
+**Not updated yet**
+
+- The PDF editions in `pdf/it/` still hold the v2.4 texts.
+- `CITATION.cff` still points to v2.4, the last stable version.
+
+**Already published after v2.4.1**
+
+- **AI Readiness Assessment v0.1, draft (2026-12-21):** new operational asset of the AI Adoption track, Italian only (`framework/it/`). For one process it assesses Law Zero, process fit, data, risk and autonomy, organizational AI maturity, total cost (economic and human), lock-in and sourcing (external or local model, buy or make), return of value (not only economic), change impact, and derives a verdict (proceed, remove the blockers, not advised), the application model and a stepwise roadmap that a skill or an agent can propose; a blocked adoption always comes with an unblocking plan, a discouraged one with the reason and the alternative. The verdict is given for each part of the process. Lock-in is assessed as a debt (risk scenarios, conditions for a positive debt, remediation plan), and a lean balance checks that adoption does not create new indirect needs or muda, with Unused Talent always read on its own. Profile only, no composite index yet. Compatible with DLF v2.4 and Operating Guide v1.4; no change to the framework text.
+- **Output language rules (2026-12-22):** the four Lean Advisor packages and the AI Readiness Assessment now carry explicit language rules inspired by ASD-STE100 (Simplified Technical English), adapted to Italian and English. They apply to questions, assessments, results, plans and operational instructions.
 - **AI Readiness in the Lean Advisor (2026-12-22):** the four packages now guide the AI Readiness Assessment (draft v0.1) as a path of the AI Adoption track, not as a sixth mode. Added: the reference text, the report template and the English terminology.
-- **Known erratum, to be fixed in the next Operating Guide release:** in the IT Service Request example (Operating Guide v1.4 Sez 2.8, also copied in the skills) the step times add up to about 40 hours, not 48, and the "after 3 sprints" Flow Ratio (35%) is not consistent with a WIP of about 22 (Little's Law).
 - **DLF on a page deprecated (2026-12-19):** the one-page summary in `docs/` (EN and IT) had fallen behind the framework text and is no longer maintained. GitHub Pages now shows only a notice that points to this repository; the links in the READMEs are removed. No change to the framework text.
 
 ## DLF v2.4.1 — packaging fix (2026-10-26)

@@ -9,51 +9,55 @@ license: CC BY-NC-ND 4.0
 
 # Muda Checklist — I 9 Muda Digitali (v2.4)
 
-Guida operativa per l'assessment dei 9 Muda Digitali del DLF.
-Per ciascun muda: definizione, domande diagnostiche, segnali, scoring 0-3,
-metriche quantitative, **bisogno indiretto associato (v2.1)**, **fonte di
-inefficienza tipica (v2.2)**.
+Guida operativa per l'assessment dei 9 Muda Digitali del DLF (muda: spreco). Per ciascun muda trovi: definizione,
+domande diagnostiche, segnali, scoring 0-3, metriche quantitative, **bisogno indiretto associato**, **fonte di
+inefficienza tipica**.
 
 **Cosa cambia in v2.4** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretto l'ordine di Motion e
 Transport nella mappatura muda → fonte. Punteggi, domande e metriche non cambiano. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
 
-La **fonte di inefficienza tipica** (DLF Sez 8.1) dice da quale causa nasce di solito il muda: lungo throughput time, WIP
-alto o molti riavvii. Dopo i punteggi, identifica la fonte che genera più muda gravi e intervieni prima su quella.
+La **fonte di inefficienza tipica** (DLF Sez 8.1) dice da quale causa nasce di solito il muda: lungo throughput time
+(il tempo totale di attraversamento), WIP alto (Work in Progress, il lavoro in corso) o molti riavvii. Dopo i
+punteggi, identifica la fonte che genera più muda gravi. Intervieni prima su quella.
 
 **Mappatura sintetica muda → fonte:**
 
 | Muda | Fonte di inefficienza tipica |
 |---|---|
-| 1. Overprocessing | WIP alto (sovrabbondanza di gestione concorrente) |
+| 1. Overprocessing | WIP alto (troppe attività gestite insieme) |
 | 2. Waiting | Lungo throughput time |
 | 3. Overproduction | Molti riavvii (e/o assenza di pull) |
 | 4. Defects | Molti riavvii (perdita di contesto a ogni handoff) |
-| 5. Motion | Molti riavvii (context switch tra tool e contesti) |
+| 5. Motion | Molti riavvii (cambio continuo di tool e contesto) |
 | 6. Inventory | Lungo throughput time + WIP alto |
 | 7. Transport | Molti riavvii (handoff strutturale) |
-| 8. Unused Talent | WIP alto (impossibilità di applicare competenze sotto sovraccarico) |
-| 9. Perfection Trap | WIP alto (sovrabbondanza di iterazione concorrente) |
+| 8. Unused Talent | WIP alto (con il sovraccarico le persone non possono applicare le competenze) |
+| 9. Perfection Trap | WIP alto (troppe iterazioni aperte insieme) |
 
-I muda con **bisogno indiretto SÌ** hanno la priorità. Se elimini uno di questi muda, elimini anche il lavoro di trazione
-che genera: è il doppio dividendo.
+I muda con **bisogno indiretto SÌ** hanno la priorità. Se elimini uno di questi muda, elimini anche il lavoro di
+trazione che genera: è il doppio dividendo.
 
-**Collegamento al framework v2.4**: questa checklist opera dentro il contesto
-dei **5 Pillar** (Legge Zero, Catena interna, Tre Leggi + Matrice, Bisogni
-diretti/indiretti + Tre fonti di inefficienza, Visibilità del flusso Jidoka)
-del DLF v2.5. Chi entra dalla checklist senza essere passato dal framework
-dovrebbe prima leggere le Sezioni 5-9 del DLF: l'identificazione dei muda è
-più precisa quando si sa dove sta il bottleneck del processo, quale lavoro
-di trazione i muda stanno generando, e su quale fonte di inefficienza
-risalgono.
+**Collegamento al framework**: questa checklist opera dentro il contesto dei **5 Pillar** del DLF v2.5:
+- Legge Zero
+- Catena interna
+- Tre Leggi + Matrice
+- Bisogni diretti/indiretti + Tre fonti di inefficienza
+- Visibilità del flusso (Jidoka)
+
+Se parti dalla checklist senza conoscere il framework, leggi prima le Sezioni 5-9 del DLF. Identifichi i muda con più
+precisione quando sai tre cose:
+- dove sta il bottleneck (collo di bottiglia) del processo;
+- quale lavoro di trazione generano i muda;
+- da quale fonte di inefficienza nascono.
 
 **Come usare questa checklist:**
-Procedi muda per muda, in ordine. Per ciascuno:
-1. Leggi la definizione (per te, non serve ripeterla tutta all'utente)
+Procedi un muda alla volta, in ordine. Per ciascuno:
+1. Leggi la definizione (è per te: non serve ripeterla tutta all'utente)
 2. Poni le domande diagnostiche (2-3 alla volta, non tutte insieme)
 3. Ascolta le risposte e cerca i segnali
-4. Chiedi il punteggio 0-3 O suggeriscilo sulla base delle evidenze
-5. Per ogni punteggio > 0, chiedi: "Quale evidenza concreta lo supporta?"
-6. Raccogli la metrica quantitativa se disponibile
+4. Chiedi il punteggio 0-3 O suggeriscilo in base alle evidenze
+5. Se il punteggio è > 0, chiedi: "Quale evidenza concreta lo supporta?"
+6. Se la metrica quantitativa è disponibile, raccoglila
 
 **Scoring:**
 - 0 = Assente: nessuna evidenza di questo spreco
@@ -65,8 +69,8 @@ Procedi muda per muda, in ordine. Per ciascuno:
 
 ## Muda 1 — OVERPROCESSING (Sovra-elaborazione)
 
-**Definizione**: tool e processi più complessi del necessario. Architetture
-overengineered. Report con 50 KPI quando ne servono 5.
+**Definizione**: tool e processi più complessi del necessario. Architetture sovradimensionate. Report con 50 KPI (Key
+Performance Indicator, gli indicatori di prestazione) quando ne servono 5.
 
 **Domande diagnostiche:**
 - "Quanti step ha il processo? Quanti di questi producono direttamente valore
@@ -85,11 +89,10 @@ overengineered. Report con 50 KPI quando ne servono 5.
 **Metrica quantitativa**: numero di step nel processo vs. step a valore diretto.
 Formula: step a valore / step totali. Se < 50%, hai overprocessing significativo.
 
-**Bisogno indiretto associato (v2.1)**: **Sì.** Tool complessi e processi
-ridondanti generano richieste di chiarimento, training continuo per l'uso,
-documentazione di processo che a sua volta richiede manutenzione. Il muda
-primario genera lavoro di trazione (knowledge management, support, training)
-che non esisterebbe se il processo fosse semplice.
+**Bisogno indiretto associato**: **Sì.** Tool complessi e processi ridondanti generano richieste di chiarimento,
+training continuo per l'uso e documentazione di processo. La documentazione, a sua volta, richiede manutenzione. Il
+muda primario genera lavoro di trazione (knowledge management, support, training). Con un processo semplice, questo
+lavoro non esisterebbe.
 
 ---
 
@@ -106,28 +109,24 @@ Silos organizzativi. Dipendenze non gestite.
 - "Ci sono momenti in cui il lavoro si ferma perché si aspetta un'altra funzione/team?"
 
 **Segnali tipici:**
-- Lead time >> processing time
+- Throughput time >> processing time (tempo di lavorazione)
 - Email di sollecito ricorrenti
 - "Sto aspettando che mi rispondano..."
 - Code di lavoro che crescono
 
-**Metrica quantitativa**: % del lead time in attesa vs. in lavorazione.
-Formula: tempo di attesa / throughput time × 100.
-Se > 70%, il processo è dominato dall'attesa.
+**Metrica quantitativa**: % del throughput time in attesa vs. in lavorazione. Formula: tempo di attesa / throughput
+time × 100. Se > 70%, il processo è dominato dall'attesa.
 
-**Bisogno indiretto associato (v2.1)**: **Sì — è il principale generatore
-di bisogni indiretti.** L'attesa è la condizione che attiva tutti i tipici
-"lavori di trazione": solleciti, richieste di status update, dashboard di
-tracking, escalation, riunioni di review backlog. Eliminare Waiting elimina
-direttamente tutta la macchina del "servizio dello stato" — che spesso vale
-più del muda primario in termini di tempo del team. Doppio dividendo
-massimo.
+**Bisogno indiretto associato**: **Sì. È il principale generatore di bisogni indiretti.** L'attesa attiva tutti i
+tipici "lavori di trazione": solleciti, richieste di status update, dashboard di tracking, escalation, riunioni di
+review del backlog. Se elimini Waiting, elimini direttamente tutto il "servizio dello stato". Questo servizio spesso
+costa al team più tempo del muda primario. Il doppio dividendo è massimo.
 
 ---
 
 ## Muda 3 — OVERPRODUCTION (Sovrapproduzione)
 
-**Definizione**: output che nessuno usa. Report automatici, dashboard con 0 views,
+**Definizione**: output che nessuno usa. Report automatici, dashboard con 0 visualizzazioni,
 meeting che producono nulla, documentazione che nessuno legge.
 
 **Domande diagnostiche:**
@@ -138,37 +137,35 @@ meeting che producono nulla, documentazione che nessuno legge.
 
 **Segnali tipici:**
 - Report automatici in archivio senza lettori
-- Dashboard con 0 views nelle ultime 4 settimane
+- Dashboard con 0 visualizzazioni nelle ultime 4 settimane
 - Meeting ricorrenti senza agenda e senza decisioni
 - Documentazione prodotta "perché il processo lo richiede"
 
 **Metrica quantitativa**: % di report/dashboard con zero visualizzazioni in 30 giorni.
 Per i meeting: % meeting senza decisioni documentate nell'ultimo mese.
 
-**Bisogno indiretto associato (v2.1)**: **Indirettamente.** L'overproduction
-non genera direttamente "lavoro di trazione" sul cliente esterno — è waste
-auto-prodotto. Ma genera un effetto secondario: gli output sovraprodotti
-vengono "ignorati" sistematicamente, e questo porta a richieste tipo
-"servirebbe un report più semplice" o "questo dashboard non lo guarda
-nessuno, possiamo averne uno utile?". Lavoro di rimedio che si attiverebbe
-meno se si producesse meno e meglio dall'inizio.
+**Bisogno indiretto associato**: **Indirettamente.** L'overproduction non genera "lavoro di trazione" diretto sul
+cliente esterno: è uno spreco che il processo produce da sé. Ma ha un effetto secondario: le persone ignorano
+sistematicamente gli output prodotti in eccesso. Questo porta a richieste come "servirebbe un report più semplice".
+Oppure: "questa dashboard non lo guarda nessuno, possiamo averne una utile?". Se si producesse meno e meglio
+dall'inizio, questo lavoro di rimedio sarebbe minore.
 
 ---
 
 ## Muda 4 — DEFECTS (Difetti)
 
-**Definizione**: rework causato da processi mal disegnati. Errori ripetitivi.
-Incidenti di sicurezza da configurazioni errate. Formazione senza impatto.
+**Definizione**: rework (rilavorazione) causato da processi mal disegnati. Errori ripetitivi. Incidenti di sicurezza
+causati da configurazioni errate. Formazione senza impatto.
 
 **Domande diagnostiche:**
 - "Quante volte capita di dover rifare un lavoro già fatto? Con quale frequenza?"
 - "Ci sono errori che si ripetono ciclicamente (ogni settimana/mese)?"
-- "Qual è il tasso di rework nel processo? (task riaperti, bug ritornanti, incidenti ricorrenti)"
+- "Qual è il tasso di rework nel processo? (task riaperti, bug che ritornano, incidenti ricorrenti)"
 - "La formazione fatta nell'ultimo anno ha prodotto un cambiamento visibile nei comportamenti?"
 
 **Segnali tipici:**
 - "L'abbiamo già corretto la settimana scorsa" (e torna)
-- Stessi errori, stesse root cause
+- Stessi errori, stesse root cause (cause radice)
 - Incidenti ricorrenti con la stessa categoria
 - Formazione erogata senza follow-up comportamentale
 
@@ -176,20 +173,18 @@ Incidenti di sicurezza da configurazioni errate. Formazione senza impatto.
 Per cybersecurity: % incidenti con root cause ricorrente.
 Per formazione: % partecipanti che applicano dopo 30 giorni (se misurabile).
 
-**Bisogno indiretto associato (v2.1)**: **Sì.** Ogni difetto genera lavoro
-di comunicazione attorno alla correzione: richieste di status sulla
-riparazione, comunicazioni di scuse al cliente, post-mortem, follow-up,
-report di affidabilità verso il management. È meno visibile del muda
-primario (il rework) ma cumulativamente significativo. Particolarmente
-costoso quando i difetti sono ricorrenti — il lavoro di trazione diventa
-una routine permanente.
+**Bisogno indiretto associato**: **Sì.** Ogni difetto genera lavoro di comunicazione attorno alla correzione:
+richieste di status sulla riparazione, comunicazioni di scuse al cliente, post-mortem, follow-up, report di
+affidabilità verso il management. Questo lavoro è meno visibile del muda primario (il rework), ma nel complesso è
+significativo. Costa in modo particolare quando i difetti sono ricorrenti: il lavoro di trazione diventa una routine
+permanente.
 
 ---
 
 ## Muda 5 — MOTION (Movimento inutile)
 
-**Definizione**: context switching. Meeting inutili. Complessità organizzativa.
-Tempo speso a cercare informazioni invece che a usarle.
+**Definizione**: context switching (cambio continuo di contesto). Meeting inutili. Complessità organizzativa. Tempo
+speso a cercare informazioni invece che a usarle.
 
 **Domande diagnostiche:**
 - "Quanti tool diversi usa il team quotidianamente? Più di 5?"
@@ -206,19 +201,17 @@ Tempo speso a cercare informazioni invece che a usarle.
 **Metrica quantitativa**: ore/settimana in meeting vs. ore in lavoro produttivo.
 Secondaria: numero di tool attivi per utente/giorno.
 
-**Bisogno indiretto associato (v2.1)**: **Tipicamente no.** Motion è waste
-interno al team che vive il processo — il cliente esterno non lo percepisce
-direttamente. Non genera quindi richieste esterne di "trazione". Però attenzione:
-l'effetto secondario è il **burnout dei team**, che a sua volta genera turnover,
-onboarding ripetuto, knowledge loss. È un costo indiretto che si vede sul
-medio periodo, non come "lavoro di trazione" immediato.
+**Bisogno indiretto associato**: **Tipicamente no.** Motion è uno spreco interno al team che vive il processo. Il
+cliente esterno non lo percepisce direttamente, quindi non genera richieste esterne di "trazione". Attenzione però
+all'effetto secondario: il **burnout dei team**. Il burnout genera turnover, onboarding ripetuto e perdita di
+conoscenza. È un costo indiretto che si vede sul medio periodo, non un "lavoro di trazione" immediato.
 
 ---
 
 ## Muda 6 — INVENTORY (Scorte)
 
-**Definizione**: licenze software inutilizzate. Tech debt accumulato.
-Backlog infiniti. Progetti zombie.
+**Definizione**: licenze software inutilizzate. Tech debt (debito tecnico) accumulato. Backlog infiniti. Progetti
+zombie.
 
 **Domande diagnostiche:**
 - "Quante licenze software sono attive? Quante effettivamente usate?"
@@ -236,13 +229,11 @@ Backlog infiniti. Progetti zombie.
 Secondaria: età media del backlog (in giorni). Numero di progetti senza
 progressi documentati negli ultimi 90 giorni.
 
-**Bisogno indiretto associato (v2.1)**: **Indirettamente.** Il backlog gonfio
-genera richieste ricorrenti da parte di chi ha cose in coda: "a che punto è
-la mia richiesta X?", "questa feature è ancora in pipeline?", "il mio
-progetto è abbandonato?". Più il backlog è vecchio e illeggibile, più lavoro
-di "scavo nel backlog" si genera per rispondere a queste richieste. Le
-licenze inutilizzate non generano trazione diretta — ma costano e occupano
-attenzione amministrativa (audit, rinnovi, valutazione di valore).
+**Bisogno indiretto associato**: **Indirettamente.** Il backlog gonfio genera richieste ricorrenti da parte di chi ha
+cose in coda: "a che punto è la mia richiesta X?", "questa feature è ancora in pipeline?", "il mio progetto è
+abbandonato?". Più il backlog è vecchio e illeggibile, più tempo serve per cercare le risposte. Le licenze
+inutilizzate non generano trazione diretta. Però costano e occupano attenzione amministrativa (audit, rinnovi,
+valutazione di valore).
 
 ---
 
@@ -266,14 +257,11 @@ tra sistemi. Dati copiati manualmente.
 **Metrica quantitativa**: numero di handoff per processo end-to-end.
 Secondaria: numero di sistemi in cui la stessa informazione è duplicata.
 
-**Bisogno indiretto associato (v2.1)**: **Sì.** Ogni handoff genera un punto
-di potenziale richiesta di status: "ho passato la richiesta a X, a che punto
-è?". Le duplicazioni di dati tra sistemi generano richieste di
-riconciliazione ("ma allora qual è il dato giusto?"). Con N handoff in
-sequenza, l'unità di flusso può essere oggetto di N×K richieste di status
-durante il suo attraversamento, dove K è la frequenza con cui chi ha
-consegnato vuole sapere a che punto è. Riducendo gli handoff si elimina
-proporzionalmente questo lavoro.
+**Bisogno indiretto associato**: **Sì.** Ogni handoff crea un punto in cui può nascere una richiesta di status: "ho
+passato la richiesta a X, a che punto è?". Le duplicazioni di dati tra sistemi generano richieste di riconciliazione
+("ma allora qual è il dato giusto?"). Con N handoff in sequenza, l'unità di flusso può ricevere N×K richieste di
+status durante il suo attraversamento. K è la frequenza con cui chi ha consegnato vuole sapere a che punto è. Se
+riduci gli handoff, riduci questo lavoro in proporzione.
 
 ---
 
@@ -283,9 +271,8 @@ proporzionalmente questo lavoro.
 nei silos. Idee che muoiono perché "non è nel mio perimetro." Team che eseguono
 senza capire il perché.
 
-**Nota**: questo è il classico 8° muda della scuola lean occidentale, qui adattato
-al contesto digitale. L'AI rischia di amplificarlo: se non liberi le persone per
-il pensiero di alto livello, l'automazione produce spreco più veloce.
+**Nota**: questo è il classico 8° muda della scuola lean occidentale, qui adattato al contesto digitale. L'AI rischia
+di amplificarlo. Se non liberi le persone per il pensiero di alto livello, l'automazione produce spreco più veloce.
 
 **Domande diagnostiche:**
 - "Le persone senior del team quanto tempo passano su task operativi vs. strategici?"
@@ -299,30 +286,28 @@ il pensiero di alto livello, l'automazione produce spreco più veloce.
 - "Non è di mia competenza" come risposta abituale
 - Nessuno chiede "perché lo facciamo?"
 - Idee che non trovano spazio perché non rientrano nel perimetro formale
-- Automazione di task che avrebbe potuto liberare tempo per pensiero strategico,
-  ma che invece ha solo spostato le persone su altri task operativi
+- Automazione di task che poteva liberare tempo per il pensiero strategico, ma ha solo spostato le persone su altri
+  task operativi
 
 **Metrica quantitativa**: % tempo senior su task operativi vs. strategici.
 Secondaria: numero di idee di miglioramento proposte dal team negli ultimi 90 giorni.
 
-**Bisogno indiretto associato (v2.1)**: **Tipicamente no.** È un muda interno
-organizzativo: il "danno" sta nella persona/talento non valorizzato, non in
-un flusso che genera richieste esterne di trazione. Però gli effetti
-collaterali sono significativi sul medio termine: disengagement, perdita di
-talento (turnover), declino della cultura organizzativa, fuga delle persone
-più capaci verso contesti più stimolanti. Non lavoro di trazione, ma costo
-strategico.
+**Bisogno indiretto associato**: **Tipicamente no.** È un muda interno organizzativo. Il "danno" sta nella persona o
+nel talento non valorizzato, non in un flusso che genera richieste esterne di trazione. Però gli effetti collaterali
+sono significativi sul medio termine: disengagement (perdita di coinvolgimento), perdita di talento (turnover),
+declino della cultura organizzativa, fuga delle persone più capaci verso contesti più stimolanti. Non è lavoro di
+trazione, ma è un costo strategico.
 
 ---
 
 ## Muda 9 — PERFECTION TRAP (Trappola della perfezione)
 
-**Definizione**: cercare il prodotto perfetto invece del MVP. Feature che mancano
-sempre. Iterazioni infinite senza utenti reali. Sunk cost fallacy.
+**Definizione**: cercare il prodotto perfetto invece dell'MVP (Minimum Viable Product, il prodotto minimo
+utilizzabile). Feature che mancano sempre. Iterazioni infinite senza utenti reali. Sunk cost fallacy: continuare solo
+perché si è già investito.
 
-**Nota**: questo è un muda ORIGINALE del DLF, nato dall'osservazione che nel digitale
-il ciclo di feedback non è fisico come nel manufacturing — si può iterare all'infinito
-senza mai toccare la realtà.
+**Nota**: questo è un muda ORIGINALE del DLF. Nasce da un'osservazione: nel digitale il ciclo di feedback non è fisico
+come nel manufacturing. Si può iterare all'infinito senza mai toccare la realtà.
 
 **Domande diagnostiche:**
 - "C'è qualche progetto o iniziativa che è 'quasi pronto' da più di 3 mesi?"
@@ -343,13 +328,11 @@ Secondaria: tempo medio dal primo commit/draft al primo utente reale.
 Se il rapporto rilasci/90 giorni è < 1 e il time-to-user è > 90 giorni,
 la Perfection Trap è probabile.
 
-**Bisogno indiretto associato (v2.1)**: **Sì.** Rilasci lenti o assenti
-generano un flusso continuo di richieste tipo "quando arriva X?", "siete
-ancora in tempo?", "ce la facciamo per la deadline?". Genera review di
-stato infinite, riunioni di "allineamento sulla data", comunicazioni di
-slippage. Il muda primario (perfezionismo che non rilascia) genera
-quindi un muda secondario potente: la macchina della comunicazione di
-slittamento, che cresce esponenzialmente con il ritardo accumulato.
+**Bisogno indiretto associato**: **Sì.** Rilasci lenti o assenti generano un flusso continuo di richieste: "quando
+arriva X?", "siete ancora in tempo?", "ce la facciamo per la deadline?". Generano anche review di stato infinite,
+riunioni di "allineamento sulla data" e comunicazioni di ritardo. Il muda primario (perfezionismo che non rilascia)
+genera quindi un muda secondario potente: la comunicazione degli slittamenti. Questo lavoro cresce esponenzialmente
+con il ritardo accumulato.
 
 ---
 
@@ -364,7 +347,7 @@ Data: [data]
 |---|---|---|---|---|---|
 | 1 | Overprocessing | [X] | [evidenza] | [step a valore / totali = X%] | Sì |
 | 2 | Waiting | [X] | [evidenza] | [% tempo in attesa = X%] | Sì (principale) |
-| 3 | Overproduction | [X] | [evidenza] | [% report 0 views = X%] | Indirettamente |
+| 3 | Overproduction | [X] | [evidenza] | [% report 0 visualizzazioni = X%] | Indirettamente |
 | 4 | Defects | [X] | [evidenza] | [rework rate = X%] | Sì |
 | 5 | Motion | [X] | [evidenza] | [% tempo meeting = X%] | No |
 | 6 | Inventory | [X] | [evidenza] | [% licenze inutilizzate = X%] | Indirettamente |
@@ -379,10 +362,10 @@ TOP 3 MUDA PER IMPATTO:
 2. [Muda Y] (score [N]) — impatto su: [quale dimensione DLI] — bisogno indiretto: [sì/no]
 3. [Muda Z] (score [N]) — impatto su: [quale dimensione DLI] — bisogno indiretto: [sì/no]
 
-NOTA DI LETTURA (v2.1):
-I muda con bisogno indiretto "Sì" hanno PRIORITÀ DI INTERVENTO perché
-eliminandoli si elimina anche il lavoro di trazione (status update,
-escalation, dashboard di tracking, ecc.). Doppio dividendo.
+NOTA DI LETTURA:
+I muda con bisogno indiretto "Sì" hanno PRIORITÀ DI INTERVENTO.
+Se li elimini, elimini anche il lavoro di trazione (status update,
+escalation, dashboard di tracking, ecc.). È il doppio dividendo.
 ```
 
 Dopo il Muda Assessment, prosegui con Step 4 (Calcolo DLI) nel file

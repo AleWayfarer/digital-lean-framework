@@ -10,7 +10,7 @@ license: CC BY-NC-ND 4.0
 # Sprint Kaizen — Guida Operativa e Template (v2.3)
 
 Il miglioramento non è un progetto — è un'abitudine.
-Il DLF struttura il Kaizen in sprint di 2 settimane con rituali definiti.
+Il DLF struttura il Kaizen (miglioramento continuo) in sprint di 2 settimane con rituali definiti.
 
 **Cosa cambia in v2.3** (bozza): testo riscritto con le regole di linguaggio del DLF. Rituali, principi e metriche non
 cambiano. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
@@ -31,24 +31,23 @@ cambiano. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
 
 ## <a name="principi"></a>Principi dello Sprint Kaizen
 
-1. **Affettare l'elefante**: nessun intervento deve essere più grande di ciò che
-   un team può completare in 2 settimane. Se è più grande, va spezzato.
-2. **Misurare prima di partire**: definisci le metriche di successo PRIMA dello sprint,
-   non dopo. Altrimenti il successo diventa soggettivo.
-3. **Owner singolo**: ogni intervento ha un owner (una persona, non un team).
-   Il team supporta, l'owner risponde.
-4. **Collegamento esplicito al DLI**: ogni sprint deve dichiarare quale dimensione
-   del DLI impatta e come.
-5. **Ritmo, non eroismo**: la potenza del Kaizen è la cadenza, non il singolo sprint
-   brillante. 26 sprint/anno battono 2 progetti da 6 mesi.
-6. **(v2.1) Sprint senza dashboard di flow = JIT cieco — non parte**: ogni
-   sprint dichiara dove sta il dashboard di flow (lead time, WIP, throughput)
-   e almeno una soglia di anomaly detection. Se non si sa dove guardare il
-   flow mentre lo si modifica, lo sprint è teatro lean.
-7. **(v2.1) La retrospettiva produce uno standard**: il miglioramento si
-   propaga solo se diventa standard aggiornato. Se la retrospettiva non
-   produce un aggiornamento di runbook/template/checklist, il miglioramento
-   è personale e non si propaga (capacità evolutiva, DLF v2.5 Sez 10.5.2).
+1. **Affettare l'elefante**: nessun intervento deve essere più grande di ciò che un team può completare in 2
+   settimane. Se è più grande, dividilo.
+2. **Misurare prima di partire**: definisci le metriche di successo PRIMA dello sprint, non dopo. Altrimenti il
+   successo diventa soggettivo.
+3. **Owner singolo**: ogni intervento ha un owner, cioè un responsabile (una persona, non un team). Il team supporta,
+   l'owner risponde.
+4. **Collegamento esplicito al DLI**: in ogni sprint, dichiara quale dimensione del DLI (Digital Lean Index) impatti e
+   come.
+5. **Ritmo, non eroismo**: la forza del Kaizen è la cadenza, non il singolo sprint brillante. 26 sprint/anno battono 2
+   progetti da 6 mesi.
+6. **Sprint senza dashboard di flow = JIT cieco — non parte** (JIT: Just in Time). In ogni sprint, dichiara dove sta
+   la dashboard di flow: throughput time (il tempo totale di attraversamento), WIP (Work in Progress, il lavoro in
+   corso), throughput. Dichiara anche almeno una soglia di anomaly detection (rilevamento delle anomalie). Se
+   modifichi il flow senza sapere dove guardarlo, lo sprint è teatro lean.
+7. **La retrospettiva produce uno standard**: il miglioramento si propaga solo se diventa uno standard aggiornato. Se
+   la retrospettiva non aggiorna un runbook, un template o una checklist, il miglioramento resta personale (capacità
+   evolutiva, DLF v2.5 Sez 10.5.2).
 
 ---
 
@@ -68,33 +67,32 @@ cambiano. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
 
 **1. Obiettivo dello sprint (una frase)**
 - Domanda: "Cosa vuoi ottenere in queste 2 settimane? Dillo in una frase."
-- Se la frase è vaga ("migliorare il processo"), sfida: "Migliorare cosa,
-  specificamente? Quale muda aggredisci? Quale metrica muovi?"
+- Se la frase è vaga ("migliorare il processo"), chiedi: "Migliorare cosa, di preciso? Quale muda aggredisci? Quale
+  metrica muovi?"
 
 **2. Interventi concreti (1-3 max)**
 Per ciascun intervento:
 - Cosa fai (descrizione operativa)
 - Chi è l'owner
 - Done when (criterio di completamento)
-- Se l'intervento è > 2 settimane: "Troppo grande. Come lo spezziamo?"
+- Se l'intervento è > 2 settimane, chiedi: "Troppo grande. Come lo spezziamo?"
 
 **3. Metriche di successo**
 - Domanda: "Come saprai che ha funzionato? Quale numero cambia?"
 - Ogni metrica deve avere: baseline (valore attuale) e target (valore atteso)
-- Se la metrica non è misurabile: "Se non puoi misurarlo, come fai a sapere
-  che è migliorato?"
+- Se la metrica non è misurabile, chiedi: "Se non puoi misurarlo, come fai a sapere che è migliorato?"
 
 **4. Collegamento al DLI**
 - Domanda: "Quale dimensione del DLI impatti con questo sprint?"
   (Waste Score, Flow Ratio, Complexity Score, Value Alignment)
 - DLI attuale → DLI target atteso
 
-**5. (v2.1) Dichiarazione Jidoka digitale — Pillar 5**
-- "Dove sta il dashboard di flow per questo sprint? (Link, cruscotto, board fisica)"
-- "Quale soglia di anomaly detection è attiva? Su quale metrica (WIP, lead time, throughput)?"
-- "Se nessuno dei tre interventi sposta un quality gate da 'a valle' a 'built-in', perché?"
-- Se manca il dashboard di flow: il primo intervento dello sprint diventa
-  introdurre il dashboard. *Sprint senza visibilità di flow = JIT cieco.*
+**5. Dichiarazione Jidoka digitale — Pillar 5**
+- "Dove sta la dashboard di flow per questo sprint? (Link, cruscotto, board fisica)"
+- "Quale soglia di anomaly detection è attiva? Su quale metrica (WIP, throughput time, throughput)?"
+- "Se nessuno dei tre interventi sposta un quality gate (controllo di qualità) da 'a valle' a 'built-in', perché?"
+- Se manca la dashboard di flow, il primo intervento dello sprint è introdurlo. *Sprint senza visibilità di flow = JIT
+  cieco.*
 
 ### Output Sprint Planning:
 
@@ -118,7 +116,7 @@ COLLEGAMENTO DLI:
 • Dimensione impattata: [quale]
 • DLI attuale: [X] → DLI target: [Y]
 
-JIDOKA (v2.1):
+JIDOKA:
 • Dashboard di flow: [link/luogo]
 • Soglie attive: [metrica → soglia]
 • Quality gate spostato a built-in (se applicabile): [quale]
@@ -135,24 +133,24 @@ RITUALI SCHEDULATI:
 ### Struttura (3 domande per persona):
 
 **1. Cosa è stato fatto dall'ultimo stand-up?**
-- Focus su fatti, non su intenzioni. "Ho fatto X" non "sto lavorando su X."
+- Riporta fatti, non intenzioni. "Ho fatto X", non "sto lavorando su X".
 
 **2. Cosa faremo questa settimana?**
-- Azioni concrete con deadline infrasettimanali.
+- Indica azioni concrete con deadline infrasettimanali.
 
 **3. Blocchi e dipendenze?**
 - Cosa ti ferma? Di chi/cosa hai bisogno?
-- Se un blocco dura > 3 giorni: escalation immediata.
+- Se un blocco dura > 3 giorni, attiva subito l'escalation.
 
 **4. Aggiornamento rapido metriche**
 - Dove siamo rispetto al target? On track / off track / bloccato.
 
-**5. (v2.1) Verifica del flow — Pillar 5**
-- "Cosa dice il dashboard di flow questa settimana?" (lead time corrente,
-  WIP corrente, throughput corrente vs baseline)
+**5. Verifica del flow — Pillar 5**
+- "Cosa dice la dashboard di flow questa settimana?" (throughput time corrente, WIP corrente, throughput corrente vs
+  baseline)
 - "Sono scattate soglie di anomaly detection? Quali? Cosa hanno attivato?"
-- Se il dashboard mostra deviazione ma nessuna azione è stata attivata, è
-  segnale che il dispositivo Jidoka è teorico — discuterne nello stand-up.
+- Se la dashboard mostra una deviazione ma nessuno ha attivato un'azione, il dispositivo Jidoka è solo teorico.
+  Discutine nello stand-up.
 
 ### Output Stand-up:
 
@@ -183,11 +181,11 @@ FOCUS SETTIMANA:
 
 **1. Obiettivo raggiunto?**
 - Sì / Parzialmente / No
-- Con dati, non con impressioni.
+- Rispondi con dati, non con impressioni.
 
 **2. Metriche: baseline → risultato**
 - Per ogni metrica: valore di partenza → valore attuale → target → delta
-- Se off track: perché? Root cause, non scuse.
+- Se la metrica è off track: perché? Cerca la root cause (causa radice), non scuse.
 
 **3. DLI aggiornato**
 - Ricalcola le dimensioni impattate
@@ -195,17 +193,16 @@ FOCUS SETTIMANA:
 
 ### Parte 2 — Retrospettiva (30 min): apprendimento
 
-**4 domande (mantenute da v2.0):**
+**4 domande:**
 1. **Cosa ha funzionato?** (da ripetere)
 2. **Cosa non ha funzionato?** (da cambiare)
 3. **Cosa abbiamo imparato?** (insight)
 4. **Cosa cambiamo nel prossimo sprint?** (azione concreta)
 
-**5ª domanda (v2.1) — Standardizzazione**
-5. **Cosa di questo sprint diventa nuovo standard?** Quale runbook, template,
-   checklist, definition of done, playbook va aggiornato?
-   *Senza standardizzazione, il miglioramento è personale e non si propaga.
-   Capacità evolutiva (DLF v2.5 Sez 10.5.2).*
+**5ª domanda — Standardizzazione**
+5. **Cosa di questo sprint diventa nuovo standard?** Quale runbook, template, checklist, definition of done o playbook
+   va aggiornato? *Senza standardizzazione, il miglioramento è personale e non si propaga. Capacità evolutiva (DLF
+   v2.5 Sez 10.5.2).*
 
 ### Output Review + Retro:
 
@@ -227,7 +224,7 @@ DLI:
 • Pre-sprint: [X] → Post-sprint: [Y] → Delta: [+/- Z]
 • Dimensioni mosse: [quali]
 
-JIDOKA (v2.1):
+JIDOKA:
 • Dashboard di flow letto regolarmente? [sì/no — frequenza]
 • Soglie scattate durante lo sprint: [quali — cosa hanno attivato]
 
@@ -237,7 +234,7 @@ RETROSPETTIVA:
 💡 Cosa abbiamo imparato: [...]
 🔄 Cosa cambiamo: [...]
 
-STANDARDIZZAZIONE (v2.1):
+STANDARDIZZAZIONE:
 📒 Nuovo/aggiornato standard: [runbook / template / checklist / DoD / playbook]
 📒 Owner del nuovo standard: [chi mantiene]
 📒 Comunicazione del nuovo standard: [a chi va comunicato, come]
@@ -251,7 +248,7 @@ STANDARDIZZAZIONE (v2.1):
 
 ## <a name="collegamento-dli"></a>Come collegare lo sprint al DLI
 
-Ogni sprint deve dichiarare esplicitamente:
+In ogni sprint, rispondi in modo esplicito a queste domande:
 
 | Domanda | Perché |
 |---|---|
@@ -280,12 +277,11 @@ Mappatura muda → dimensione DLI:
 
 1. **Max 3 interventi per sprint**: se ne metti di più, non ne completi nessuno.
 2. **Ogni intervento ha UN owner**: non "il team". Una persona.
-3. **Se non puoi misurarlo, non metterlo nello sprint**: trova la metrica prima.
-4. **Stand-up = 15 minuti MAX**: se serve di più, c'è un problema di scope.
-5. **Review con stakeholder**: non solo il team. Chi riceve il valore del processo
-   deve vedere i risultati.
+3. **Se non puoi misurarlo, non metterlo nello sprint**: trova prima la metrica.
+4. **Stand-up = 15 minuti MAX**: se serve di più, c'è un problema di scope (perimetro).
+5. **Review con stakeholder**: non solo il team. Chi riceve il valore del processo deve vedere i risultati.
 6. **La retro produce almeno 1 cambiamento**: altrimenti è un rituale vuoto.
-7. **Sprint consecutivi**: il prossimo sprint si pianifica alla fine del precedente.
-   Mai gap tra sprint — il Kaizen è continuo.
-8. **Documentare i delta**: il valore dello Sprint Kaizen si vede nel tempo,
-   non nel singolo sprint. Tieni traccia dei DLI sprint su sprint.
+7. **Sprint consecutivi**: pianifica il prossimo sprint alla fine del precedente. Non lasciare intervalli tra gli
+   sprint: il Kaizen è continuo.
+8. **Documentare i delta**: il valore dello Sprint Kaizen si vede nel tempo, non nel singolo sprint. Registra il DLI
+   di ogni sprint.

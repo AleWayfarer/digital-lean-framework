@@ -1,6 +1,6 @@
 # Guida Setup — Gem "Lean Advisor" per Gemini
 
-Porting della skill Claude `lean-advisor` (DLF v2.4) in un Gem Gemini.
+Porting della skill Claude `lean-advisor` (DLF v2.5) in un Gem Gemini.
 
 ## Contenuto del pacchetto
 
@@ -10,12 +10,12 @@ lean-advisor-gem/
 ├── GEM_SETUP_GUIDE.md             → questa guida
 └── knowledge/                     → 8 file da caricare come Knowledge
     ├── lean-advisor-istruzioni-complete.md   (versione integrale delle istruzioni)
-    ├── digital-lean-framework.md             (framework master v2.4)
+    ├── digital-lean-framework.md             (framework master v2.5)
     ├── assessment-dli.md
     ├── muda-checklist.md
     ├── sprint-kaizen.md
     ├── legge-zero-workflow.md
-    ├── ai-readiness-assessment.md            (bozza v0.1)
+    ├── ai-readiness-assessment.md            (bozza v0.2)
     └── guida-operativa.md
 ```
 
@@ -24,7 +24,7 @@ lean-advisor-gem/
 ## Setup passo-passo
 
 1. Vai su **gemini.google.com** → menu a sinistra → **Esplora Gems** → **Nuovo Gem** (la creazione è possibile solo da web, non da mobile)
-2. **Nome**: `Lean Advisor` (o `Lean Advisor — DLF v2.4`)
+2. **Nome**: `Lean Advisor` (o `Lean Advisor — DLF v2.5`)
 3. **Istruzioni**: apri `GEM_ISTRUZIONI.md`, copia tutto il contenuto e incollalo nel campo istruzioni. **NON usare "Use Gemini to re-write instructions"**: riscriverebbe il testo perdendo la fedeltà al framework
 4. **Knowledge** → **Aggiungi file**: carica gli 8 file della cartella `knowledge/`
    - Se l'upload di file `.md` fallisse, rinominali in `.txt` (il contenuto resta identico)
@@ -50,11 +50,11 @@ Se il Gem risponde con lezioni teoriche lunghe o fa tutte le domande insieme, le
 - **Nessun caricamento selettivo**: il Gem fa retrieval sui knowledge file; il recupero è probabilistico, non deterministico. Le istruzioni compensano indicando quale file consultare per ciascuna modalità
 - **Nessuna generazione file nativa**: il Gem produce markdown strutturato (o Canvas)
 - **Nessun trigger automatico**: il Gem si attiva solo aprendolo esplicitamente
-- **Governance versioni**: il Gem è uno snapshot della v2.4. Quando il framework evolve, i knowledge file vanno riaggiornati
+- **Governance versioni**: il Gem è uno snapshot della v2.5. Quando il framework evolve, i knowledge file vanno riaggiornati
 
 ## Aggiornamento futuro
 
 1. Scarica i file aggiornati da questo repository
 2. Modifica il Gem → sostituisci i file in Knowledge
-3. Aggiorna il riferimento di versione nelle istruzioni (cerca "v2.4")
+3. Aggiorna il riferimento di versione nelle istruzioni (cerca "v2.5")
 4. Ripeti lo smoke test

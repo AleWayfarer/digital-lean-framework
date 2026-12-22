@@ -15,7 +15,7 @@ lean-advisor-gem-en/
     ├── muda-checklist.md             (canonical Italian text)
     ├── sprint-kaizen.md              (canonical Italian text)
     ├── legge-zero-workflow.md        (canonical Italian text)
-    └── ai-readiness-assessment.md    (canonical Italian text, draft v0.1)
+    └── ai-readiness-assessment.md    (canonical Italian text, draft v0.2)
 ```
 
 The Gem answers in English and renders the Italian canonical texts through `terminology-en.md`.
@@ -23,7 +23,7 @@ The Gem answers in English and renders the Italian canonical texts through `term
 ## Steps
 
 1. Go to **gemini.google.com** → **Explore Gems** → **New Gem** (web only).
-2. **Name**: `Lean Advisor — DLF v2.4`.
+2. **Name**: `Lean Advisor — DLF v2.5`.
 3. **Instructions**: paste the full content of `GEM_INSTRUCTIONS.md`. **Do not use "Use Gemini to re-write instructions"**: it degrades fidelity to the framework.
 4. **Knowledge** → **Add files**: upload the 9 files in `knowledge/` (rename to `.txt` if `.md` uploads fail).
 5. Leave **Default tool** on "No default tool"; keep knowledge citations on.

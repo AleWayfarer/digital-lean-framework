@@ -1,13 +1,13 @@
 ---
 asset: ai-readiness-assessment
-version: 0.1
+version: 0.2
 status: bozza
-compatible-with: DLF v2.4 · Guida Operativa v1.4
+compatible-with: DLF v2.5 · Guida Operativa v1.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
 ---
 
-# AI Readiness Assessment — Bozza (v0.1)
+# AI Readiness Assessment — Bozza (v0.2)
 
 Asset operativo del track **AI Adoption** del DLF. Serve a rispondere a due domande su **un processo**:
 
@@ -15,11 +15,11 @@ Asset operativo del track **AI Adoption** del DLF. Serve a rispondere a due doma
 2. **Qual è il modello di applicazione dell'AI più adatto?** Conversazionale, AI in un passo del flusso, agentico;
    modello di frontiera o locale; fornitore esterno o soluzione costruita in casa. E con quale roadmap ci si arriva.
 
-> **Stato: bozza v0.1.** Il percorso e le scale sono una prima proposta, da provare sul campo prima di diventare
-> stabili. Non c'è ancora un indice composito: la v0.1 produce un **profilo** per dimensione e una decisione
+> **Stato: bozza v0.2.** Il percorso e le scale sono una prima proposta, da provare sul campo prima di diventare
+> stabili. Non c'è ancora un indice composito: la v0.2 produce un **profilo** per dimensione e una decisione
 > motivata (vedi "Perché ancora nessun indice composito").
 
-**Posizione nel framework.** L'asset estende il track AI Adoption (DLF v2.4 Sez 12.4, Guida Operativa v1.4 Sez 6.4)
+**Posizione nel framework.** L'asset estende il track AI Adoption (DLF v2.5 Sez 12.4, Guida Operativa v1.5 Sez 6.4)
 e ne applica la regola "process before model". Si mette fra il "processo pulito" (Legge Zero, Assessment DLI, Sprint
 Kaizen) e la scelta di "quale AI metterci". Non sostituisce nessun asset esistente e non cambia valori, pillar, muda né
 la formula del DLI.
@@ -413,7 +413,7 @@ quelle rimaste.
 
 **Il modello e dove gira:** frontiera esterno, aperto in ambiente dedicato, locale, ibrido (Step 2 e Step 6).
 
-**Regole di decisione (v0.1):**
+**Regole di decisione (v0.2):**
 
 1. **Cancello.** Se lo Step 0 non passa, nessuna AI nuova: la raccomandazione è lean. L'AI già in uso si tiene solo se
    rispetta le regole 2, 3, 6 e 8; altrimenti si corregge, si riduce o si spegne.
@@ -585,7 +585,7 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 
 Il DLI è un indice composito perché le sue dimensioni sono state messe alla prova sul campo. Qui non ancora: un numero
 unico darebbe una precisione falsa e nasconderebbe proprio i vincoli (dati, rischio, persone) che devono decidere.
-Nella v0.1 l'esito è il profilo e la decisione dello Step 9. Un indice potrà arrivare dopo le prime applicazioni, se
+Nella v0.2 l'esito è il profilo e la decisione dello Step 9. Un indice potrà arrivare dopo le prime applicazioni, se
 serve davvero a confrontare processi.
 
 ---
@@ -613,4 +613,3 @@ serve davvero a confrontare processi.
 - Il costo umano va misurato con le persone (un breve questionario) o stimato dal practitioner?
 - Il bilancio lean deve bloccare anche quando un solo muda sale di poco, o serve una tolleranza?
 - Le regole dello Step 9 vanno tradotte in una tabella di decisione completa?
-- Come si inserisce il percorso nella Guida Operativa (Sez 6.4)? Nel Lean Advisor è già un percorso del track AI Adoption.

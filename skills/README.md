@@ -29,6 +29,6 @@ Follow `GEM_SETUP_GUIDE.md` in the Gem folder. Do not use Gemini's "re-write ins
 
 ## Versioning
 
-All packages are snapshots of DLF v2.4. The files in `references/` and `knowledge/` are copies of the canonical texts in [`framework/it/`](../framework/it), with links to figures and PDFs pointing to this repository; when the framework changes, the packages are regenerated.
+All packages are snapshots of DLF v2.5 (draft). For the last stable version (v2.4) use the packages of release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1). The files in `references/` and `knowledge/` are copies of the canonical texts in [`framework/it/`](../framework/it), with links to figures and PDFs pointing to this repository; when the framework changes, the packages are regenerated.
 
 Licensed CC BY-NC-ND 4.0: you may use the skills as distributed; modified or rebranded versions may not be redistributed.
