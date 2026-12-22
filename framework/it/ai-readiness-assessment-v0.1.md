@@ -61,6 +61,11 @@ Ogni step ha il suo esito: un cancello (Step 0), un livello 0-3, un livello di a
 basso/medio/alto. Ogni esito porta una motivazione di una riga e la sua fonte: dato misurato, documento, intervista o
 stima. Le scale servono a ragionare, non a sommare: lo Step 9 le legge come vincoli.
 
+**Decide la persona.** Per l'idoneità del processo (Step 1) e il lock-in (Step 6) la regola propone un livello a partire
+dal fattore peggiore. Chi conduce l'assessment può cambiarlo, in più o in meno, scrivendo il motivo. Il report riporta
+il livello della regola, quello scelto, chi ha deciso e perché. Una skill o un agente può proporre la modifica, non
+deciderla.
+
 ---
 
 ## Step 0 — Legge Zero (cancello)
@@ -96,7 +101,8 @@ ottenere una roadmap (Step 10), il cui primo gradino non è AI.
 - **Alta:** tutti e cinque i fattori sono almeno a 2.
 - **Media:** tutti gli altri casi.
 
-Il costo dell'errore torna nello Step 3, dove limita l'autonomia.
+Il livello si può cambiare motivandolo ("Decide la persona"). Il costo dell'errore torna nello Step 3, dove limita
+l'autonomia.
 
 **Esito:** idoneità del processo (bassa, media, alta) e il passo del flusso in cui l'AI avrebbe più leva. La leva
 massima è sul bottleneck cognitivo ripetibile (Guida Operativa Sez 6.4).
@@ -222,6 +228,7 @@ Due assi indipendenti, da decidere in modo esplicito e non per inerzia:
 | Sovranità | Giurisdizione, residenza dei dati, continuità del fornitore |
 
 **Come si ricava il livello:** alto se almeno un fattore è a 3, medio se il massimo è 2, basso se nessuno supera 1.
+Il livello si può cambiare motivandolo ("Decide la persona").
 
 **Esito:** livello di lock-in (basso, medio, alto), scelta motivata sui due assi e **contromisure**: uno strato fra
 processo e modello che permetta di cambiarlo, un insieme di casi di prova proprio con cui confrontare i modelli, dati
@@ -342,12 +349,12 @@ scrivono la motivazione e la fonte, così chi legge distingue un dato misurato d
 |---|---|
 | Processo | Nome, unità di flusso, confini, data della valutazione |
 | Step 0 — Legge Zero | `passa` / `non passa` e azione lean richiesta |
-| Step 1 — Idoneità | Bassa · media · alta, con il passo a leva massima |
+| Step 1 — Idoneità | Bassa · media · alta, con il passo a leva massima; se cambiata: livello della regola, chi ha deciso, motivo |
 | Step 2 — Dati | Qualità 0-3 · vincolo `nessuno` / `contrattuale` / `perimetro` |
 | Step 3 — Autonomia ammessa | A0-A3 e dispositivi Jidoka richiesti |
 | Step 4 — Maturità | 0-3 e gap principali |
 | Step 5 — Costo totale | Economico (fascia, 12 mesi) · umano (basso, medio, alto) |
-| Step 6 — Lock-in | Basso · medio · alto, scelta sui due assi, contromisure |
+| Step 6 — Lock-in | Basso · medio · alto, scelta sui due assi, contromisure; se cambiato: livello della regola, chi ha deciso, motivo |
 | Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
 | Step 9 — Modello | Interazione × dove gira × sourcing, alternative scartate |
