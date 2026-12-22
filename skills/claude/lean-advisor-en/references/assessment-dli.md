@@ -700,7 +700,7 @@ INTERVENTO 1 (priorità massima):
 • Dimensione DLI impattata: [quale]
 • Leva fisica del flusso: [bottleneck / WIP / variabilità / nessuna]
 • Azione matrice-aware (transizione [X]→[Y]): [tipo azione coerente]
-• Componente Jidoka: [dashboard di flow introdotto / soglia attivata / quality gate spostato a built-in]
+• Componente Jidoka: [dashboard di flow introdotta / soglia attivata / quality gate spostato a built-in]
 • Done when: [criterio]
 
 INTERVENTO 2: [...stessi campi...]
@@ -708,7 +708,7 @@ INTERVENTO 3: [...stessi campi...]
 
 REGOLA APPLICATA: il primo intervento muove [bottleneck/WIP/variabilità].
 FONTE DOMINANTE AGGREDITA: [quale fonte, da quali interventi].
-COERENZA JIDOKA: dashboard di flow attivo? Soglie attive? Quality gate built-in attivi? [sì/parziale/no]
+COERENZA JIDOKA: dashboard di flow attiva? Soglie attive? Quality gate built-in attivi? [sì/parziale/no]
 COERENZA MATRICE: tutti gli interventi sono coerenti con la transizione [X]→[Y].
 
 FRONTIERA RAGGIUNGIBILE:

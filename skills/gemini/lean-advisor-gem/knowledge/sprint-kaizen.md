@@ -91,7 +91,7 @@ Per ciascun intervento:
 - "Dove sta la dashboard di flow per questo sprint? (Link, cruscotto, board fisica)"
 - "Quale soglia di anomaly detection è attiva? Su quale metrica (WIP, throughput time, throughput)?"
 - "Se nessuno dei tre interventi sposta un quality gate (controllo di qualità) da 'a valle' a 'built-in', perché?"
-- Se manca la dashboard di flow, il primo intervento dello sprint è introdurlo. *Sprint senza visibilità di flow = JIT
+- Se manca la dashboard di flow, il primo intervento dello sprint è introdurla. *Sprint senza visibilità di flow = JIT
   cieco.*
 
 ### Output Sprint Planning:
