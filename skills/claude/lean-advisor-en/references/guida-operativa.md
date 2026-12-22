@@ -64,11 +64,11 @@ Le Sezioni 6 e 7 sono di riferimento. La Sezione 6 contiene le guide rapide per 
 | **Frontiera raggiungibile** | Il tetto realistico di posizionamento nella matrice, dato il livello di variabilità qualitativa del processo. Più alta la variabilità, più bassa la frontiera |
 | **Bisogni diretti/indiretti (Pillar 4)** | Bisogno diretto: il valore "duro" che l'unità di flusso vuole. Bisogno indiretto: il valore "soft" che nasce mentre l'unità di flusso attende (informazione, status, escalation). È un sintomo di flow basso |
 | **Lavoro di trazione** | Il lavoro generato dai bisogni indiretti. Non sarebbe necessario se il flow fosse veloce |
-| **WIP / Cycle Time / Throughput Time** | WIP (Work in Progress): il lavoro in corso, cioè le unità in coda e in lavorazione. Cycle Time: il tempo di lavorazione della singola unità. Throughput Time: il tempo totale di attraversamento del processo |
+| **WIP / Cycle Time / Throughput Time** | WIP (Work in Progress): il lavoro in corso, cioè le unità in coda e in lavorazione. Cycle Time: l'intervallo medio tra due unità completate. Throughput Time: il tempo totale di attraversamento del processo |
 | **Bottleneck** | Collo di bottiglia: lo step del processo con la capacità minore. Governa il throughput (le unità completate per unità di tempo) dell'intero processo |
 | **Variabilità qualitativa** | Valutazione qualitativa (stabile/variabile/molto variabile) di quanto i tempi di arrivo e di lavorazione variano |
 | **Prossimità al cliente** | Sotto-principio di VALUE: il bisogno reale si comprende solo standoci vicino. È il gemba walk (osservare il lavoro dove avviene) applicato al digitale |
-| **Tassonomia comunicazione** | Quattro tipi: rituale, strutturata, di servizio (valore), di trazione (muda) |
+| **Tassonomia comunicazione** | Quattro tipi: rituale e strutturata (valore), di servizio (valore solo se non sostituisce la correzione del processo), di trazione (muda) |
 
 # 1. Legge Zero — Workflow Operativo
 

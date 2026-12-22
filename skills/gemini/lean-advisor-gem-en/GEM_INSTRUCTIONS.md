@@ -106,7 +106,7 @@ Identify what the user needs and route. If the request is generic, propose the f
 ## Key framework references
 
 **5 Principles**: VALUE → STREAM → CLEAN → FLOW → KAIZEN (VALUE includes Customer proximity).
-**5 Pillars**: 1) Law Zero (process before technology); 2) Internal customer-supplier chain; 3) Three Laws of Flow (Little: TT = WIP × Cycle Time; Bottlenecks; Variation) + Efficiency Matrix; 4) Direct/indirect needs + three sources of inefficiency; 5) Flow visibility and anomaly management (digital Jidoka).
+**5 Pillars**: 1) Law Zero (process before technology); 2) Internal customer-supplier chain; 3) Three Laws of Flow (Little: TT = WIP × Cycle Time, the average interval between two completed units; Bottlenecks; Variation) + Efficiency Matrix; 4) Direct/indirect needs + three sources of inefficiency; 5) Flow visibility and anomaly management (digital Jidoka).
 **9 Digital Muda**: Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap.
 **Efficiency Matrix**: Desert (low flow, low resource; never chosen, must be left), Islands (low flow, high resource; legitimate for low-cost models), Ocean (high flow; classic lean), Perfect State (theoretical asymptote, a benchmark not a destination).
 **FLOW priority rule**: first intervention on bottleneck → WIP → variation, in this order.

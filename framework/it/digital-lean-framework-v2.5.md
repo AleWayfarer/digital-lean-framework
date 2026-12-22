@@ -340,7 +340,7 @@ Il valore "lavoro in team" combatte questa deriva. Il DLF chiede esplicitamente 
 
 ## 4.2 Comunicazione
 
-La comunicazione strutturata è la linfa del lean. Senza, il flusso si interrompe, le decisioni non viaggiano, le anomalie non emergono, l'apprendimento non si accumula. Ma "comunicazione" non è una categoria unica. Il DLF ne distingue quattro tipi, perché 2 sono valore e 2 sono muda.
+La comunicazione strutturata è la linfa del lean. Senza, il flusso si interrompe, le decisioni non viaggiano, le anomalie non emergono, l'apprendimento non si accumula. Ma "comunicazione" non è una categoria unica. Il DLF ne distingue quattro tipi: due sono sempre valore, uno lo è a una condizione, uno è muda.
 
 **Tassonomia della comunicazione lean:**
 
@@ -348,7 +348,7 @@ La comunicazione strutturata è la linfa del lean. Senza, il flusso si interromp
 | --- | --- | --- | --- |
 | **Rituale** | Comunicazione cadenzata, prevedibile, con scopo dichiarato. | Sprint planning, stand-up del lunedì, sprint review, retrospettiva. | **Valore** |
 | **Strutturata** | Comunicazione formalizzata e tracciata, spesso asincrona. | Decision Record (Legge Zero), Value Stream Map, Report DLI, Sprint Card. | **Valore** |
-| **Di servizio** | Risposta a un bisogno reale del cliente che il processo non ha ancora soddisfatto. | Aiuto operativo, escalation legittima, gestione di una vera eccezione. | **Muda** |
+| **Di servizio** | Risposta a un bisogno reale del cliente che il processo non ha ancora soddisfatto. | Aiuto operativo, escalation legittima, gestione di una vera eccezione. | **Valore**, solo se non sostituisce la correzione del processo |
 | **Di trazione** | Comunicazione generata da flow basso. Sintomo, non valore. | "A che punto è X?", status update, dashboard di stato ticket, riunioni di review backlog, escalation di sollecito. | **Muda** |
 
 Distinguere è cruciale. Esempi di investimento in comunicazione di trazione: più riunioni di stato, dashboard più dettagliate, escalation più rapide, customer support più ampio per gestire i solleciti. Investire qui significa investire in muda, anche se sembra "servizio al cliente". La leva è ridurre il throughput time, non aumentare la comunicazione che lo nasconde.
@@ -518,13 +518,15 @@ Capirle è la differenza tra "fare lean" e "fare lean che funziona".
 
 **Throughput Time = Work In Progress × Cycle Time**
 
-In parole: il throughput time è il tempo che un'unità di flusso impiega ad attraversare un processo. Dipende da due fattori: il numero di unità in lavorazione contemporaneamente (WIP) e il tempo medio di lavorazione di ciascuna (Cycle Time).
+In parole: il throughput time è il tempo che un'unità di flusso impiega ad attraversare un processo. Dipende da due fattori: il numero di unità in lavorazione contemporaneamente (WIP) e l'intervallo medio tra due unità completate (Cycle Time).
+
+**Attenzione.** Il Cycle Time non è il tempo di lavorazione di una singola unità. I due valori coincidono solo se il processo lavora un'unità alla volta, senza pause. Esempio: quattro persone lavorano in parallelo e ogni ticket richiede 2 ore. Il team completa un ticket ogni 30 minuti, quindi il Cycle Time è 0,5 ore. Con 20 ticket in corso, il throughput time è 20 × 0,5 = 10 ore.
 
 **Analogia: la tangenziale.** Se ci sono 10 auto, ognuna scorre veloce. Se ce ne sono 200, ognuna avanza piano. La capacità della strada non cambia. Il tempo di passaggio della singola auto, invece, cresce con il numero di auto presenti.
 
 **Implicazione operativa.** Se vuoi accorciare il throughput time di un processo, hai due leve:
 
-- **ridurre il tempo medio di lavorazione (difficile, richiede ingegneria del processo)**
+- **ridurre il Cycle Time, cioè completare le unità più spesso (difficile, richiede ingegneria del processo)**
 
 - **ridurre il WIP (più rapido, richiede disciplina)**
 
@@ -536,11 +538,11 @@ Vale nel manufacturing pull, nelle metodologie Kanban e nelle pratiche di svilup
 
 - conta le unità in attesa o in lavorazione in un momento dato (WIP);
 
-- misura il tempo medio di lavorazione di una singola unità (Cycle Time);
+- calcola l'intervallo medio tra due unità completate (Cycle Time): dividi le ore lavorate per le unità completate, per esempio 8 ore / 16 ticket = 0,5 ore;
 
 - moltiplica i due valori.
 
-Il risultato è il throughput time atteso teorico. Il throughput time reale misurato spesso è più alto: la differenza è data da variabilità e bottleneck (vedi 7.2 e 7.3).
+Il risultato è il throughput time medio atteso, in ore lavorate. Vale se il WIP e il ritmo di completamento sono stabili nel periodo misurato. Una singola unità può impiegare molto di più: la differenza dipende da variabilità e bottleneck (vedi 7.2 e 7.3).
 
 ## 7.2 La Legge dei Colli di Bottiglia: Il throughput è governato dal sub-processo più lento
 
@@ -570,7 +572,7 @@ Più i tempi di arrivo o di lavorazione variano, più cresce il tempo di attesa 
 
 In termini semplici: se gli arrivi e i tempi sono perfettamente regolari, puoi spingere l'utilizzo molto in alto senza creare code. Se sono irregolari, anche utilizzi medi (70-80%) generano code che crescono fuori controllo.
 
-**Esempio.** Un team customer support con 5 persone riceve esattamente 1 chiamata ogni 10 minuti. Ogni chiamata dura esattamente 8 minuti. Questo team non avrà mai coda. Ora le chiamate arrivano "in media" 1 ogni 10 minuti, ma a volte 5 nello stesso quarto d'ora. A volte durano 2 minuti e a volte 25. Le code esplodono: non perché il team sia sottodimensionato in media, ma perché la variabilità le crea.
+**Esempio.** Una persona del customer support riceve esattamente 1 chiamata ogni 10 minuti. Ogni chiamata dura esattamente 8 minuti. L'utilizzo è dell'80% e non si forma mai coda. Ora le chiamate arrivano "in media" 1 ogni 10 minuti, ma a volte 5 nello stesso quarto d'ora. A volte durano 2 minuti e a volte 25. Cinque chiamate da 8 minuti in un quarto d'ora sono 40 minuti di lavoro: si forma una coda. In media la capacità basta. È la variabilità a creare la coda.
 
 **Il paradosso dell'efficienza.** Spingere ogni risorsa al 100% di utilizzo (resource efficiency massima) sembra eliminare lo spreco. Invece amplifica la variabilità e fa esplodere il throughput time.
 
@@ -1273,12 +1275,12 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **Bottleneck (Collo di bottiglia)** | Lo step del processo con la capacità minima. Il throughput dell'intero processo è governato da lui. | 7.2 |
 | **Capacità evolutiva** | Terzo livello del miglioramento: l'organizzazione costruisce la propria capacità di migliorarsi, senza practitioner esterno. | 10.5.2 |
 | **Catena cliente-fornitore interno** | Ogni sotto-fase del processo è cliente della precedente e fornitore della successiva. L'esigenza viaggia all'indietro lungo la catena. | 6 (Pillar 2) |
-| **Comunicazione di servizio** | Risposta a un bisogno reale del cliente. Valore solo se non sostituisce il fix del processo. | 4.2 |
+| **Comunicazione di servizio** | Risposta a un bisogno reale del cliente. Valore solo se non sostituisce la correzione del processo. | 4.2 |
 | **Comunicazione di trazione** | Comunicazione generata da flow basso (status, escalation, dashboard di stato). È muda. | 4.2 |
 | **Comunicazione rituale** | Comunicazione cadenzata, prevedibile, scopo dichiarato (sprint planning, retrospettiva). Valore. | 4.2 |
 | **Comunicazione strutturata** | Comunicazione formalizzata e tracciata (Decision Record, VSM, Report DLI). Valore. | 4.2 |
 | **Complexity Score** | Una delle quattro dimensioni del DLI: numero ponderato di tool, handoff, approvazioni, dipendenze. | 11.1 |
-| **Cycle Time** | Tempo medio di lavorazione di una singola unità in uno step. Componente della Legge di Little. | 7.1 |
+| **Cycle Time** | Intervallo medio tra due unità completate, in uno step o nel processo. Non è il tempo di lavorazione di una singola unità. Componente della Legge di Little. | 7.1 |
 | **Deserto** | Quadrante della matrice: basso flow + basso resource. L'unico mai scelto deliberatamente. | 7.5 |
 | **DLI — Digital Lean Index** | Indice composito 0-100 della "salute lean" del processo. Baseline e KPI di progresso. | 11 |
 | **DNA del practitioner** | I 5 superpoteri che distinguono un Digital Lean practitioner: ascolto passivo, trasferimento esperienze, connessioni istantanee, pensiero sistemico, semplificazione radicale. | 13 |
@@ -1310,7 +1312,7 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **Stato Perfetto** | Quadrante alto-alto della matrice. Asintoto teorico, mai raggiunto pienamente perché la variabilità non si annulla. | 7.5 |
 | **Stop-the-line digitale** | Potere esplicito di bloccare il delivery quando una soglia critica è superata. Dispositivo Jidoka. | 9.1 |
 | **Strumento / Metodo / Strategia / Valore** | I quattro livelli del lean. Coerenza verticale: valori → strategia → metodo → strumento. Confonderli è la fonte del teatro lean. | 3.2, 3.4 |
-| **Tassonomia della comunicazione** | Le quattro categorie di comunicazione lean: rituale e strutturata (valore), di servizio e di trazione (muda). | 4.2 |
+| **Tassonomia della comunicazione** | Le quattro categorie di comunicazione lean: rituale e strutturata (valore), di servizio (valore solo se non sostituisce la correzione del processo), di trazione (muda). | 4.2 |
 | **Teatro lean** | Applicazione dei rituali e degli strumenti senza i principi e i valori che li giustificano. I tre tipi: strumento orfano, metodo cosmetico, strategia in fuga. | 3.6 |
 | **Throughput Time** | Tempo che un'unità di flusso impiega ad attraversare il processo end-to-end. = WIP × Cycle Time (Little). | 7.1 |
 | **Tre fonti di inefficienza** | Lettura causale del paradosso: lungo throughput time, troppe unità di flusso in processo, troppi riavvii/handoff. | 8.1 |

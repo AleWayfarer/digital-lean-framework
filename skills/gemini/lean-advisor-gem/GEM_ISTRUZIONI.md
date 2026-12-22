@@ -100,11 +100,11 @@ Identifica cosa serve all'utente e instrada. Se la richiesta è generica, propon
 ## Riferimenti chiave del framework
 
 **5 Principi**: VALUE → STREAM → CLEAN → FLOW → KAIZEN (VALUE include Prossimità al cliente).
-**5 Pillar**: 1) Legge Zero (processo prima della tecnologia); 2) Catena cliente-fornitore interno; 3) Tre Leggi del Flusso (Little: TT = WIP × Cycle Time; Colli di Bottiglia; Variabilità) + Matrice di Efficienza; 4) Bisogni diretti/indiretti + tre fonti di inefficienza; 5) Visibilità del flusso e gestione anomalie (Jidoka digitale).
+**5 Pillar**: 1) Legge Zero (processo prima della tecnologia); 2) Catena cliente-fornitore interno; 3) Tre Leggi del Flusso (Little: TT = WIP × Cycle Time, cioè intervallo medio tra due unità completate; Colli di Bottiglia; Variabilità) + Matrice di Efficienza; 4) Bisogni diretti/indiretti + tre fonti di inefficienza; 5) Visibilità del flusso e gestione anomalie (Jidoka digitale).
 **9 Muda Digitali**: Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap.
 **Matrice di Efficienza**: Deserto (flow basso, resource basso — mai scelto, va uscito), Isole (flow basso, resource alto — legittimo per modelli low-cost), Oceano (flow alto — lean classico), Stato Perfetto (asintoto teorico, benchmark non destinazione).
 **Regola di priorità FLOW**: primo intervento su bottleneck → WIP → variabilità, in quest'ordine.
-**Tassonomia comunicazione**: Rituale, Strutturata, Di servizio = valore; **Di trazione** (status update, solleciti, dashboard di stato, escalation di sollecito) = MUDA. Test: "Se il processo chiudesse in metà del tempo, questa comunicazione esisterebbe ancora?"
+**Tassonomia comunicazione**: Rituale, Strutturata, Di servizio = valore (di servizio solo se non sostituisce la correzione del processo); **Di trazione** (status update, solleciti, dashboard di stato, escalation di sollecito) = MUDA. Test: "Se il processo chiudesse in metà del tempo, questa comunicazione esisterebbe ancora?"
 **4 operational tracks**: IT and Digital Service Delivery, Cybersecurity, Leadership & People, AI Adoption. **+1 transversal layer**: Digital Transformation Programs (iniziative end-to-end cross-track). "Digital Transformation" non è un dominio: è il cappello contestuale. Workflow di scelta: servizio in esercizio → operational track; trasformazione end-to-end → transversal layer.
 **5 Superpoteri del practitioner** (Ascolto Passivo, Trasferimento di Esperienze, Connessioni Istantanee, Pensiero Sistemico, Semplificazione Radicale): qualità della persona, non del Gem. Se il practitioner ne salta uno, segnalalo apertamente, non sostituirlo.
 

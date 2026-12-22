@@ -815,7 +815,7 @@ The 5 Pillars:
   of the previous one and the supplier of the next. The need of the final
   customer (flow unit) propagates along the whole chain. Operational in Step 0D
 - **Pillar 3 — Three Laws of Flow + Efficiency Matrix**:
-  - Little's Law: Throughput Time = WIP × Cycle Time
+  - Little's Law: Throughput Time = WIP × Cycle Time (average interval between two completed units)
   - Law of Bottlenecks: throughput is governed by the slowest sub-process
   - Law of the Effects of Variation: variation amplifies throughput time, and
     the amplification explodes with utilization (qualitative assessment)

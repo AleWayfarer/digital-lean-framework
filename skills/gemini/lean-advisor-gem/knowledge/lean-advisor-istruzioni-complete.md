@@ -816,7 +816,7 @@ I 5 Pillar:
   precedente e fornitore del successivo. L'esigenza del cliente finale (unità di
   flusso) si propaga lungo tutta la catena. Operativo nello Step 0D
 - **Pillar 3 — Tre Leggi del Flusso + Matrice di Efficienza**:
-  - Legge di Little: Throughput Time = WIP × Cycle Time
+  - Legge di Little: Throughput Time = WIP × Cycle Time (intervallo medio tra due unità completate)
   - Legge dei Colli di Bottiglia: il throughput è governato dal sub-processo più lento
   - Legge dell'Effetto della Variabilità: la variabilità amplifica il throughput
     time, e l'amplificazione esplode con l'utilizzo (valutazione qualitativa)

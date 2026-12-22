@@ -19,7 +19,7 @@ Draft for the author's review. It becomes a release only when the author approve
 
 **Changed**
 
-- **Language of all the assets:** the texts now follow the language rules of the DLF, inspired by ASD-STE100 and adapted to Italian. One idea per sentence, active voice, one term per concept, instructions that start with the verb, acronyms explained at first use. Concepts, section numbers, DLI formula, weights and thresholds do not change.
+- **Language of all the assets:** the texts now follow the language rules of the DLF, inspired by ASD-STE100 and adapted to Italian. One idea per sentence, active voice, one term per concept, instructions that start with the verb, acronyms explained at first use. Section numbers, DLI formula, weights and thresholds do not change. Concepts change only where "Clarified content" says so.
 - **Version notes removed from the body of the texts:** the history of each asset is only in this changelog.
 - **AI Readiness linked to the framework:** the master (Sez 2.4) and the Operating Guide (Sez 6.4 and 7) now point to the AI Readiness Assessment. It is a path of the AI Adoption track, not a sixth mode of the Lean Advisor.
 - **Lean Advisor packages:** regenerated with the new texts.
@@ -32,6 +32,12 @@ Draft for the author's review. It becomes a release only when the author approve
 - **Muda Checklist:** Motion and Transport are now in the canonical order in the summary map.
 - **Master, cross-references:** the reachable frontier is in Sez 7.5.2 (was 10.6, which does not exist). In the glossary, Andon and Stop the line point to Sez 9.1 and Customer proximity to Sez 10.1.1.
 - **DLI Assessment, Step 0:** the text now says five questions (0A-0E), not four.
+
+**Clarified content** (the DLI formula, weights and thresholds do not change)
+
+- **Master Sez 4.2, service communication:** it is value only if it does not replace the fix of the process. The table and one glossary entry classified it as muda, against the note in the same section and Sez 9.2.
+- **Master Sez 7.1, Little's Law:** Cycle Time is the average interval between two completed units, not the processing time of one unit. The formula does not change. Example, levers, measurement steps and glossaries updated.
+- **Master Sez 7.3, variability example:** one person instead of five, so utilization is 80% (it was 16%) and variability does create a queue.
 
 **Not updated yet**
 
