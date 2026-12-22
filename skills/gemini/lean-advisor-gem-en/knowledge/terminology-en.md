@@ -43,4 +43,11 @@ The reference files of this skill are the canonical Italian texts of DLF v2.4. U
 | Operational track · transversal layer | Operational track · transversal layer (unchanged) |
 | Sprint Kaizen · Stand-up del lunedì · Review + Retrospettiva | Sprint Kaizen · Monday stand-up · Review + Retrospective |
 | Decision Record | Decision Record |
+| AI Readiness: assente · già nel processo · parte del prodotto | AI Readiness: absent · already in the process · part of the product |
+| Vincolo: nessuno · contrattuale · perimetro | Constraint: none · contractual · perimeter |
+| Verdetto: procedi · rimuovi i blocchi · sconsigliata | Verdict: proceed · remove the blockers · not advised |
+| Debito: non rilevante · positivo · da ridurre · non accettabile | Debt: not relevant · positive · to reduce · not acceptable |
+| Bilancio lean: migliora · neutro · peggiora | Lean balance: improves · neutral · gets worse |
+| Piano di sblocco · piano anti lock-in · soglia di uscita | Unblocking plan · anti lock-in plan · exit threshold |
+| Non valutato | Not assessed |
 | Affettare l'elefante | Slice the elephant |

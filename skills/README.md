@@ -8,6 +8,8 @@ The Lean Advisor is the operational AI companion of the Digital Lean Framework. 
 4. **Law Zero**: decision workflow before any project or technology (paths A/B/C)
 5. **DLI Calculator**: composite score plus matrix, Jidoka and source-of-inefficiency layers
 
+For the AI Adoption track, the Lean Advisor also guides the **AI Readiness Assessment** (draft v0.1). It is a track path, not a sixth mode: it gives a verdict for each part of a process, a proposed roadmap and a decision on lock-in.
+
 | Package | Language | Folder |
 |---|---|---|
 | Claude skill | English | [`claude/lean-advisor-en/`](claude/lean-advisor-en) |
