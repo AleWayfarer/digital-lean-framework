@@ -1,25 +1,19 @@
 ---
 asset: sprint-kaizen
-version: 2.2
-compatible-with: DLF v2.4
+version: 2.3
+status: bozza
+compatible-with: DLF v2.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
 ---
 
-# Sprint Kaizen — Guida Operativa e Template (v2.2)
+# Sprint Kaizen — Guida Operativa e Template (v2.3)
 
 Il miglioramento non è un progetto — è un'abitudine.
 Il DLF struttura il Kaizen in sprint di 2 settimane con rituali definiti.
 
-**Cosa cambia in v2.2** (questa versione): allineamento al DLF v2.4 (master
-modificato). Nessuna modifica concettuale ai rituali sprint, ai 6 principi,
-alle metriche.
-
-**Cosa è stato aggiunto in v2.1** (riferimento storico): lo sprint Jidoka-aware.
-Ogni sprint dichiara il dashboard di flow su cui si misura, almeno una soglia
-di anomaly detection attiva, e produce uno standard aggiornato nella
-retrospettiva. Allineato a DLF v2.4 — Pillar 5 (Jidoka digitale, Sez 9) e
-KAIZEN 10.5.2 (capacità evolutiva).
+**Cosa cambia in v2.3** (bozza): testo riscritto con le regole di linguaggio del DLF. Rituali, principi e metriche non
+cambiano. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
 
 ---
 
@@ -54,7 +48,7 @@ KAIZEN 10.5.2 (capacità evolutiva).
 7. **(v2.1) La retrospettiva produce uno standard**: il miglioramento si
    propaga solo se diventa standard aggiornato. Se la retrospettiva non
    produce un aggiornamento di runbook/template/checklist, il miglioramento
-   è personale e non si propaga (capacità evolutiva, DLF v2.4 Sez 10.5.2).
+   è personale e non si propaga (capacità evolutiva, DLF v2.5 Sez 10.5.2).
 
 ---
 
@@ -211,7 +205,7 @@ FOCUS SETTIMANA:
 5. **Cosa di questo sprint diventa nuovo standard?** Quale runbook, template,
    checklist, definition of done, playbook va aggiornato?
    *Senza standardizzazione, il miglioramento è personale e non si propaga.
-   Capacità evolutiva (DLF v2.4 Sez 10.5.2).*
+   Capacità evolutiva (DLF v2.5 Sez 10.5.2).*
 
 ### Output Review + Retro:
 

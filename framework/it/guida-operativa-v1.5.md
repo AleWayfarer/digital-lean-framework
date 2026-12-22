@@ -1,6 +1,6 @@
 # Digital Lean Framework — Guida Operativa
 
-**Versione 1.4** · Maggio 2026 · Allineata a DLF v2.4 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
+**Versione 1.5 (bozza)** · Dicembre 2026 · Allineata a DLF v2.5 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
 
 *Meno complessità, più risultati.* — Il manuale che rende il DLF actionable.
 
@@ -10,7 +10,7 @@ DLF — Digital Lean Framework © 2026 Alessio Setaro · [CC BY-NC-ND 4.0](https
 
 # Come usare questa guida
 
-Questa è la Guida Operativa del Digital Lean Framework (DLF). Non è una riscrittura del framework, è il manuale di istruzioni per applicarlo. Se il DLF v2.4 dice COSA fare, questa guida dice COME farlo, passo dopo passo.
+Questa è la Guida Operativa del Digital Lean Framework (DLF). Non è una riscrittura del framework, è il manuale di istruzioni per applicarlo. Se il DLF v2.5 dice COSA fare, questa guida dice COME farlo, passo dopo passo.
 
 ## Principio guida
 
@@ -276,7 +276,7 @@ Lo Step 0A in v1.4 ha due output, non uno solo: l'unità di flusso (chi/cosa att
 
 Tre processi diversi, tre throughput time diversi, tre piani d'intervento diversi. **La scelta dei confini va dichiarata esplicitamente** prima di procedere oltre. Non c'è una scelta giusta a priori — c'è una scelta coerente con cosa si vuole vedere e cosa si vuole migliorare.
 
-**Livello di astrazione del processo.** Connesso ai confini: lo stesso processo può essere descritto a livelli diversi di astrazione (DLF v2.4, Sez 6.5). Macro = il processo end-to-end come catena di team. Medio = dentro un team, la catena di ruoli. Micro = dentro un ruolo, la catena di attività. La scelta del livello è parte della scelta dei confini, e va dichiarata.
+**Livello di astrazione del processo.** Connesso ai confini: lo stesso processo può essere descritto a livelli diversi di astrazione (DLF v2.5, Sez 6.5). Macro = il processo end-to-end come catena di team. Medio = dentro un team, la catena di ruoli. Micro = dentro un ruolo, la catena di attività. La scelta del livello è parte della scelta dei confini, e va dichiarata.
 
 **L'unità di flusso:** L'unità di flusso NON è lo strumento (il ticket, l'alert, il corso). È il valore che attraversa il processo entro i confini scelti.
 
@@ -308,7 +308,7 @@ Si valuta dove siamo oggi (quadrante attuale) e dove si vuole essere (quadrante 
 
 **Output formale:** posizione attuale + target sulla matrice.
 
-**Nota importante v1.4:** il quadrante target è scelta di **strategia operativa**, conseguenza della strategia d'impresa che il framework NON discute (DLF v2.4, Sez 7.5.4 — strategia d'impresa out of scope). Il practitioner non sceglie il quadrante per il management; ne facilita la dichiarazione. Se il management non sa dichiarare il quadrante target, il framework si ferma qui, la discussione è essa stessa output.
+**Nota importante v1.4:** il quadrante target è scelta di **strategia operativa**, conseguenza della strategia d'impresa che il framework NON discute (DLF v2.5, Sez 7.5.4 — strategia d'impresa out of scope). Il practitioner non sceglie il quadrante per il management; ne facilita la dichiarazione. Se il management non sa dichiarare il quadrante target, il framework si ferma qui, la discussione è essa stessa output.
 
 **I quattro quadranti:**
 
@@ -369,11 +369,11 @@ Distingue il valore che l'unità di flusso vuole davvero dal "lavoro di trazione
 
 L'ultima domanda è la più utile: cristallizza quale lavoro è generato dal flow basso vs quale lavoro è strutturale.
 
-**RED FLAG:** se l'utente dice "ma il customer support è valore per il cliente!", correggi: "Distinzione importante (cfr. tassonomia comunicazione, DLF v2.4 Sez 4.2): rispondere a una richiesta di stato perché il cliente non sa a che punto è il suo ticket è comunicazione di trazione, NON di servizio, è muda generato dal fatto che il processo non gli ha già dato risposta. Se il ticket si chiudesse in 4 ore invece che in 4 giorni, nessuno chiamerebbe per chiedere stato."
+**RED FLAG:** se l'utente dice "ma il customer support è valore per il cliente!", correggi: "Distinzione importante (cfr. tassonomia comunicazione, DLF v2.5 Sez 4.2): rispondere a una richiesta di stato perché il cliente non sa a che punto è il suo ticket è comunicazione di trazione, NON di servizio, è muda generato dal fatto che il processo non gli ha già dato risposta. Se il ticket si chiudesse in 4 ore invece che in 4 giorni, nessuno chiamerebbe per chiedere stato."
 
 ### 0D — Catena cliente-fornitore interno
 
-Scomporre il processo nelle sotto-fasi e per ognuna compilare la matrice della catena interna (cliente interno / output consegnato / bisogno indiretto generato). Questo è il Pillar 2 del DLF v2.4 (Sezione 6) operazionalizzato.
+Scomporre il processo nelle sotto-fasi e per ognuna compilare la matrice della catena interna (cliente interno / output consegnato / bisogno indiretto generato). Questo è il Pillar 2 del DLF v2.5 (Sezione 6) operazionalizzato.
 
 **Perché farlo in Step 0D e non in Step 2 (VSM):** lo Step 2 mappa cosa succede (descrittivo); lo Step 0D dichiara come va letto il processo (normativo). La matrice della catena è prerequisito del VSM, non un suo sottoprodotto. Senza questo step il VSM rischia di descrivere bene un processo letto male.
 
@@ -403,7 +403,7 @@ Scomporre il processo nelle sotto-fasi e per ognuna compilare la matrice della c
 
 *Il processo è osservabile mentre funziona? Esistono soglie esplicite di anomaly detection? Esiste un potere/dovere di **"**stop the line**"**? I quality gate sono built-in o a valle?*
 
-Lo Step 0E nasce in v1.4 dall'introduzione del Pillar 5 nel DLF v2.4 (Sezione 9 — Jidoka digitale). Il principio è: un processo che si vuole migliorare deve essere visibile mentre funziona, non solo a posteriori. Se non sai cosa sta facendo il flow adesso, ogni intervento è cieco, è "JIT senza Jidoka",una delle cause principali per cui le iniziative lean falliscono.
+Lo Step 0E nasce in v1.4 dall'introduzione del Pillar 5 nel DLF v2.5 (Sezione 9 — Jidoka digitale). Il principio è: un processo che si vuole migliorare deve essere visibile mentre funziona, non solo a posteriori. Se non sai cosa sta facendo il flow adesso, ogni intervento è cieco, è "JIT senza Jidoka",una delle cause principali per cui le iniziative lean falliscono.
 
 **Le quattro domande di valutazione Jidoka digitale:**
 
@@ -528,7 +528,7 @@ Applica la formula del DLI composito. La formula resta INVARIATA, cambia l'inter
 
 DLI = (Waste Score normalizzato × 0.30) + (Flow Ratio × 0.30) + (Complexity Score normalizzato inverso × 0.20) + (Value Alignment × 0.20)
 
-Dettagli di calcolo per ciascuna dimensione: vedi DLF v2.4 Sezioni 11.1, 11.2, 11.4.
+Dettagli di calcolo per ciascuna dimensione: vedi DLF v2.5 Sezioni 11.1, 11.2, 11.4.
 
 ## 2.6 Step 5 — Piano di Intervento
 
@@ -603,7 +603,7 @@ Per concretezza, ecco un assessment DLI completo su un processo reale. L'esempio
 
 **0B — Posizionamento sulla matrice :**
 
-- **Quadrante attuale:** Isole, flow basso (throughput time 48h con solo 1.2h di lavoro effettivo), resource alto (team Tier 1 sempre occupato a gestire ticket E richieste di stato).
+- **Quadrante attuale:** Isole, flow basso (throughput time ~40h con solo ~1.2h di lavoro effettivo), resource alto (team Tier 1 sempre occupato a gestire ticket E richieste di stato).
 
 - **Quadrante target:** Oceano, il management dichiara che il cliente IT interno paga la velocità (è un processo che impatta produttività aziendale). Modello di business compatibile con Oceano. *Nota strategica: scelta di strategia operativa coerente con la strategia d'impresa del business core; la strategia d'impresa non è discussa qui.*
 
@@ -621,7 +621,7 @@ Per concretezza, ecco un assessment DLI completo su un processo reale. L'esempio
 
 - **Lavoro di trazione stimato:** ~25% del tempo del team Tier 1 dedicato a rispondere a richieste di stato, non a risolvere ticket.
 
-- **Tre fonti di inefficienza dominanti (v1.4):** lungo throughput time (48h vs 1.2h di lavoro effettivo) è la dominante; WIP alto e numerosi handoff (4 livelli) sono concorrenti.
+- **Tre fonti di inefficienza dominanti (v1.4):** lungo throughput time (~40h vs ~1.2h di lavoro effettivo) è la dominante; WIP alto e numerosi handoff (4 livelli) sono concorrenti.
 
 **0D — Catena cliente-fornitore interno :**
 
@@ -656,7 +656,7 @@ Per concretezza, ecco un assessment DLI completo su un processo reale. L'esempio
 | 5. Validazione utente | Utente | 10 min | 6 ore | 5 | molto variabile |
 | 6. Chiusura | Tier 1 | 5 min | 1 ora | 3 | stabile |
 
-**Metriche aggregate:** Throughput time 48 ore, Processing time ~1.2 ore, 6 tool, 4 handoff, 3 livelli approvazione, 2 dipendenze esterne. 20 attività totali: 8 tipo A, 7 tipo B, 5 tipo C. Waste Score: 14/27.
+**Metriche aggregate** (ticket che passa dall'approvazione): Throughput time 40.2 ore (39 ore di attesa + 70 minuti di lavoro), Processing time ~1.2 ore, 6 tool, 4 handoff, 3 livelli approvazione, 2 dipendenze esterne. 20 attività totali: 8 tipo A, 7 tipo B, 5 tipo C. Waste Score: 14/27.
 
 **Metriche di fisica del flusso:** WIP totale ~43, bottleneck Step 3 (Approvazione manager), variabilità complessiva variabile/molto variabile.
 
@@ -665,13 +665,13 @@ Per concretezza, ecco un assessment DLI completo su un processo reale. L'esempio
 | **Dimensione** | **Calcolo** | **Risultato** |
 | --- | --- | --- |
 | **Waste Score** | (1 - 14/27) × 100 | 48 |
-| **Flow Ratio** | (1.2/48) × 100 | 2.5% |
+| **Flow Ratio** | (70 min / 40.2 h) × 100 | 2.9% |
 | **Complexity Score** | (6×1)+(4×2)+(3×3)+(2×2) = 27 → (1-27/50)×100 | 46 |
 | **Value Alignment** | 8/20 × 100 | 40% |
 
-**DLI COMPOSITO** = (48 × 0.30) + (2.5 × 0.30) + (46 × 0.20) + (40 × 0.20) = 14.4 + 0.75 + 9.2 + 8.0 = **32.4** → Stato: **IN DIFFICOLTÀ**
+**DLI COMPOSITO** = (48 × 0.30) + (2.9 × 0.30) + (46 × 0.20) + (40 × 0.20) = 14.4 + 0.87 + 9.2 + 8.0 = **32.5** → Stato: **IN DIFFICOLTÀ**
 
-**DLI interpretato :** 32.4 su frontiera raggiungibile ~70 → siamo al 46% della frontiera realistica. Non al 32% dell'ideale teorico. Lo spazio di miglioramento c'è, ma il tetto è 70 finché non riduciamo la variabilità.
+**DLI interpretato :** 32.5 su frontiera raggiungibile ~70 → siamo al 46% della frontiera realistica. Non al 32.5% dell'ideale teorico. Lo spazio di miglioramento c'è, ma il tetto è 70 finché non riduciamo la variabilità.
 
 ### Step 5 — Piano d'intervento ( — matrice-aware)
 
@@ -720,23 +720,28 @@ Applicando la regola di priorità (bottleneck → WIP → variabilità) e le azi
 | **Dimensione DLI** | **Prima** | **Dopo** | **Delta** |
 | --- | --- | --- | --- |
 | Waste Score normalizzato | 48 | 70 | +22 |
-| Flow Ratio | 2.5% | 35% | +32.5 |
+| Flow Ratio | 2.9% | 5.7% | +2.8 |
 | Complexity Score normalizzato | 46 | 64 | +18 |
 | Value Alignment | 40% | 60% | +20 |
-| **DLI COMPOSITO** | **32.4** | **56.3** | **+23.9** |
+| **DLI COMPOSITO** | **32.5** | **47.5** | **+15.0** |
+
+**Come si ricava il Flow Ratio "dopo":** si applica la Legge di Little. Oggi il processo chiude circa 1.07 ticket all'ora (43 / 40.2). Se questo ritmo non cambia e il WIP scende a 22, il throughput time scende a circa 20.6 ore. Il lavoro resta di circa 70 minuti, quindi il Flow Ratio è 5.7%. È una stima: si sostituisce con la misura a fine sprint.
+
+**Come si legge il risultato:** il throughput time si dimezza e il DLI sale di 15 punti. Lo stato resta **IN DIFFICOLTÀ** (31-55). Tre sprint non bastano a cambiarlo: servono altri interventi sulle attese.
 
 **Posizionamento matrice :**
 
-- **Quadrante:** movimento da Isole alla parte bassa dell'Oceano (resource sceso, flow significativamente salito).
+- **Quadrante:** movimento da Isole verso Oceano (resource sceso, flow salito). Il quadrante target non è ancora raggiunto.
 
 - **Frontiera raggiungibile aggiornata:** qualitativamente alzata da ~70 a ~80 grazie a riduzione variabilità.
 
-- **DLI interpretato:** 56.3 su frontiera 80 → 70% della frontiera realistica. Spazio ulteriore di miglioramento c'è, ma siamo già nel quadrante target.
+- **DLI interpretato:** 47.5 su frontiera 80 → 59% della frontiera realistica. Lo spazio di miglioramento è ancora ampio.
 
 **Metriche di fisica del flusso:**
 
 | **Metrica** | **Prima** | **Dopo** | **Note** |
 | --- | --- | --- | --- |
+| Throughput time | ~40.2 h | ~20.6 h | Stima con la Legge di Little, a throughput invariato |
 | WIP totale | ~43 | ~22 | -49% grazie a WIP cap + bottleneck rimosso |
 | Bottleneck | Step 3 (approvazione) | Spostato su Step 4 (Tier 2) | Atteso: il bottleneck si sposta sempre |
 | Variabilità | Variabile / molto variabile | Variabile | Riduzione qualitativa |
@@ -942,7 +947,7 @@ Applicare nell'ordine:
 
 # 6. Applicazione per Dominio
 
-Guide rapide per applicare il DLF v2.4 ai 4 operational tracks specialistici (6.1-6.4) e al transversal layer di orchestrazione (6.5). I tracks sono cantieri specialistici day-to-day; il transversal layer è la dimensione applicativa quando un'iniziativa end-to-end attraversa più tracks contemporaneamente. Per il dettaglio operativo del framework su ciascun track, vedi DLF v2.4 Sezione 12.
+Guide rapide per applicare il DLF v2.5 ai 4 operational tracks specialistici (6.1-6.4) e al transversal layer di orchestrazione (6.5). I tracks sono cantieri specialistici day-to-day; il transversal layer è la dimensione applicativa quando un'iniziativa end-to-end attraversa più tracks contemporaneamente. Per il dettaglio operativo del framework su ciascun track, vedi DLF v2.5 Sezione 12.
 
 ## 6.1 IT and Digital Service Delivery
 
@@ -993,7 +998,7 @@ Guide rapide per applicare il DLF v2.4 ai 4 operational tracks specialistici (6.
 | **Catena interna** | Data → Preprocessing → Modello → Output → Validazione umana → Uso operativo |
 | **Quadrante target tipico** | Dipende dall'use case; tipicamente Oceano per AI critica, Isole per AI ad alto volume e basso valore unitario |
 | **Bottleneck tipico** | Step cognitivo ripetibile non automatizzato — se non è sul bottleneck, l'AI non muove il throughput |
-| **Primo passo** | Mappatura processi ad alto contenuto ripetitivo. Identificare se il bottleneck è cognitivo. Semplificazione PRE-AI. Pilota su 1-2 use case |
+| **Primo passo** | Mappatura processi ad alto contenuto ripetitivo. Identificare se il bottleneck è cognitivo. Semplificazione PRE-AI. AI Readiness Assessment (bozza) sul processo. Pilota su 1-2 use case |
 | **Metrica chiave** | Impatto reale dell'AI su metriche concrete vs aspettative |
 
 ## 6.5 Digital Transformation Programs
@@ -1014,9 +1019,9 @@ Transversal Layer. Strutturalmente diverso dai 4 tracks: si applica a iniziative
 
 # 7. Lean Advisor — Guida all'uso dell'AI Operativa
 
-Il Lean Advisor è una skill AI interattiva che guida l'applicazione operativa del DLF v2.4. Non è un chatbot che spiega la teoria lean: è uno strumento operativo che ti accompagna attraverso assessment concreti, calcoli reali, decisioni strutturate.
+Il Lean Advisor è una skill AI interattiva che guida l'applicazione operativa del DLF v2.5. Non è un chatbot che spiega la teoria lean: è uno strumento operativo che ti accompagna attraverso assessment concreti, calcoli reali, decisioni strutturate.
 
-**QUANDO USARLO:** Quando vuoi applicare il DLF v2.4 su un processo reale e vuoi essere guidato passo-passo.
+**QUANDO USARLO:** Quando vuoi applicare il DLF v2.5 su un processo reale e vuoi essere guidato passo-passo.
 
 ## 7.1 Le 5 Modalità Operative
 
@@ -1029,6 +1034,8 @@ Restano 5 modalità — nessuna sesta. L'estensione v2.2/v2.4 (matrice di effici
 | **3. Sprint Kaizen** | Vuoi strutturare interventi in sprint | Definisce obiettivi, owner, metriche, leva fisica del flusso impattata, movimento atteso sulla matrice | Sprint Card + template rituali |
 | **4. Legge Zero** | Stai per scegliere una tecnologia o metodologia | Guida nel workflow a 3 percorsi, con check su bisogni diretti | Decision Record strutturato |
 | **5. DLI Calculator** | Hai i dati e vuoi calcolare il DLI | Raccoglie dati, calcola, interpreta. Raccoglie WIP/bottleneck/variabilità per orientare lo Step 5. Raccoglie anche quadrante attuale e target per il layer matrice | DLI Scorecard + leve fisiche + posizionamento matrice |
+
+**Percorso AI Readiness (bozza).** Per il track AI Adoption il Lean Advisor guida anche l'AI Readiness Assessment. È un percorso di track, non una sesta modalità. Propone un verdetto per ogni parte del processo, una roadmap e una decisione sul lock-in.
 
 ## 7.2 Come iniziare una sessione
 
@@ -1044,6 +1051,8 @@ Apri una conversazione nel progetto DLF e descrivi cosa vuoi fare. Esempi:
 
 - "Ho i dati del value stream map, calcoliamo il DLI" → Modalità 5
 
+- "Conviene usare l'AI in questo processo?" → percorso AI Readiness
+
 ## 7.3 Cosa aspettarsi
 
 - Il Lean Advisor procede un blocco alla volta. Non ti travolge con 20 domande.
@@ -1054,7 +1063,7 @@ Apri una conversazione nel progetto DLF e descrivi cosa vuoi fare. Esempi:
 
 - Produce output strutturati: report, scorecard, sprint card, decision record.
 
-- Segue fedelmente il DLF v2.4. Non semplifica le formule e non salta step.
+- Segue fedelmente il DLF v2.5. Non semplifica le formule e non salta step.
 
 - Distingue chiaramente i dati qualitativi dai quantitativi — segnala esplicitamente quando una valutazione è qualitativa (variabilità, frontiera raggiungibile, posizione sulla matrice) e non rigorosa.
 
@@ -1088,4 +1097,4 @@ Questa guida è un documento vivo. Si aggiorna con l'esperienza dei pilota, con 
 
 Il principio che vale per il framework vale anche per questa guida: se qualcosa non funziona, semplifica. Se qualcosa manca, aggiungi. Se qualcosa è superfluo, togli. Kaizen.
 
-*— Digital Lean Framework, Guida Operativa v1.4*
+*— Digital Lean Framework, Guida Operativa v1.5*

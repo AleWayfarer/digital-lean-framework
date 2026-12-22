@@ -1,43 +1,19 @@
 ---
 asset: assessment-dli
-version: 2.4
-compatible-with: DLF v2.4 · Guida Operativa v1.4
+version: 2.5
+status: bozza
+compatible-with: DLF v2.5 · Guida Operativa v1.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
 ---
 
-# Assessment DLI — Guida Operativa Completa (v2.4)
+# Assessment DLI — Guida Operativa Completa (v2.5)
 
 Questo file guida il Lean Advisor attraverso l'intero percorso di assessment
 del Digital Lean Index (Step 0-6). Segui ogni step in ordine. Non saltare.
 
-**Cosa cambia in v2.4** (questa versione): allineamento al **DLF v2.4** (master
-modificato) e alla **Guida Operativa v1.4**. Cross-reference a sezioni del
-master aggiornati — in particolare il framing "framework di applicazione del
-lean thinking" che in v2.3 era Sez 2, ora è Sez 3 nel master. Nessuna modifica
-concettuale agli Step 0-6 né alla formula DLI composito.
-
-**Cosa è stato aggiunto in v2.3** (riferimento storico): lo Step 0 è passato
-da 4 a 5 sotto-step. Lo Step 0A è esteso con confini del sistema e livello di
-astrazione del processo. Lo Step 0E è nuovo — valutazione del Pillar 5 Jidoka
-digitale (visual management, anomaly detection, stop-the-line, built-in quality).
-Lo Step 3 si è arricchito mappando i muda dominanti alle tre fonti di
-inefficienza (lungo throughput time / WIP alto / molti riavvii). Lo Step 5 ha
-introdotto azioni Jidoka-aware e fonte-aware. Il Report DLI ha acquisito due
-nuove colonne (Visibilità del flusso, Tre fonti di inefficienza dominanti).
-La formula del composito DLI resta INVARIATA.
-Allineato a DLF v2.4 (5 Pillar incluso Jidoka digitale + 4 Valori + Matrice +
-Tre fonti di inefficienza + framing "framework di applicazione del lean
-thinking" + Strategia d'impresa vs operativa).
-
-**Cosa cambia in v2.2** (riferimento storico): estensione strutturale dello
-Step 0 (da 3 a 4 sotto-step con 0B bidimensionale e 0D nuovo), Step 5
-matrice-aware, Step 6 con tracking movimento matrice.
-
-**Cosa cambia in v2.1** (riferimento storico): tre integrazioni concrete da
-*This is Lean* di Modig e Åhlström, documentate nel DLF v2.1 come "Tre Leggi
-del Flusso" + lente diagnostica dei bisogni. Operativamente: sotto-step 0C,
-dati aggiuntivi nello Step 2, regola di priorità nello Step 5.
+**Cosa cambia in v2.5** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretti i numeri di quattro muda
+nella mappa muda → fonte dello Step 3. Step 0-6, formula del DLI e soglie non cambiano. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
 
 ---
 
@@ -134,7 +110,7 @@ stessa output di valore.
 
 Lo Step 0B in v2.2 diventa bidimensionale. Non più solo "resource o flow?",
 ma posizionamento su due dimensioni indipendenti — la Matrice di Efficienza
-del Pillar 3 (DLF v2.4 Sezione 7.5). Si chiede al management dove sta oggi
+del Pillar 3 (DLF v2.5 Sezione 7.5). Si chiede al management dove sta oggi
 (quadrante attuale) e dove vuole essere (quadrante target — l'ambizione
 strategica). Output formale: posizione attuale + target sulla matrice +
 frontiera raggiungibile preliminare.
@@ -235,7 +211,7 @@ cliente!", correggi:
 Muda Assessment (Step 3). I muda con bisogno indiretto associato hanno
 priorità di intervento perché eliminandoli si elimina anche il lavoro di
 trazione. Vedi colonna "Bisogno indiretto associato" nella Muda Checklist
-del DLF v2.4.
+del DLF v2.5.
 
 **Output 0C:**
 ```
@@ -253,7 +229,7 @@ del DLF v2.4.
 > chi è il cliente interno, cosa gli stai consegnando, quale bisogno
 > indiretto stai generando nel cliente interno.
 
-Lo Step 0D è il Pillar 2 del DLF v2.4 (Sezione 6) operazionalizzato. Va
+Lo Step 0D è il Pillar 2 del DLF v2.5 (Sezione 6) operazionalizzato. Va
 prima del VSM (Step 2) perché stabilisce come va letto il processo, non
 solo cosa succede. Senza questo step il VSM rischia di descrivere bene un
 processo letto male — un processo letto come "lista di task" anziché come
@@ -406,7 +382,7 @@ Guida l'utente a mappare il processo end-to-end. Non serve un tool visuale —
 basta una lista strutturata.
 
 **Dalla v2.1** lo Step 2 raccoglie tre dati aggiuntivi che alimentano la lettura
-con la lente delle Tre Leggi del Flusso (DLF v2.4, Sezione 7 — Pillar 3):
+con la lente delle Tre Leggi del Flusso (DLF v2.5, Sezione 7 — Pillar 3):
 
 - **WIP per step** (Legge di Little): unità in coda o in lavorazione
   contemporaneamente
@@ -539,7 +515,7 @@ Scoring: 0 = assente, 1 = lieve, 2 = moderato, 3 = grave.
 Ogni punteggio deve essere supportato da almeno una evidenza concreta.
 
 **Novità v2.3 — fonte-aware**: dopo aver scorato i 9 muda, mappa i muda
-dominanti (score ≥ 2) alle **tre fonti di inefficienza** (DLF v2.4 Sez 8.1).
+dominanti (score ≥ 2) alle **tre fonti di inefficienza** (DLF v2.5 Sez 8.1).
 Le tre fonti sono la lettura causale: spiegano *perché* i muda emergono e
 *dove* andare a colpire per attaccarli alla radice.
 
@@ -548,8 +524,8 @@ Le tre fonti sono la lettura causale: spiegano *perché* i muda emergono e
 | Fonte di inefficienza | Muda tipicamente generati |
 |---|---|
 | **1. Lungo throughput time** — l'unità di flusso resta nel sistema più del necessario | Waiting (#2), Inventory (#6) |
-| **2. Troppe unità di flusso in processo (WIP alto)** — il sistema gestisce molte cose contemporaneamente | Overprocessing (#1), Inventory (#6), Unused Talent (#9), Perfection Trap (#8) |
-| **3. Troppi riavvii/handoff per unità di flusso** — perdita di contesto a ogni passaggio | Transport (#5), Defects (#4), Motion (#7), Overproduction (#3) |
+| **2. Troppe unità di flusso in processo (WIP alto)** — il sistema gestisce molte cose contemporaneamente | Overprocessing (#1), Inventory (#6), Unused Talent (#8), Perfection Trap (#9) |
+| **3. Troppi riavvii/handoff per unità di flusso** — perdita di contesto a ogni passaggio | Transport (#7), Defects (#4), Motion (#5), Overproduction (#3) |
 
 Le tre fonti sono interconnesse — un sistema iperfocalizzato sulla resource
 efficiency tende ad averle tutte e tre simultaneamente. Ma di solito *una è

@@ -1,30 +1,24 @@
 ---
 asset: muda-checklist
-version: 2.3
-compatible-with: DLF v2.4
+version: 2.4
+status: bozza
+compatible-with: DLF v2.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
 ---
 
-# Muda Checklist — I 9 Muda Digitali (v2.3)
+# Muda Checklist — I 9 Muda Digitali (v2.4)
 
 Guida operativa per l'assessment dei 9 Muda Digitali del DLF.
 Per ciascun muda: definizione, domande diagnostiche, segnali, scoring 0-3,
 metriche quantitative, **bisogno indiretto associato (v2.1)**, **fonte di
 inefficienza tipica (v2.2)**.
 
-**Cosa cambia in v2.3** (questa versione): allineamento al **DLF v2.4**
-(master modificato), fix ordinamento muda 8 (Unused Talent) e 9 (Perfection
-Trap) per coerenza con master v2.4 Sez 10.3. Nessuna modifica concettuale
-allo scoring, alle domande diagnostiche, alla mappatura fonti.
+**Cosa cambia in v2.4** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretto l'ordine di Motion e
+Transport nella mappatura muda → fonte. Punteggi, domande e metriche non cambiano. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
 
-**Cosa è stato aggiunto in v2.2** (riferimento storico): per ciascun muda è
-aggiunta l'indicazione della **fonte di inefficienza tipica** secondo la
-lettura causale del DLF (Sez 8.1 master) — lungo throughput time / WIP alto /
-molti riavvii. Questa annotazione supporta lo Step 3 fonte-aware dell'assessment
-DLI: dopo aver scorato i muda, si identifica la fonte di inefficienza dominante —
-quella che genera la maggioranza dei muda gravi osservati — e si aggrediscono
-in via prioritaria le cause, non i sintomi singoli.
+La **fonte di inefficienza tipica** (DLF Sez 8.1) dice da quale causa nasce di solito il muda: lungo throughput time, WIP
+alto o molti riavvii. Dopo i punteggi, identifica la fonte che genera più muda gravi e intervieni prima su quella.
 
 **Mappatura sintetica muda → fonte:**
 
@@ -34,21 +28,19 @@ in via prioritaria le cause, non i sintomi singoli.
 | 2. Waiting | Lungo throughput time |
 | 3. Overproduction | Molti riavvii (e/o assenza di pull) |
 | 4. Defects | Molti riavvii (perdita di contesto a ogni handoff) |
-| 5. Transport | Molti riavvii (handoff strutturale) |
+| 5. Motion | Molti riavvii (context switch tra tool e contesti) |
 | 6. Inventory | Lungo throughput time + WIP alto |
-| 7. Motion | Molti riavvii (context switch tra tool e contesti) |
+| 7. Transport | Molti riavvii (handoff strutturale) |
 | 8. Unused Talent | WIP alto (impossibilità di applicare competenze sotto sovraccarico) |
 | 9. Perfection Trap | WIP alto (sovrabbondanza di iterazione concorrente) |
 
-**Cosa cambia in v2.1** (riferimento storico): per ciascun muda è aggiunta
-l'annotazione del bisogno indiretto tipicamente generato. I muda con bisogno
-indiretto SÌ hanno priorità di intervento perché eliminandoli si elimina
-anche il "lavoro di trazione" conseguente — doppio dividendo.
+I muda con **bisogno indiretto SÌ** hanno la priorità. Se elimini uno di questi muda, elimini anche il lavoro di trazione
+che genera: è il doppio dividendo.
 
 **Collegamento al framework v2.4**: questa checklist opera dentro il contesto
 dei **5 Pillar** (Legge Zero, Catena interna, Tre Leggi + Matrice, Bisogni
 diretti/indiretti + Tre fonti di inefficienza, Visibilità del flusso Jidoka)
-del DLF v2.4. Chi entra dalla checklist senza essere passato dal framework
+del DLF v2.5. Chi entra dalla checklist senza essere passato dal framework
 dovrebbe prima leggere le Sezioni 5-9 del DLF: l'identificazione dei muda è
 più precisa quando si sa dove sta il bottleneck del processo, quale lavoro
 di trazione i muda stanno generando, e su quale fonte di inefficienza

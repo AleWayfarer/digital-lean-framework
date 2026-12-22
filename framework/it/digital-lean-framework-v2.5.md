@@ -1,13 +1,13 @@
 # Digital Lean Framework — Pillar e Principi Operativi
 
-**Versione 2.4** · Maggio 2026 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
+**Versione 2.5 (bozza)** · Dicembre 2026 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
 
 *Meno complessità, più risultati.*
 
 > Applicazione sistematica dei principi del lean thinking ai processi umani e digitali delle organizzazioni.
 > Manifesto, architettura, cinque pillar, principi operativi VALUE/STREAM/CLEAN/FLOW/KAIZEN, Digital Lean Index e applicazione per dominio.
 
-DLF — Digital Lean Framework © 2026 Alessio Setaro · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Edizione PDF nella cartella [pdf/it/](../../pdf/it/).
+DLF — Digital Lean Framework © 2026 Alessio Setaro · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Edizione PDF (v2.4) nella cartella [pdf/it/](../../pdf/it/).
 
 ---
 
@@ -156,7 +156,7 @@ Non è un consulente esterno calato dall'alto e non è un mero esecutore di ritu
 
 La **Guida Operativa DLF** è il "come fare": traduce i pillar e i principi del framework in workflow passo-passo. Contiene l'assessment DLI step by step (incluso lo Step 0A-0E), la conduzione degli Sprint Kaizen, l'applicazione del workflow della Legge Zero, la checklist completa dei muda.
 
-**Documenti satellite:** *muda-checklist*, *assessment-dli*, *sprint-kaizen*, *legge-zero-workflow* — completano il toolkit operativo.
+**Documenti satellite:** *muda-checklist*, *assessment-dli*, *sprint-kaizen*, *legge-zero-workflow* — completano il toolkit operativo. In bozza: *ai-readiness-assessment*, per il track AI Adoption.
 
 **Skill digitale.** La **skill Lean Advisor** è l'advisor digitale del framework. Conduce assessment DLI, muda scan, sprint planning e percorsi della Legge Zero in dialogo guidato con il practitioner. È il framework reso interattivo, applicabile in tempo reale durante la conduzione di un assessment o di uno sprint.
 
@@ -1193,7 +1193,7 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 
 *Meno complessità, più risultati.*
 
-*— Digital Lean Framework, v2.4*
+*— Digital Lean Framework, v2.5*
 
 # Glossario completo
 
