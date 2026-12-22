@@ -64,7 +64,8 @@ stima. Le scale servono a ragionare, non a sommare: lo Step 9 le legge come vinc
 **Decide la persona.** Per l'idoneità del processo (Step 1) e il lock-in (Step 6) la regola propone un livello a partire
 dal fattore peggiore. Chi conduce l'assessment può cambiarlo, in più o in meno, scrivendo il motivo. Il report riporta
 il livello della regola, quello scelto, chi ha deciso e perché. Una skill o un agente può proporre la modifica, non
-deciderla. I vincoli dello Step 9 non si possono superare così.
+deciderla. Le regole dello Step 9 si applicano al livello scelto e non si possono
+derogare.
 
 **Se manca un dato, si scrive `non valutato`.** Non si riempie il vuoto con una stima ottimista. Se manca un esito che
 serve allo Step 9, la raccomandazione resta condizionata e il pilota non parte: raccogliere quel dato diventa un blocco
@@ -285,7 +286,8 @@ Il rischio del lock-in è quello dello scenario peggiore.
 - il rischio non è alto;
 - il costo di uscita è stimato, e chi possiede il processo può sostenerlo;
 - il vincolo sui dati (Step 2) è rispettato;
-- la dipendenza non crea nuovi bisogni indiretti né talento sprecato (bilancio lean, Step 7);
+- la dipendenza non aumenta nell'insieme i bisogni indiretti e non fa salire nessun muda, Unused Talent compreso
+  (bilancio lean, Step 7);
 - ci sono un responsabile, una data di revisione e una soglia che fa scattare l'uscita.
 
 | Decisione | Quando | Cosa segue |
@@ -298,8 +300,8 @@ Il rischio del lock-in è quello dello scenario peggiore.
 La decisione è di chi possiede il processo; una skill o un agente può proporla. Si conferma dopo lo Step 7, quando il
 bilancio lean è noto.
 
-**Esito:** livello di lock-in (basso, medio, alto), scelta motivata sui due assi, rischio (basso, medio, alto) con lo
-scenario peggiore, e decisione sul debito.
+**Esito:** livello di lock-in (basso, medio, alto), scelta motivata sui due assi, decisione sul debito e, se il
+livello è medio o alto, rischio (basso, medio, alto) con lo scenario peggiore.
 
 ---
 
@@ -412,7 +414,7 @@ quelle rimaste.
 **Regole di decisione (v0.1):**
 
 1. **Cancello.** Se lo Step 0 non passa, nessuna AI nuova: la raccomandazione è lean. L'AI già in uso si tiene solo se
-   rispetta le regole 2 e 3; altrimenti si corregge, si riduce o si spegne.
+   rispetta le regole 2, 3, 6 e 8; altrimenti si corregge, si riduce o si spegne.
 2. **Autonomia.** L'autonomia raccomandata non supera il minimo fra quella ammessa dal rischio (Step 3) e quella
    sostenibile dalla maturità (Step 4: 0 → A0; 1 → fino ad A1; 2 → fino ad A2; 3 → fino ad A3).
 3. **Dati.** Qualità 0 → prima si sistemano i dati, niente pilota; qualità 1 → al massimo A1. Vincolo
@@ -427,7 +429,7 @@ quelle rimaste.
 7. **Impatto.** Impatto alto → il pilota parte da A0, anche se è ammesso di più, e si sale con le persone, non prima
    di loro.
 8. **Bilancio lean.** `peggiora` → non si procede: si ridisegna l'uso dell'AI o si sceglie un modello più semplice.
-   `neutro` → solo pilota, con la destinazione del tempo liberato scritta prima di estendere.
+   `neutro` → solo pilota; si estende quando il bilancio diventa `migliora`.
 
 **Verdetto per parte del processo.** Un verdetto unico nasconde le differenze: l'uso attuale può andare corretto,
 l'estensione può essere pronta e l'autonomia completa sconsigliata. Si divide il processo in poche parti, solo dove il
@@ -439,6 +441,10 @@ autonomia. Ogni parte riceve uno di questi verdetti; se uno step dà esiti diver
 | `procedi` | Nessun vincolo aperto, ritorno che regge il costo, bilancio lean che non peggiora | Roadmap di adozione (Step 10) |
 | `rimuovi i blocchi` | L'AI avrebbe senso, ma uno o più vincoli oggi la fermano e si possono togliere | Piano di sblocco, poi roadmap (Step 10) |
 | `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
+
+I verdetti si leggono in quest'ordine: prima `sconsigliata`, poi `rimuovi i blocchi`, poi `procedi`. Vale il primo che
+corrisponde. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto, con un responsabile e una
+scadenza; se manca, è un blocco.
 
 **Esito:** per ogni parte, verdetto, modello raccomandato (interazione × dove gira × sourcing), alternative scartate con
 il motivo e dispositivi Jidoka richiesti. Con `sconsigliata` il modello raccomandato è "nessuno".
@@ -498,7 +504,7 @@ il debito diventa positivo, o si esce.
 | Basta meno | Una regola, un modulo o l'eliminazione del passo danno lo stesso risultato | Quella soluzione, con la sua metrica |
 | Il bottleneck resta umano per scelta | La decisione deve restare a una persona (responsabilità, legge, fiducia) | Ridurre e raggruppare le decisioni, non automatizzarle |
 | Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice | Cambiare processo |
-| Il rischio non è accettabile | Errore grave e irreversibile, o uso vietato da leggi o contratti | Processo umano con controlli migliori |
+| Il rischio non è accettabile | Errore grave e irreversibile che la persona non può intercettare nemmeno in A0, o uso vietato da leggi o contratti | Processo umano con controlli migliori |
 | Lo spreco si sposta | Bilancio lean `peggiora` anche dopo aver ridisegnato l'uso dell'AI | Togliere la causa del bisogno indiretto; lasciare alle persone il lavoro che le fa crescere |
 | I blocchi non si tolgono | Servirebbe più tempo o denaro di quanto vale il ritorno | Rivalutare a una data o a una condizione scritta |
 
@@ -567,7 +573,7 @@ serve davvero a confrontare processi.
 | **Lock-in silenzioso** | Nessuno ha deciso il fornitore, è successo | Step 6 scritto come decisione sul debito |
 | **Debito dimenticato** | Il lock-in è stato accettato, ma nessuno guarda più soglia e data di revisione | Responsabile e revisione nel report; senza, il debito non è positivo |
 | **Persone a guardia dell'AI** | Chi ha più esperienza passa le giornate a correggere bozze | Bilancio lean (Step 7), con Unused Talent valutato da solo |
-| **ROI di sole ore** | Le ore risparmiate non tolgono validazione ed eccezioni | Ritorno netto dei bisogni indiretti |
+| **ROI di sole ore** | Le ore risparmiate si contano senza sottrarre validazione ed eccezioni | Ritorno netto dei bisogni indiretti |
 | **Costo umano invisibile** | Il business case ignora fatica, fiducia e competenze | Step 5 costo umano e Step 8 impatto |
 | **Automatizzare il sintomo** | L'AI risponde a un bisogno indiretto (per esempio un chatbot per "a che punto è il mio ticket?") | Togliere la causa dell'attesa: il bisogno indiretto sparisce (DLF Sez 8) |
 | **Fuori dal bottleneck** | L'AI accelera un passo che non governa il throughput | Step 0 e leva massima dello Step 1 |
