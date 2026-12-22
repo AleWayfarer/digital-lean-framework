@@ -57,8 +57,14 @@ Se manca la mappa del processo, si parte da lì: senza mappa questo assessment p
 | **9. Modello di applicazione** | Incrocio degli Step 1-8 | Modello raccomandato e alternative scartate, con motivo |
 | **10. Roadmap** | Da dove si parte e cosa sblocca il gradino successivo | Gradini con iniziative, metriche e condizioni di passaggio |
 
-Ogni step si valuta su una scala a quattro livelli (0-3) con una motivazione di una riga. Le scale servono a
-ragionare, non a sommare: lo Step 9 le legge come vincoli.
+Ogni step ha il suo esito: un cancello (Step 0), un livello 0-3, un livello di autonomia A0-A3 oppure
+basso/medio/alto. Ogni esito porta una motivazione di una riga e la sua fonte: dato misurato, documento, intervista o
+stima. Le scale servono a ragionare, non a sommare: lo Step 9 le legge come vincoli.
+
+**Decide la persona.** Per l'idoneità del processo (Step 1) e il lock-in (Step 6) la regola propone un livello a partire
+dal fattore peggiore. Chi conduce l'assessment può cambiarlo, in più o in meno, scrivendo il motivo. Il report riporta
+il livello della regola, quello scelto, chi ha deciso e perché. Una skill o un agente può proporre la modifica, non
+deciderla.
 
 ---
 
@@ -89,6 +95,15 @@ ottenere una roadmap (Step 10), il cui primo gradino non è AI.
 | **Eccezioni** | Sono la regola | Frequenti | Rare e riconoscibili | Rarissime e gestite da regola |
 | **Costo dell'errore** | Grave e irreversibile | Grave ma recuperabile | Moderato | Basso e subito visibile |
 
+**Come si ricava l'idoneità** (senza somme, decide il fattore più debole):
+
+- **Bassa:** almeno uno fra ripetitività, variabilità degli input ed eccezioni è a 0.
+- **Alta:** tutti e cinque i fattori sono almeno a 2.
+- **Media:** tutti gli altri casi.
+
+Il livello si può cambiare motivandolo ("Decide la persona"). Il costo dell'errore torna nello Step 3, dove limita
+l'autonomia.
+
 **Esito:** idoneità del processo (bassa, media, alta) e il passo del flusso in cui l'AI avrebbe più leva. La leva
 massima è sul bottleneck cognitivo ripetibile (Guida Operativa Sez 6.4).
 
@@ -107,7 +122,17 @@ al primo anello generano bisogni indiretti lungo tutta la catena (DLF Sez 12.4).
 | **Classificazione** | Pubblici, interni, riservati, segreti? Ci sono dati personali o di categorie particolari? |
 | **Vincoli di residenza** | Possono uscire dal perimetro dell'organizzazione? Da quale giurisdizione? |
 
-**Esito:** qualità dei dati (0-3) e **vincolo sul modello**:
+**Qualità dei dati:**
+
+| Livello | Significato |
+|---|---|
+| 0 | Dati assenti, o inaffidabili al punto da rifarli a mano |
+| 1 | Dati presenti ma incompleti o incoerenti, senza un proprietario |
+| 2 | Dati affidabili per i casi principali, con un proprietario e lacune note |
+| 3 | Dati completi, coerenti, aggiornati e raggiungibili con un'integrazione stabile |
+
+**Esito:** qualità dei dati (0-3) e **vincolo sul modello**. Il vincolo lo decide il dato più delicato che il modello
+deve leggere, non la media:
 
 | Vincolo | Significato |
 |---|---|
@@ -144,6 +169,8 @@ La maturità non si valuta in assoluto: si valuta per capire quanto in alto si p
 | **1 — Esplorazione** | Alcune persone la usano bene | Regole di base sull'uso dei dati | Assistenti conversazionali adottati |
 | **2 — Integrazione** | Un gruppo sa costruire flussi con AI | Regole, responsabilità e revisione dei casi d'uso | AI dentro alcuni processi, con metriche |
 | **3 — Orchestrazione** | Competenze per agenti, valutazione e monitoraggio | Gestione del rischio AI, inventario dei casi d'uso, audit | Agenti in produzione, valutati e monitorati |
+
+Se le tre colonne danno livelli diversi, vale il più basso: è quello il gap da colmare per primo.
 
 **Esito:** livello di maturità (0-3) e i gap che bloccano il gradino successivo.
 
@@ -199,6 +226,9 @@ Due assi indipendenti, da decidere in modo esplicito e non per inerzia:
 | Costo di uscita | Quanto costa, in tempo e denaro, cambiare modello o fornitore? |
 | Controllo dei cambiamenti | Chi decide quando il modello cambia versione e comportamento? |
 | Sovranità | Giurisdizione, residenza dei dati, continuità del fornitore |
+
+**Come si ricava il livello:** alto se almeno un fattore è a 3, medio se il massimo è 2, basso se nessuno supera 1.
+Il livello si può cambiare motivandolo ("Decide la persona").
 
 **Esito:** livello di lock-in (basso, medio, alto), scelta motivata sui due assi e **contromisure**: uno strato fra
 processo e modello che permetta di cambiarlo, un insieme di casi di prova proprio con cui confrontare i modelli, dati
@@ -273,14 +303,16 @@ quelle rimaste.
 
 1. **Cancello.** Se lo Step 0 non passa, nessun modello: la raccomandazione è lean.
 2. **Autonomia.** L'autonomia raccomandata non supera il minimo fra quella ammessa dal rischio (Step 3) e quella
-   sostenibile dalla maturità (Step 4: maturità 0-1 → A0-A1; 2 → fino ad A2; 3 → fino ad A3).
-3. **Dati.** Vincolo `perimetro` → modello locale o in ambiente dedicato; vincolo `contrattuale` → servizio esterno solo
+   sostenibile dalla maturità (Step 4: 0 → A0; 1 → fino ad A1; 2 → fino ad A2; 3 → fino ad A3).
+3. **Dati.** Qualità 0 → prima si sistemano i dati, niente pilota; qualità 1 → al massimo A1. Vincolo `perimetro` → modello locale o in ambiente dedicato; vincolo `contrattuale` → servizio esterno solo
    con garanzie scritte.
 4. **Idoneità.** Idoneità del processo bassa → al massimo conversazionale, finché il processo non si standardizza.
-5. **Costo e ritorno.** Se il ritorno atteso non supera il costo totale (Step 5 e Step 7), si scende di un gradino o si
-   cambia processo.
+5. **Costo e ritorno.** Ritorno e costo totale (Step 5 e Step 7) si confrontano sugli stessi 12 mesi. Se il ritorno è
+   economico, si confrontano le cifre; se non lo è, chi possiede il processo scrive perché vale quel costo, umano
+   compreso. Se il ritorno non regge il confronto, si sceglie un modello più semplice o si cambia processo.
 6. **Lock-in.** A parità di esito si preferisce l'opzione più reversibile.
-7. **Impatto.** Impatto alto → si parte dal gradino più basso e si sale con le persone, non prima di loro.
+7. **Impatto.** Impatto alto → il pilota parte da A0, anche se è ammesso di più, e si sale con le persone, non prima
+   di loro.
 
 **Esito:** modello raccomandato (interazione × dove gira × sourcing), le alternative scartate con il motivo e i
 dispositivi Jidoka richiesti.
@@ -294,7 +326,7 @@ La roadmap è una scala di gradini, ognuno con un'iniziativa piccola, una metric
 | Gradino | Iniziativa | Metrica principale | Condizione per salire |
 |---|---|---|---|
 | 0 | Semplificazione pre-AI (Sprint Kaizen), se lo Step 0 non è passato | DLI, Flow Ratio | Step 0 passato |
-| 1 | Pilota sul modello raccomandato, su 1-2 casi d'uso | Metrica dello Step 7 | Soglia di successo raggiunta per due sprint |
+| 1 | Pilota sul modello raccomandato, su 1-2 casi d'uso (da A0 se l'impatto è alto, regola 7) | Metrica dello Step 7 | Soglia di successo raggiunta per due sprint |
 | 2 | Estensione al processo intero, con i dispositivi Jidoka | Metrica dello Step 7 netta dei bisogni indiretti | Anomalie sotto soglia, persone formate |
 | 3 | Gradino di autonomia successivo, se rischio e maturità lo ammettono | Metrica dello Step 7 e tasso di intervento umano | Nuova valutazione degli Step 3-4 |
 
@@ -310,18 +342,19 @@ processi che usi l'AI readiness come lente sopra la mappa.
 
 ## Report AI Readiness
 
-Un report per processo. I campi sono pensati per essere letti da una persona e da uno strumento.
+Un report per processo. I campi sono pensati per essere letti da una persona e da uno strumento. Accanto a ogni esito si
+scrivono la motivazione e la fonte, così chi legge distingue un dato misurato da una stima.
 
 | Campo | Contenuto |
 |---|---|
 | Processo | Nome, unità di flusso, confini, data della valutazione |
 | Step 0 — Legge Zero | `passa` / `non passa` e azione lean richiesta |
-| Step 1 — Idoneità | Bassa · media · alta, con il passo a leva massima |
+| Step 1 — Idoneità | Bassa · media · alta, con il passo a leva massima; se cambiata: livello della regola, chi ha deciso, motivo |
 | Step 2 — Dati | Qualità 0-3 · vincolo `nessuno` / `contrattuale` / `perimetro` |
 | Step 3 — Autonomia ammessa | A0-A3 e dispositivi Jidoka richiesti |
 | Step 4 — Maturità | 0-3 e gap principali |
 | Step 5 — Costo totale | Economico (fascia, 12 mesi) · umano (basso, medio, alto) |
-| Step 6 — Lock-in | Basso · medio · alto, scelta sui due assi, contromisure |
+| Step 6 — Lock-in | Basso · medio · alto, scelta sui due assi, contromisure; se cambiato: livello della regola, chi ha deciso, motivo |
 | Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
 | Step 9 — Modello | Interazione × dove gira × sourcing, alternative scartate |
