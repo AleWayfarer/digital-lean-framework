@@ -365,6 +365,8 @@ sempre da solo, anche se il totale dei muda migliora:
 - Chi sta imparando continua a fare pratica sui casi che formano il mestiere?
 - Chi fa il lavoro può cambiare o fermare l'AI, o la subisce?
 
+Se l'AI è già in uso, il confronto è fra prima dell'AI e oggi. Se il dato di prima manca, si parte da oggi e si scrive.
+
 | Bilancio lean | Quando |
 |---|---|
 | `migliora` | I bisogni indiretti calano nell'insieme, nessun muda peggiora e il tempo liberato ha una destinazione |
@@ -428,7 +430,8 @@ quelle rimaste.
    piano anti lock-in; `debito non accettabile` → l'opzione è esclusa.
 7. **Impatto.** Impatto alto → il pilota parte da A0, anche se è ammesso di più, e si sale con le persone, non prima
    di loro.
-8. **Bilancio lean.** `peggiora` → non si procede: si ridisegna l'uso dell'AI o si sceglie un modello più semplice.
+8. **Bilancio lean.** `peggiora` → è un blocco e non si procede: si ridisegna l'uso dell'AI o si sceglie un modello più
+   semplice. Diventa `sconsigliata` solo se peggiora anche dopo il ridisegno.
    `neutro` → solo pilota; si estende quando il bilancio diventa `migliora`.
 
 **Verdetto per parte del processo.** Un verdetto unico nasconde le differenze: l'uso attuale può andare corretto,
@@ -443,8 +446,8 @@ autonomia. Ogni parte riceve uno di questi verdetti; se uno step dà esiti diver
 | `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
 
 I verdetti si leggono in quest'ordine: prima `sconsigliata`, poi `rimuovi i blocchi`, poi `procedi`. Vale il primo che
-corrisponde. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto, con un responsabile e una
-scadenza; se manca, è un blocco.
+corrisponde. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto e confermato da chi
+possiede il processo, con un responsabile e una scadenza; se manca, è un blocco.
 
 **Esito:** per ogni parte, verdetto, modello raccomandato (interazione × dove gira × sourcing), alternative scartate con
 il motivo e dispositivi Jidoka richiesti. Con `sconsigliata` il modello raccomandato è "nessuno".
@@ -501,6 +504,7 @@ il debito diventa positivo, o si esce.
 | Motivo | Segnale | Alternativa da proporre |
 |---|---|---|
 | Manca il bisogno | Nessun problema misurabile senza nominare l'AI | Nessun intervento, o torna a VALUE |
+| Si risponde a un sintomo | L'AI serve solo un bisogno indiretto, per esempio le richieste sullo stato di un ticket | Togliere la causa, di solito l'attesa |
 | Basta meno | Una regola, un modulo o l'eliminazione del passo danno lo stesso risultato | Quella soluzione, con la sua metrica |
 | Il bottleneck resta umano per scelta | La decisione deve restare a una persona (responsabilità, legge, fiducia) | Ridurre e raggruppare le decisioni, non automatizzarle |
 | Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice | Cambiare processo |
@@ -609,4 +613,4 @@ serve davvero a confrontare processi.
 - Il costo umano va misurato con le persone (un breve questionario) o stimato dal practitioner?
 - Il bilancio lean deve bloccare anche quando un solo muda sale di poco, o serve una tolleranza?
 - Le regole dello Step 9 vanno tradotte in una tabella di decisione completa?
-- Come si inserisce il percorso nella skill Lean Advisor e nella Guida Operativa (Sez 6.4)?
+- Come si inserisce il percorso nella Guida Operativa (Sez 6.4)? Nel Lean Advisor è già un percorso del track AI Adoption.

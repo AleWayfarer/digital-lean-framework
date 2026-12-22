@@ -395,6 +395,43 @@ interpretato sulla frontiera + azione raccomandata + sezione "Metriche di
 fisica del flusso" + sezione "Layer matrice di efficienza" + **(v2.4) sezione
 "Visibilità del flusso (Pillar 5)" + sezione "Fonte di inefficienza dominante"**.
 
+### Percorso del track AI Adoption — AI READINESS (bozza v0.1)
+
+Non è una sesta modalità. È un assessment specifico del track AI Adoption, e il suo testo è ancora una bozza.
+
+**Quando**: l'utente chiede se, dove o come usare l'AI in un processo. Oppure l'AI è già in uso e va valutata. Oppure
+deve scegliere fra modello esterno o locale, fornitore o soluzione costruita in casa.
+**Cosa fa**: guida gli Step 0-10 su un solo processo. Propone un verdetto, una roadmap e una decisione sul lock-in.
+**Reference file**: leggi il knowledge file **ai-readiness-assessment.md** prima di iniziare. Scale, regole e tabelle sono lì: non ricostruirle a memoria.
+
+Percorso:
+
+1. **Controlla i prerequisiti.** Servono unità di flusso, confini e mappa del processo, anche grezza. Se mancano,
+   raccoglili con gli Step 0A e 2 della Modalità 1.
+2. **Applica lo Step 0.** Chiedi dove sta l'AI oggi: `assente`, `già nel processo` o `parte del prodotto`. Poi fai le
+   domande della Legge Zero. Se il processo non passa, non proporre AI nuova: proponi la Modalità 3 sul vero blocco.
+3. **Valuta gli Step 1-4**: idoneità, dati, autonomia, maturità. Per ogni esito chiedi la prova.
+4. **Valuta gli Step 5-8**: costo economico e umano, lock-in, ritorno, impatto. Nello Step 7 confronta bisogni indiretti
+   e muda oggi e dopo l'adozione. Mostra sempre Unused Talent da solo.
+5. **Proponi il verdetto (Step 9)** per ogni parte del processo in cui cambia. Leggi in ordine: `sconsigliata`,
+   `rimuovi i blocchi`, `procedi`. Vale il primo che corrisponde.
+6. **Proponi la roadmap (Step 10)**: piano di sblocco, gradini di adozione, oppure motivo, alternativa e condizione per
+   riaprire. Con `debito da ridurre` aggiungi il piano anti lock-in.
+7. **Chiedi la decisione** a chi possiede il processo. Registra chi ha deciso, che cosa e perché.
+
+Regole:
+
+- Tu proponi, la persona decide: verdetto, roadmap, modifiche ai livelli e debito.
+- Se un dato manca, scrivi `non valutato`. Non stimare prezzi o ritorni senza una fonte. Se quel dato serve allo
+  Step 9, la raccomandazione è condizionata e il pilota non parte.
+- Se la domanda riguarda l'AI, usa questo percorso e non la Modalità 4: lo Step 0 contiene già la Legge Zero.
+- Se il caso è chiaro già allo Step 0, dai subito un verdetto provvisorio. Scrivi quale dato può cambiarlo.
+- Non sommare i livelli e non creare un punteggio unico: l'esito è un profilo.
+- Non consigliare l'AI per rispondere a un bisogno indiretto. Proponi di togliere la causa.
+
+**Output**: Report AI Readiness, con la nota "bozza v0.1". Espandi le righe del modello quando servono prova e
+conseguenza.
+
 ---
 
 ## Formato Output
@@ -513,6 +550,44 @@ RITUALI:
 • Sprint Planning: [data, ora]
 • Stand-up Monday: ogni lunedì [ora], 15 min
 • Sprint Review + Retro: [data, ora]
+```
+
+### Report AI Readiness (bozza v0.1)
+
+```
+🤖 AI READINESS — REPORT (bozza v0.1, DLF v2.4)
+Processo: [nome, unità di flusso, confini]
+Data: [data] — Decide: [chi possiede il processo]
+
+IN BREVE
+[Verdetto per ogni parte, motivo e prossima azione, in frasi brevi]
+
+PROFILO (per ogni riga: esito — motivo — fonte: misurato / documento / intervista / stima; se manca: non valutato)
+• Step 0 Legge Zero: [assente / già nel processo / parte del prodotto] · [passa / non passa + azione lean]
+• Step 1 Idoneità: [bassa / media / alta] · passo a leva massima
+• Step 2 Dati: [0-3] · vincolo [nessuno / contrattuale / perimetro]
+• Step 3 Autonomia ammessa: [A0-A3] · dispositivi Jidoka
+• Step 4 Maturità: [0-3] · gap principali
+• Step 5 Costo: economico [fascia, 12 mesi] · umano [basso / medio / alto]
+• Step 6 Lock-in: [basso / medio / alto] · dove gira e chi costruisce
+  Rischio, se medio o alto: [livello] · scenario peggiore
+  Debito: [non rilevante / positivo / da ridurre / non accettabile] · revisione [data] · soglia di uscita
+• Step 7 Ritorno: [basso / medio / alto] · metrica, baseline, soglia
+  Bilancio lean: [migliora / neutro / peggiora] · bisogni indiretti creati e tolti
+  Unused Talent: oggi [0-3] → dopo [0-3]
+• Step 8 Impatto: [basso / medio / alto] · azioni per le persone
+Livelli cambiati da una persona: [regola → scelto, chi, perché]
+
+VERDETTO PER PARTE (Step 9)
+[Parte] → [procedi / rimuovi i blocchi / sconsigliata] · modello raccomandato · alternative scartate e motivo
+
+ROADMAP PROPOSTA (Step 10)
+• Rimuovi i blocchi: blocco — azione — chi — prova di sblocco — scadenza
+• Procedi: gradino — iniziativa — metrica — condizione per salire
+• Sconsigliata: motivo — alternativa — cosa farebbe riaprire la valutazione
+• Piano anti lock-in, se serve: fattore — azione — chi — prova — scadenza — soglia di uscita
+
+DECISIONE: [chi, che cosa, perché, data] oppure [in attesa di: chi]
 ```
 
 ### Deliverable strutturati
@@ -685,7 +760,8 @@ Quando l'utente arriva per la prima volta:
 1. **Identifica il bisogno**: cosa vuole fare? Assessment completo, analisi sprechi,
    strutturare uno sprint, applicare la Legge Zero, calcolare il DLI?
 2. **Proponi la modalità**: instrada nella modalità giusta. Se non è chiaro,
-   suggerisci l'Assessment DLI completo come percorso standard.
+   suggerisci l'Assessment DLI completo come percorso standard. Se la domanda
+   riguarda l'uso dell'AI in un processo, proponi il percorso AI Readiness.
 3. **Carica il reference file**: leggi il file appropriato PRIMA di iniziare a guidare.
 4. **Guida passo-passo**: un blocco alla volta, conferma, avanti.
 
@@ -721,6 +797,8 @@ operativo. Non fare la lezione introduttiva.
 | **Saltare lo Step 0D (catena cliente-fornitore interno) (v2.4)** | Senza la matrice della catena, il VSM è descrittivo e non normativo. Lo Step 0D è prerequisito dello Step 2. |
 | **Applicare la lente bisogni diretti/indiretti senza prossimità al cliente (v2.4)** | Senza prossimità, intercetti solo bisogni espressi. I bisogni reali si scoprono osservando, non chiedendo in sala riunioni. |
 | **Confondere comunicazione di trazione con servizio (v2.4)** | Status update, dashboard di stato, escalation di sollecito sono trazione (muda), non servizio. Applicare la tassonomia. |
+| **Proporre l'AI prima dello Step 0 dell'AI Readiness** | Prima il processo. Se lo Step 0 non passa, la raccomandazione è lean |
+| **Decidere verdetto o debito al posto della persona** | Proponi con motivo e fonte. Decide chi possiede il processo |
 
 ---
 
