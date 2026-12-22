@@ -130,7 +130,7 @@ RITUALI SCHEDULATI:
 
 ## <a name="standup"></a>Template: Monday Stand-up (15 min)
 
-### Struttura (3 domande per persona):
+### Struttura (3 domande per persona + 2 verifiche di squadra):
 
 **1. Cosa è stato fatto dall'ultimo stand-up?**
 - Riporta fatti, non intenzioni. "Ho fatto X", non "sto lavorando su X".

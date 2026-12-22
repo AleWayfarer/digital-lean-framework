@@ -242,7 +242,7 @@ L'Assessment DLI è il percorso strutturato in 7 step (da 0 a 6) che misura la s
 | **Elemento** | **Dettaglio** |
 | --- | --- |
 | **CON CHI** | Owner del processo, 2-3 operatori che vivono il processo, 1 stakeholder di business. Per lo Step 0B deve essere presente chi può dichiarare il quadrante target strategico. |
-| **QUANTO TEMPO** | Assessment completo: 4-6 ore distribuite su 2-3 sessioni. Step 0-1: 75-105 min (con 0C bisogni e 0D catena interna). Step 2: 75-105 min. Step 3: 60-90 min. Step 4-5: 60-90 min (incluse le azioni matrice-aware). Step 6: 30 min (a fine sprint). |
+| **QUANTO TEMPO** | Assessment completo (Step 0-5): 4.5-6.5 ore distribuite su 3 sessioni. Step 0-1: 75-105 min (con 0C bisogni, 0D catena interna e 0E visibilità del flusso). Step 2: 75-105 min. Step 3: 60-90 min. Step 4-5: 60-90 min (incluse le azioni matrice-aware). Step 6: 30 min (a fine sprint). |
 | **COSA NE ESCE** | Report DLI completo: baseline, muda assessment, DLI scorecard, metriche di fisica del flusso, posizionamento sulla matrice di efficienza con frontiera raggiungibile, matrice della catena interna, piano di intervento matrice-aware. |
 | **COME SI MISURA** | DLI composito calcolato e documentato. Quadrante attuale e target dichiarati. Piano di intervento con owner, metriche, sprint target, leva fisica del flusso impattata e transizione di quadrante. |
 
@@ -542,19 +542,23 @@ Dettagli di calcolo per ciascuna dimensione: vedi DLF v2.5 Sezioni 11.1, 11.2, 1
 
 ## 2.6 Step 5 — Piano di Intervento
 
-Il piano di intervento applica la regola di priorità bottleneck → WIP → variabilità. Aggiunge poi un livello strategico: le azioni matrice-aware, scelte in funzione della transizione di quadrante.
+Il piano di intervento applica la regola di priorità bottleneck → WIP → variabilità. Aggiunge poi un livello strategico: le azioni matrice-aware, scelte in funzione della transizione di quadrante. Include infine le azioni fonte-aware (sulla fonte di inefficienza) e Jidoka-aware (sulla visibilità del flusso).
 
 **Struttura del piano di intervento**
 
-Il piano produce quattro output strutturati:
+Il piano produce sei output strutturati:
 
 - **1. Le 3 azioni prioritarie sui 9 muda.**
 
-- **2. La leva fisica del flusso impattata dalla prima azione**, in ordine di priorità: bottleneck → WIP → variabilità.
+- **2. La leva fisica del flusso impattata dalla prima azione**, in ordine di priorità: bottleneck → WIP → variabilità. Eccezione: se manca la dashboard di flow, la prima azione è introdurla. La leva fisica viene subito dopo.
 
 - **3. Le azioni matrice-aware in funzione della transizione.** Parti dalla coppia (quadrante attuale → quadrante target) dichiarata in 0B. Scegli le azioni specifiche nella tabella sotto.
 
-- **4. La dichiarazione della frontiera raggiungibile** come tetto realistico del DLI nel quadrante target (qualitativa, basata sulla variabilità rilevata).
+- **4. Le azioni fonte-aware.** Identifica la fonte di inefficienza dominante: lungo throughput time, WIP alto o molti riavvii. Dai priorità agli interventi che agiscono sulla fonte, non solo sui sintomi.
+
+- **5. Le azioni Jidoka-aware.** Ogni sprint deve avere una dashboard di flow e almeno una soglia di anomaly detection attiva. Se manca un dispositivo, introdurlo è la prima azione dello sprint.
+
+- **6. La dichiarazione della frontiera raggiungibile** come tetto realistico del DLI nel quadrante target (qualitativa, basata sulla variabilità rilevata).
 
 ### Tabella delle azioni matrice-aware
 
@@ -579,9 +583,11 @@ Compila il Report DLI con questi elementi, incluso il posizionamento strategico:
 | **DLI interpretato** | DLI letto come % della frontiera raggiungibile, non % dell'ideale teorico. Es: "DLI 56 su frontiera 75 → 75% della frontiera realistica". |
 | **3 metriche di fisica del flusso** | WIP totale, bottleneck identificato, variabilità complessiva. |
 | **Top 3 muda con bisogno indiretto** | Da Step 3 (Muda Assessment). |
-| **Piano di intervento** | 3 azioni prioritarie + leva fisica + transizione sulla matrice + frontiera dichiarata. |
+| **Visibilità del flusso (Pillar 5)** | Da Step 0E: livello dei 4 dispositivi Jidoka e gap dominante. Non entra nella formula del DLI. |
+| **Fonte di inefficienza dominante** | Da Step 3: la fonte che genera la maggior parte dei muda osservati (lungo throughput time / WIP alto / molti riavvii). |
+| **Piano di intervento** | 3 azioni prioritarie + leva fisica + transizione sulla matrice + fonte aggredita + componente Jidoka + frontiera dichiarata. |
 
-**OUTPUT STEP 5:** Report DLI completo con baseline numerica, posizionamento matrice, frontiera raggiungibile, piano di intervento matrice-aware pronto per lo Sprint Kaizen.
+**OUTPUT STEP 5:** Report DLI completo con baseline numerica, posizionamento matrice, frontiera raggiungibile, visibilità del flusso, fonte dominante, piano di intervento pronto per lo Sprint Kaizen.
 
 ## 2.7 Step 6 — Ri-assessment (con tracking matrice)
 
@@ -658,7 +664,7 @@ Questo è un assessment DLI completo su un processo reale. Include i confini esp
 | Stop the line | Non dichiarato. Sotto pressione, il team "passa avanti" i ticket anche se la qualità del triage è scarsa. | Non esiste come dispositivo. |
 | Built-in quality | Quality gate solo alla validazione finale (Step 5). Nessun controllo built-in nei passaggi intermedi (triage, approvazione, esecuzione). | Misti: controllo solo a valle. |
 
-**Gap Jidoka dominante:** assenza di visual management di flow. Va aggredita con uno dei primi interventi dello Step 5 (vedi sotto).
+**Gap Jidoka dominante:** assenza di visual management di flow. Va aggredita con la prima azione dello Step 5 (vedi sotto).
 
 ### Step 2 — Value Stream Map
 
@@ -670,6 +676,8 @@ Questo è un assessment DLI completo su un processo reale. Include i confini esp
 | 4. Esecuzione Tier 2 | Specialista | 30 min | 12 ore | 12 | variabile |
 | 5. Validazione utente | Utente | 10 min | 6 ore | 5 | molto variabile |
 | 6. Chiusura | Tier 1 | 5 min | 1 ora | 3 | stabile |
+
+**Nota sui dati:** WIP e attese dei singoli step sono illustrativi. Non rispettano la Legge di Little step per step. I calcoli dell'esempio usano solo i totali.
 
 **Metriche aggregate** (ticket che passa dall'approvazione):
 
@@ -698,7 +706,17 @@ Questo è un assessment DLI completo su un processo reale. Include i confini esp
 
 Il piano applica la regola di priorità (bottleneck → WIP → variabilità). Applica anche le azioni della transizione Isole → Oceano: cap WIP rigoroso, buffer di capacità, attacco al bottleneck e alla variabilità, comunicazione esplicita sulla riduzione dell'utilizzo.
 
-**Intervento 1 — Aggredisce il bottleneck (priorità massima):**
+**Prima azione — Introduce la dashboard di flow (viene prima dei tre interventi):**
+
+- Gap target: assenza di visual management di flow (Step 0E)
+
+- Azione: attivare una dashboard con throughput time, WIP per step e throughput del bottleneck, confrontati con la baseline. Attivare almeno una soglia di anomaly detection sul WIP.
+
+- Azione Jidoka-aware: senza questa dashboard il team non vede l'effetto dei tre interventi.
+
+- Owner: IT Service Manager. Metrica: dashboard usata in ogni stand-up del lunedì (sì/no)
+
+**Intervento 1 — Aggredisce il bottleneck (priorità massima tra le leve fisiche):**
 
 - Muda target: Waiting (#2) + Overprocessing (#1) sull'approvazione
 
@@ -714,7 +732,7 @@ Il piano applica la regola di priorità (bottleneck → WIP → variabilità). A
 
 - Muda target: Inventory (#6): backlog troppo grande
 
-- Intervento: cap WIP a 10 ticket per analista Tier 1
+- Intervento: cap WIP a 3 ticket per analista Tier 1
 
 - Leva fisica: WIP
 
@@ -1114,9 +1132,9 @@ Apri una conversazione nel progetto DLF e descrivi cosa vuoi fare. Esempi:
 
 | **Sessione** | **Durata** | **Cosa fare** | **Output** |
 | --- | --- | --- | --- |
-| **Sessione 1** | 75-105 min | Step 0 completo (0A + 0B matrice + 0C bisogni + 0D catena interna) + Step 1 (Selezione) + inizio Step 2 | Unità di flusso, posizionamento matrice (attuale + target + frontiera), bisogni diretti/indiretti, matrice catena interna, confini processo, primi step mappati |
-| **Sessione 2** | 75-105 min | Completa lo Step 2 (inclusi WIP, bottleneck, variabilità) + Step 3 (Muda Assessment) | Value Stream Map completa con metriche di fisica del flusso + Waste Score + annotazioni bisogni indiretti |
-| **Sessione 3** | 60-90 min | Step 4 (Calcolo DLI) + Step 5 (Piano matrice-aware) + Sprint Planning | DLI Scorecard + interpretazione su frontiera + leve fisiche identificate + Sprint Card #1 con leva fisica e movimento atteso sulla matrice |
+| **Sessione 1** | 105-150 min | Step 0 completo (0A + 0B matrice + 0C bisogni + 0D catena interna + 0E visibilità del flusso) + Step 1 (Selezione) + inizio Step 2 | Unità di flusso, posizionamento matrice (attuale + target + frontiera), bisogni diretti/indiretti, matrice catena interna, confini processo, gap Jidoka dominante, primi step mappati |
+| **Sessione 2** | 105-150 min | Completa lo Step 2 (inclusi WIP, bottleneck, variabilità) + Step 3 (Muda Assessment) | Value Stream Map completa con metriche di fisica del flusso + Waste Score + annotazioni bisogni indiretti |
+| **Sessione 3** | 60-90 min + 60 min per lo Sprint Planning | Step 4 (Calcolo DLI) + Step 5 (Piano matrice-aware) + Sprint Planning | DLI Scorecard + interpretazione su frontiera + leve fisiche identificate + Sprint Card #1 con leva fisica e movimento atteso sulla matrice |
 
 # Nota finale
 

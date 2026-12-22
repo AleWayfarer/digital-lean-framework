@@ -248,7 +248,8 @@ Percorso:
 4. Collega al DLI (quale dimensione impatta)
 5. Dichiara la leva fisica del flusso impattata: bottleneck / WIP /
    variabilità / nessuna. **Regola**: il primo intervento dello sprint deve
-   muovere una delle tre leve fisiche
+   muovere una delle tre leve fisiche. Eccezione: se manca la dashboard di
+   flow, prima introducila (punto 7)
 6. Dichiara il movimento atteso sulla matrice di efficienza: da
    quadrante X verso quadrante Y, oppure "mantenimento posizione attuale". Se
    l'intervento è coerente con la transizione strategica dichiarata in Step 0B,
@@ -516,7 +517,7 @@ TOP 3 INTERVENTI (Step 5 — bottleneck-aware + matrice-aware + Jidoka-aware/fon
    Componente Jidoka: [dashboard introdotto / soglia attivata / quality gate built-in]
 2. ...
 3. ...
-Regola applicata: il primo intervento muove [bottleneck/WIP/variabilità].
+Regola applicata: il primo intervento [introduce la dashboard di flow, se manca / muove bottleneck, WIP o variabilità].
 Fonte dominante aggredita: [quale, da quali interventi].
 Coerenza Jidoka: [dashboard di flow attivo? Soglie attive? Quality gate built-in?]
 Coerenza matrice: tutti gli interventi sono coerenti con la transizione [X]→[Y].

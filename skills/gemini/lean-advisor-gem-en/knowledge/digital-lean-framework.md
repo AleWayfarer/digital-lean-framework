@@ -984,7 +984,7 @@ Il Digital Lean Index è un indice composito che misura la "salute lean" di un p
 
 | **Dimensione** | **Cosa misura** | **Come si calcola** | **Range** |
 | --- | --- | --- | --- |
-| **Waste Score** | Quanti dei 9 muda sono presenti e con che intensità | Assessment su ciascun muda (0=assente, 1=lieve, 2=moderato, 3=grave). Media pesata. | 0 (pulito) → 27 (critico) |
+| **Waste Score** | Quanti dei 9 muda sono presenti e con che intensità | Assessment su ciascun muda (0=assente, 1=lieve, 2=moderato, 3=grave). Somma dei 9 punteggi. | 0 (pulito) → 27 (critico) |
 | **Flow Ratio** | Quanto del throughput time è effettivamente lavoro vs. attesa | Tempo a valore / Tempo totale del processo end-to-end × 100 | 0% → 100% (ideale) |
 | **Complexity Score** | Numero di tool, handoff, approvazioni, dipendenze nel processo | Conteggio ponderato: tool ×1 + handoff ×2 + livelli approvazione ×3 + dipendenze esterne ×2 | 0 (semplice) → illimitato |
 | **Value Alignment** | Quanto ogni attività è collegata a un outcome misurabile per il cliente/utente | % di attività nel processo con collegamento diretto a un outcome di valore definito | 0% → 100% (ideale) |
@@ -1034,7 +1034,7 @@ Oltre alle 4 dimensioni del DLI, il framework introduce tre metriche aggiuntive 
 
 Queste tre metriche non entrano nel calcolo del DLI composito (la formula resta invariata), ma:
 
-- Orientano il piano di intervento (Step 5): il primo intervento dello sprint successivo deve aggredire bottleneck, WIP o variabilità, in quest'ordine di priorità.
+- Orientano il piano di intervento (Step 5): il primo intervento dello sprint successivo deve aggredire bottleneck, WIP o variabilità, in quest'ordine di priorità. Se manca la dashboard di flow, introducila prima (vedi 11.7).
 
 - Diventano metriche di sprint Kaizen: ogni sprint dichiara su quale delle tre leve fisiche sta agendo e misura il delta a chiusura.
 
@@ -1055,7 +1055,7 @@ Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer
 | **Posizione attuale sulla matrice** | Quadrante (Deserto/Isole/Oceano/Stato Perfetto) + valutazione qualitativa alto/basso su entrambi gli assi. |
 | **Quadrante target** | Dichiarato dal management nello Step 0B esteso dell'assessment (l'"ambizione" strategica — strategia operativa, non d'impresa, vedi Sez 7.5.4). Va dichiarato prima di iniziare l'analisi delle azioni. |
 | **Vettore di movimento** | Da quadrante attuale a quadrante target. Indica la natura del cambio richiesto. |
-| **Frontiera raggiungibile** | Dato il livello di variabilità qualitativa rilevato, qual è il tetto realisticamente raggiungibile nel quadrante target. Es: "Variabilità alta → Stato Perfetto inaccessibile; vertice realistico dell'Oceano è qualitativamente attorno a 75/100." |
+| **Frontiera raggiungibile** | Dato il livello di variabilità qualitativa rilevato, qual è il tetto realisticamente raggiungibile nel quadrante target. Es: "Variabilità alta → Stato Perfetto inaccessibile; vertice realistico dell'Oceano è qualitativamente attorno a 65/100." |
 | **DLI interpretato** | DLI composito (numero 0-100) letto come % della frontiera raggiungibile, non % dell'ideale teorico. Es: "DLI 56 su frontiera 75 → 75% della frontiera realistica." |
 | **Azioni matrice-aware** (coerenti con la matrice) | Indicazioni concrete prodotte dalla coppia (attuale, target) — vedi tabella della Sezione 7.5.5 e 11.7. |
 | **Visibilità del flusso (Pillar 5)** | Valutazione qualitativa Jidoka digitale: presenza/assenza di dashboard di flow real-time, anomaly detection con soglie, potere di stop-the-line, quality gate built-in. Espressa come componente qualitativa del Report (non entra nella formula del DLI composito). |
@@ -1065,7 +1065,7 @@ Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer
 
 ## 11.7 Le azioni nello Step 5
 
-**Lo Step 5 dell'Assessment DLI (piano di intervento) produce azioni concrete su tre dimensioni di lettura:**
+**Lo Step 5 dell'Assessment DLI (piano di intervento) produce questi elementi:**
 
 - Le 3 azioni prioritarie sui 9 muda.
 
@@ -1081,7 +1081,7 @@ Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer
 
 # 12. Applicazione per Dominio
 
-Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transversal layer di orchestrazione (12.5). I tracks sono cantieri specialistici day-to-day (di lavoro quotidiano). Il transversal layer si usa quando un'iniziativa end-to-end attraversa più tracks. La struttura dei 5 sotto-principi (Legge Zero, Catena cliente-fornitore interno, Bisogni, VALUE/STREAM/CLEAN/FLOW/KAIZEN) è la stessa per tutti: cambia il contenuto applicato.
+Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transversal layer di orchestrazione (12.5). I tracks sono cantieri specialistici day-to-day (di lavoro quotidiano). Il transversal layer si usa quando un'iniziativa end-to-end attraversa più tracks. La struttura (Legge Zero, Catena cliente-fornitore interno, Bisogni, VALUE/STREAM/CLEAN/FLOW/KAIZEN) è la stessa per tutti: cambia il contenuto applicato.
 
 ***Nota di scope: oggi il DLF è focalizzato su questi 4 + 1. Le prossime versioni si estenderanno ad altri operational tracks e transversal layers.***
 
@@ -1322,5 +1322,5 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **Value Alignment** | Una delle quattro dimensioni del DLI: % di attività del processo collegate a un outcome di valore definito. | 11.1 |
 | **Value Stream Mapping (VSM)** | Mappa del flusso end-to-end con tempi, handoff, muda. Nel DLF include la catena cliente-fornitore interno per ogni step. | 10.2 |
 | **Variabilità** | Oscillazione del processo. Schiaccia la frontiera dell'efficienza (Legge dell'Effetto della Variabilità). Si riduce con standardizzazione e smoothing (livellamento) degli arrivi. | 7.3 |
-| **Waste Score** | Una delle quattro dimensioni del DLI: somma pesata dell'intensità di ognuno dei 9 muda. | 11.1 |
+| **Waste Score** | Una delle quattro dimensioni del DLI: somma dei punteggi dei 9 muda, da 0 a 27. | 11.1 |
 | **WIP — Work In Progress** | Numero di unità di flusso simultaneamente in lavorazione. Componente della Legge di Little. Limitarlo (cap su WIP) è la leva operativa più rapida sul throughput time. | 7.1 |

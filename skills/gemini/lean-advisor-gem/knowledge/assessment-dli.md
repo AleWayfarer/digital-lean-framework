@@ -314,7 +314,7 @@ STEP 0 — ORIENTAMENTO STRATEGICO
 • Quadrante attuale sulla matrice: [Deserto/Isole/Oceano/Stato Perfetto]
 • Quadrante target dichiarato: [...]
 • Vettore di movimento: [da → a]
-• Frontiera raggiungibile preliminare: [qualitativa, es. "~75 dato variabilità alta"]
+• Frontiera raggiungibile preliminare: [qualitativa, es. "~65 dato variabilità alta"]
 • Bisogno diretto: [una frase]
 • Bisogni indiretti generati: [elenco]
 • Lavoro di trazione stimato: [% del tempo team]
@@ -607,7 +607,8 @@ all'utilizzo.
 
 Gli interventi che non muovono nessuna delle tre leve sono validi, ma vanno dopo. Esempio: eliminare un report inutile
 riduce il muda di Overproduction e migliora il Value Alignment. **Il primo intervento dello sprint deve muovere una
-delle tre leve fisiche.**
+delle tre leve fisiche.** Eccezione: se manca la dashboard di flow, il primo
+intervento è introdurla (vedi "Azioni Jidoka-aware"). La leva fisica viene subito dopo.
 
 ### Matrice di prioritizzazione
 
@@ -649,10 +650,6 @@ raggiungibile**, cioè il tetto realistico del DLI nel quadrante target. Questo 
 Esempio: "Frontiera raggiungibile con variabilità alta: ~70/100. DLI attuale 32 → 46% della frontiera realistica. DLI
 target post-sprint 56 → 80% della frontiera realistica."
 
-Gli interventi che non muovono nessuna delle tre leve sono validi, ma vanno dopo. Esempio: eliminare un report inutile
-riduce il muda di Overproduction e migliora il Value Alignment. **Il primo intervento dello sprint deve muovere una
-delle tre leve fisiche.**
-
 ### Azioni Jidoka-aware
 
 Il terzo livello dello Step 5 è il Pillar 5 (Jidoka digitale): ogni intervento dello sprint deve essere coerente con
@@ -660,7 +657,7 @@ esso. Applica tre regole:
 
 **Regola 1 — Visibilità del flusso minima**: ogni sprint deve avere una dashboard di flow (non di stato) accessibile al
 team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, **il primo intervento
-dello sprint è l'introduzione della dashboard di flow**. Viene prima di altri quick win sui muda. Non puoi accelerare il
+dello sprint è l'introduzione della dashboard di flow**. Viene prima degli interventi sulle leve fisiche e sui muda. Non puoi accelerare il
 flow se non lo vedi mentre funziona.
 
 **Regola 2 — Anomaly detection con soglie**: in ogni sprint, dichiara almeno una soglia di anomaly detection attiva
@@ -706,7 +703,7 @@ INTERVENTO 1 (priorità massima):
 INTERVENTO 2: [...stessi campi...]
 INTERVENTO 3: [...stessi campi...]
 
-REGOLA APPLICATA: il primo intervento muove [bottleneck/WIP/variabilità].
+REGOLA APPLICATA: il primo intervento [introduce la dashboard di flow, se manca / muove bottleneck, WIP o variabilità].
 FONTE DOMINANTE AGGREDITA: [quale fonte, da quali interventi].
 COERENZA JIDOKA: dashboard di flow attiva? Soglie attive? Quality gate built-in attivi? [sì/parziale/no]
 COERENZA MATRICE: tutti gli interventi sono coerenti con la transizione [X]→[Y].

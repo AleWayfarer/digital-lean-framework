@@ -236,7 +236,8 @@ Path:
 4. Link to the DLI (which dimension it impacts)
 5. Declare the physical flow lever impacted: bottleneck / WIP / variation /
    none. **Rule**: the first intervention of the sprint must move one of the
-   three physical levers
+   three physical levers. Exception: if there is no flow dashboard, introduce it
+   first (point 7)
 6. Declare the expected movement on the efficiency matrix: from quadrant X
    toward quadrant Y, or "hold current position". If consistent with the
    strategic transition declared in Step 0B, confirm it; otherwise flag the
@@ -506,7 +507,7 @@ TOP 3 INTERVENTIONS (Step 5 — bottleneck-aware, matrix-aware, Jidoka-aware, so
    Jidoka component: [dashboard introduced / threshold activated / built-in quality gate]
 2. ...
 3. ...
-Rule applied: the first intervention moves [bottleneck/WIP/variation].
+Rule applied: the first intervention [introduces the flow dashboard, if missing / moves bottleneck, WIP or variation].
 Dominant source attacked: [which, by which interventions].
 Jidoka consistency: [flow dashboard active? Thresholds active? Built-in quality gate?]
 Matrix consistency: all interventions are consistent with the [X]→[Y] transition.

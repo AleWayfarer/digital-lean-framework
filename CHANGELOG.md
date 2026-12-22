@@ -38,6 +38,12 @@ Draft for the author's review. It becomes a release only when the author approve
 - **Master Sez 4.2, service communication:** it is value only if it does not replace the fix of the process. The table and one glossary entry classified it as muda, against the note in the same section and Sez 9.2.
 - **Master Sez 7.1, Little's Law:** Cycle Time is the average interval between two completed units, not the processing time of one unit. The formula does not change. Example, levers, measurement steps and glossaries updated.
 - **Master Sez 7.3, variability example:** one person instead of five, so utilization is 80% (it was 16%) and variability does create a queue.
+- **First action of a sprint:** if there is no flow dashboard, introducing it comes first; the physical lever (bottleneck, WIP, variability) comes right after. This was already in Master Sez 11.7. The DLI Assessment, the Operating Guide and the Lean Advisor now say it wherever they state the rule.
+- **Operating Guide Sez 2.6:** the intervention plan and the DLI Report now include flow visibility (Pillar 5) and the dominant source of inefficiency, as in Master Sez 11.
+- **Operating Guide Sez 2.8:** the example starts with the flow dashboard. The WIP cap is 3 tickets per analyst (was 10, above the current average of 5). WIP and waiting times of the single steps are declared illustrative.
+- **Operating Guide, duration of the assessment:** 4.5-6.5 hours in 3 sessions (was 4-6 hours in 2-3 sessions), equal to the sum of Steps 0-5. The Sprint Planning (1 hour) is counted apart. Session 1 includes Step 0E.
+- **Reachable frontier with high variability:** the examples now say about 65, inside the 60-70 range of the rule (they said 75).
+- **Wording:** the Waste Score is a sum, not a weighted average. Wrong counts removed in Master Sez 11.7 and 12. The Sprint Kaizen stand-up has 3 questions per person and 2 team checks. A repeated paragraph removed from the DLI Assessment, Step 5.
 
 **Not updated yet**
 
