@@ -722,6 +722,8 @@ Il piano applica la regola di priorità (bottleneck → WIP → variabilità). A
 
 - Intervento: delegare al Tier 1 l'approvazione dei ticket sotto soglia. Solo i ticket ad alto rischio restano nella catena dei manager.
 
+- Quality gate built-in: il Tier 1 controlla al triage che il ticket sia completo. Se mancano dati, li chiede subito all'utente e non passa il ticket allo step successivo.
+
 - Leva fisica: bottleneck (Step 3 eliminato/ridotto)
 
 - Azione matrice-aware (Isole → Oceano): cap WIP rigoroso + attacco al bottleneck, coerente con la transizione.
@@ -912,6 +914,8 @@ Ogni lunedì mattina, il team condivide:
 - Blocchi e dipendenze
 
 - Aggiornamento rapido delle metriche
+
+- Verifica della dashboard di flow: throughput time, WIP e throughput rispetto alla baseline. Se è scattata una soglia, il team dice quale azione ha attivato
 
 ## 4.4 Sprint Review + Retrospettiva (1h — Giorno 10)
 
