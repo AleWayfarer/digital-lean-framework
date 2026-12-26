@@ -530,6 +530,23 @@ l'AI può rendere poco sul tempo e molto sul costo, o il contrario. Per ogni sce
 | Soddisfazione | Cosa dice il cliente dopo la chiusura? Quanti casi si riaprono? |
 | Punto di pareggio | Quanti errori o passaggi in più azzerano il risparmio? |
 
+**Il what-if serve a ragionare, non a decidere al posto tuo.** Non è un albero delle decisioni. Un numero incerto non
+blocca l'analisi: si scrive come ipotesi e si guarda quanto pesa. Per ogni numero che conta, scrivi:
+
+| Campo | Contenuto |
+|---|---|
+| Natura | Lordo, netto o non noto · misura, stima o ipotesi |
+| Fascia | Valore prudente, atteso e ottimista |
+| Peso | La scelta cambia tra il valore prudente e quello ottimista? |
+| Verifica | Come e quando il pilota lo misura, e chi lo fa |
+
+- **Se la scelta non cambia**, procedi: quel dato non serve subito.
+- **Se la scelta cambia**, quel numero è la prima cosa da misurare nel pilota.
+
+**Sfumature.** Dopo i numeri, rispondi in testo libero: "Cosa sappiamo di questo caso che i criteri non dicono?". Esempi:
+una persona chiave stanca, un cliente delicato, un contratto in scadenza, un tentativo già fallito. Scrivi chi lo dice e
+come cambia la scelta. Una sfumatura motivata può portare a una scelta diversa da quella che i numeri suggeriscono.
+
 **Attenzione alla soddisfazione percepita.** Una risposta immediata piace anche quando non risolve. Misurala dopo la
 chiusura, insieme a casi risolti al primo contatto e casi riaperti.
 
@@ -546,6 +563,9 @@ l'approvazione ma è sotto soglia. È il caso migliore: AI immediata e senza err
 - **Tempo:** la leva è la regola, perché il bottleneck è l'approvazione. L'AI da sola rende poco.
 - **Costo:** il lavoro interno è di 55 minuti a ticket. Un risparmio ipotetico del 20% vale 11 minuti. Un passaggio al
   Tier 2 ne vale 30. A parità di costo orario, un passaggio in più ogni 3 ticket circa azzera il risparmio.
+- **Incertezza:** non sappiamo se il 20% è lordo o netto. Se è netto, vale il conto sopra. Se è lordo e i costi dell'AI ne
+  assorbono metà, restano 5.5 minuti: basta un passaggio in più ogni 5-6 ticket. La scelta di partire con un pilota non
+  cambia; quella di sostituire il Tier 1 sì. Il pilota misura quindi per primi il costo netto e i passaggi al Tier 2.
 - **Capacità:** i casi nuovi che l'AI chiude da sola sono guadagno reale. Quelli che finiscono al Tier 2 allungano la coda.
 - **Decisione:** applica prima la regola. Poi avvia il pilota sui casi nuovi e sul triage. Sostituisci il Tier 1 quando
   risparmio netto, passaggi al Tier 2 e riaperture reggono per due sprint. Cosa succede alle persone è nello Step 8.
@@ -877,7 +897,7 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 | Step 4 — Maturità | 0-3 e gap principali |
 | Step 5 — Costo totale | Economico (fascia, 12 mesi) · prova di sostenibilità · umano (basso, medio, alto) |
 | Step 6 — Lock-in | Esterno e interno, ciascuno basso · medio · alto, con il fattore che limita · scelta sui due assi · rischio e scenario peggiore · `non rilevante` / `debito positivo` / `debito da ridurre` / `debito non accettabile`, con data di revisione e soglia di uscita; se cambiato: livello della regola, chi ha deciso, motivo |
-| Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato · what-if: scenari, scelta e punto di pareggio |
+| Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato · what-if: scenari, scelta, punto di pareggio, ipotesi da verificare e sfumature |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone · lavoro esterno: piano di uscita · lavoro interno: piano di reskill |
 | Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `procedi in debito` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
 | Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito, con evento, what-if, traiettoria attesa del DLI, livello di deroga, chi ha proposto, chi ha firmato, data di fine e soglia di stop |
@@ -908,6 +928,7 @@ peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque
 | **Memoria prigioniera** | Regole e memoria vivono solo dentro lo strumento | Ruleset e memoria fuori dal modello e dallo strumento (Step 10) |
 | **Chi propone si approva da solo** | La stessa persona propone e firma il debito | Chi firma non è chi propone (Step 9) |
 | **Reskill a parole** | Il principio è dichiarato, ma mancano ruolo nuovo, budget e date | Piano di reskill (Step 8) nella roadmap |
+| **Albero delle decisioni** | Si compilano i campi e si segue la regola senza ragionare sul caso | Ipotesi, fasce e sfumature nel what-if (Step 7); la persona decide e motiva |
 | **Urgenza senza prova** | "Lo fanno tutti" basta per partire | Condizioni dell'adozione in debito (Step 9) |
 | **Debito senza rientro** | L'adozione in debito non ha scadenze o budget | Piano di rientro (Step 10); senza, non si parte |
 | **Media che nasconde** | Un solo livello per tutto il processo | Famiglie di casi e profilo dei fattori (Step 1) |

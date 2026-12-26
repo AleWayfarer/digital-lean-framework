@@ -439,6 +439,8 @@ Percorso:
    Valuta separati il lock-in esterno (fornitore, modello) e quello interno (pochi esperti). Fai la prova di
    sostenibilità del costo. Stima il contributo dell'AI al DLI, per dimensione.
    Fai il what-if dello Step 7: tempo, bottleneck, costo netto, capacità, soddisfazione dopo la chiusura, pareggio.
+   Se un numero è incerto, non bloccarti e non forzare un sì o un no: scrivi natura (lordo, netto, non noto), fascia,
+   peso sulla scelta e verifica nel pilota. Chiedi sempre: "Cosa sappiamo di questo caso che i criteri non dicono?".
    Nello Step 8 chiedi chi fa oggi il lavoro. Interno: scrivi il piano di reskill nella roadmap. Outsourcing: scrivi il
    piano di uscita dal fornitore. Il reskill non blocca il pilota.
 5. **Proponi il verdetto (Step 9)** per ogni parte del processo in cui cambia. Leggi in ordine: `sconsigliata`,
@@ -616,6 +618,8 @@ PROFILO (per ogni riga: esito — motivo — fonte: misurato / documento / inter
   Unused Talent: oggi [0-3] → dopo [0-3]
   Contributo al DLI: [±X] punti, [previsto / misurato] · per dimensione: Waste, Flow, Complexity, Value · metrica principale: [prima → dopo]
   What-if: [oggi / senza AI / con AI] · scenario scelto · punto di pareggio
+  Ipotesi da verificare: numero — natura — fascia — la scelta cambia? — verifica nel pilota
+  Sfumature: cosa — chi lo dice — come cambia la scelta
 • Step 8 Impatto: [basso / medio / alto] · azioni per le persone
   Lavoro interno: ruolo oggi → ruolo nuovo — percorso — costo — chi — scadenza — prova
   Lavoro in outsourcing: fine contratto — preavviso e penali — passaggio della conoscenza

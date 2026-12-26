@@ -439,6 +439,8 @@ Path:
    Assess external lock-in (vendor, model) and internal lock-in (few experts) separately. Do the cost sustainability
    test. Estimate the contribution of AI to the DLI, for each dimension.
    Do the what-if of Step 7: time, bottleneck, net cost, capacity, satisfaction after closure, break-even.
+   If a number is uncertain, do not stop and do not force a yes or a no: write its nature (gross, net, not known), range,
+   weight on the choice and check in the pilot. Always ask: "What do we know about this case that the criteria do not say?".
    In Step 8, ask who does the work today. Internal: write the reskilling plan in the roadmap. Outsourced: write the
    exit plan from the supplier. Reskilling does not block the pilot.
 5. **Propose the verdict (Step 9)** for each part of the process where it changes. Read in order: `not advised`,
@@ -618,6 +620,8 @@ PROFILE (each line: result — reason — source: measured / document / intervie
   Unused Talent: today [0-3] → after [0-3]
   Contribution to the DLI: [±X] points, [expected / measured] · by dimension: Waste, Flow, Complexity, Value · main metric: [before → after]
   What-if: [today / without AI / with AI] · chosen scenario · break-even point
+  Assumptions to check: number — nature — range — does the choice change? — check in the pilot
+  Nuances: what — who says it — how it changes the choice
 • Step 8 Impact: [low / medium / high] · actions for people
   Internal work: role today → new role — path — cost — who — due date — proof
   Outsourced work: end of contract — notice and penalties — knowledge transfer
