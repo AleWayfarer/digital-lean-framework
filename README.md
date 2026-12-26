@@ -53,9 +53,9 @@ digital-lean-framework/
 | Law Zero Workflow | 2.2 | Decision workflow with three paths (A: not digitized · B: remediation · C: human processes) |
 | AI Readiness Assessment | 0.2 (Italian only) | AI Adoption track: how ready a process is for AI and which application model fits, with cost, lock-in, return of value, change impact and roadmap |
 
-The author has approved DLF v2.5. The PDF editions still hold the v2.4 texts. The previous version, DLF v2.4, is in release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1).
+The author has approved DLF v2.5. The previous version, DLF v2.4, is in release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1).
 
-PDF editions with figures: [pdf/it/](pdf/it/). They still hold the v2.4 texts. The English PDF editions will follow.
+PDF editions with figures: [pdf/it/](pdf/it/). They hold the v2.5 texts, plus the AI Readiness Assessment v0.2. The English PDF editions will follow.
 
 Slides: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), a 41-slide introduction to DLF v2.4 in English.
 

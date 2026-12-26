@@ -980,7 +980,7 @@ peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque
 
 ---
 
-## Domande aperte per la v0.2
+## Domande aperte per la prossima versione
 
 - Le scale 0-3 sono le giuste? Vanno provate su almeno tre processi di track diversi.
 - Serve una durata massima uguale per tutte le deroghe, o la decide ogni volta chi firma?

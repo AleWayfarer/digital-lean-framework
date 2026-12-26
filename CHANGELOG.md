@@ -78,9 +78,14 @@ Approved by the author on 2026-12-26. The previous version is DLF v2.4 (release 
   - AI Readiness: a decision body different from the proposer confirms a verdict less cautious than the proposed one.
   - Operating Guide Sez 5.1: strategic investment is now priority 2, before fillers (priority 3).
 
+**PDF editions and figures**
+
+- The seven Italian PDF editions in `pdf/it/` now hold the v2.5 texts, with a new visual identity: line drawings on the covers, page numbers in the table of contents and bookmarks. The AI Readiness Assessment v0.2 gets its first PDF edition.
+- The v2.4 PDF files are removed from `pdf/it/`. They stay available in release v2.4.1.
+- The Efficiency Matrix and Efficiency Frontier figures are redrawn, in Italian and English. The content does not change.
+
 **Not updated yet**
 
-- The PDF editions in `pdf/it/` still hold the v2.4 texts.
 - `CITATION.cff` still points to v2.4, until the v2.5 release is created.
 
 **Already published after v2.4.1**
