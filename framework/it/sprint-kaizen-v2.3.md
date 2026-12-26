@@ -99,7 +99,7 @@ Per ciascun intervento:
 **5. Dichiarazione Jidoka digitale — Pillar 5**
 - "Dove sta la dashboard di flow per questo sprint? (Link, cruscotto, board fisica)"
 - "Quale soglia di anomaly detection è attiva? Su quale metrica (WIP, throughput time, throughput)?"
-- "Se nessuno dei tre interventi sposta un quality gate (controllo di qualità) da 'a valle' a 'built-in', perché?"
+- "Se nessuno degli interventi sposta un quality gate (controllo di qualità) da 'a valle' a 'built-in', perché?"
 - Se manca la dashboard di flow, di norma il primo intervento dello sprint è introdurla. In caso di urgenza basta la
   visibilità minima (principio 6). *Sprint senza visibilità di flow = JIT cieco.*
 

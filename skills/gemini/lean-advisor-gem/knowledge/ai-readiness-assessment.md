@@ -121,8 +121,8 @@ e somiglia a un successo (DLF Sez 12.4).
 una sola famiglia di casi. Una parte può passare e un'altra no.
 
 **Esito:** la situazione di partenza, lo scopo, e `passa` oppure `non passa` (con l'azione lean da fare prima). Un
-processo che non passa può comunque ottenere una roadmap (Step 10), il cui primo gradino non è AI. Unica eccezione:
-l'adozione in debito (Step 9).
+processo che non passa può comunque ottenere una roadmap (Step 10), il cui primo gradino non è AI. Se non si
+può aspettare, si valuta l'adozione in debito (Step 9).
 
 ---
 

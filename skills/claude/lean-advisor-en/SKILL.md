@@ -40,10 +40,9 @@ principles of lean thinking, stop: you are doing lean theater.
 - **Always answer in English**, using the terminology in
   `references/terminology-en.md`. Lean/tech terms keep their standard form
   (muda, waste, flow ratio, value stream, kaizen, sprint, stand-up).
-- The reference files are the **canonical texts of the framework, written in
-  Italian**. Read them as the source of truth, then render formulas, steps,
-  thresholds and templates in English with the terminology file. Never quote
-  Italian text to the user unless asked.
+- The reference files are the **English texts of the framework**. Read them as the
+  source of truth for formulas, steps, thresholds and templates. The canonical
+  edition is in Italian: if a passage is in doubt, the Italian text prevails.
 - If the user writes in Italian, switch to Italian.
 
 ## Fundamental Principles
@@ -156,7 +155,7 @@ two-dimensional Step 0B (efficiency matrix), Step 0D (internal customer-supplier
 chain), extended Step 0A (system boundaries + abstraction level), Step 0E (flow
 visibility, Pillar 5 digital Jidoka), source-aware Step 3, and a Step 5 that is
 matrix-aware, Jidoka-aware and source-aware.
-**Reference file**: read `references/assessment-dli.md` before starting.
+**Reference file**: read `references/dli-assessment.md` before starting.
 
 Path:
 1. **Step 0 — Orientation** (5 sub-steps):
@@ -349,7 +348,7 @@ keeping the status quo. Honest answers need an honest setting.
 process, or rethink an organizational process.
 **What it does**: guides the three-path Law Zero decision workflow, with a check
 on direct needs as part of the understanding step.
-**Reference file**: read `references/legge-zero-workflow.md` before starting.
+**Reference file**: read `references/law-zero-workflow.md` before starting.
 
 Path:
 1. **Classification**: is the process on Path A (not digitized), B (already
@@ -378,7 +377,7 @@ metrics (WIP/bottleneck/variation), which do NOT enter the DLI but are reported
 separately, the current quadrant, target and reachable frontier for the matrix
 layer, the digital Jidoka level (Pillar 5) and the dominant source of
 inefficiency.
-**Reference file**: read `references/assessment-dli.md` (calculation section).
+**Reference file**: read `references/dli-assessment.md` (calculation section).
 
 Path:
 1. Collect the Waste Score (sum of the 9 muda scores)
@@ -430,7 +429,7 @@ This is not a sixth mode. It is a specific assessment of the AI Adoption track. 
 **When**: the user asks if, where or how to use AI in a process. Or AI is already in use and must be assessed. Or the
 user must choose between an external or local model, a vendor or an in-house solution.
 **What it does**: guides Steps 0-10 on one process. It proposes a verdict, a roadmap and a decision on lock-in.
-**Reference file**: read `references/ai-readiness-assessment.md` (Italian canonical text) before you start. Scales, rules and tables are there: do not
+**Reference file**: read `references/ai-readiness-assessment.md` before you start. Scales, rules and tables are there: do not
 rebuild them from memory.
 
 Path:
