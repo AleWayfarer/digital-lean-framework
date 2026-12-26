@@ -43,7 +43,7 @@ Il DLF è un framework per ragionare, non un albero delle decisioni: rende visib
 
 Il DLF v2.5 è approvato dall'autore. La versione precedente, il DLF v2.4, è nella release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1).
 
-Le edizioni PDF, con le figure, sono in [pdf/it/](pdf/it/). Contengono i testi della v2.5 e l'AI Readiness Assessment v0.2.
+Le edizioni PDF, con le figure, sono in [pdf/it/](pdf/it/). Contengono i testi della v2.5 e l'AI Readiness Assessment v0.2. I testi in inglese sono in [framework/en/](framework/en/), i PDF in inglese in [pdf/en/](pdf/en/).
 
 Slide: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), 41 slide di presentazione del DLF v2.4, in inglese.
 

@@ -31,7 +31,7 @@ Il DLF si applica a 4 operational tracks specialistici (gli ambiti operativi) + 
 
 **Leadership & People:** Lo sviluppo delle persone come processo lean: formazione, coaching, succession, decision-making, governance, dinamiche organizzative. L'unità di flusso è il bisogno formativo o decisionale che diventa competenza applicata o decisione presa. Il valore si misura nel comportamento cambiato, non nella soddisfazione del corso.
 
-**AI Adoption:** L'uso dell'AI per accelerare i processi e per aprire nuove opportunità, secondo il principio "process before model" (il processo prima del modello). Comprende prompt engineering, model deployment, AI workflow automation, agent orchestration. Non serve solo a togliere il lavoro ripetitivo. Agisce su tre leve: efficienza, profittabilità e produttività. A queste si aggiunge l'ottimizzazione etica dei costi: le persone si riqualificano, non si eliminano (reskill, non kill), con un piano che fa parte dell'adozione. L'unità di flusso è il processo da accelerare o la nuova capacità da creare. L'AI è il più potente acceleratore disponibile, ma anche il più pericoloso amplificatore di complessità. Per questo il DLF stabilisce che vada applicata solo dopo aver pulito il processo. L'unica eccezione è l'adozione in debito, con un piano di rientro (Sez 12.4).
+**AI Adoption:** L'uso dell'AI per accelerare i processi e per aprire nuove opportunità, secondo il principio "process before model" (il processo prima del modello). Comprende prompt engineering, model deployment, AI workflow automation, agent orchestration. Non serve solo a togliere il lavoro ripetitivo. Agisce su tre leve: efficienza, profittabilità e produttività. A queste si aggiunge l'ottimizzazione etica dei costi: le persone si riqualificano, non si eliminano (reskill, non kill), con un piano che fa parte dell'adozione. L'unità di flusso è il processo da accelerare o la nuova capacità da creare. L'AI è il più potente acceleratore disponibile, ma anche il più pericoloso amplificatore di complessità. Per questo il DLF stabilisce che vada applicata solo dopo aver pulito il processo. Se bisogna partire prima, è un'adozione in debito, con un piano di rientro (Sez 12.4).
 
 Messi insieme, questi 4 tracks specialistici rendono il DLF applicabile anche a un transversal layer, che sta sopra di loro:
 
@@ -328,7 +328,7 @@ Se i miglioramenti sono solo nelle metriche interne e *nessun cliente se ne acco
 
 **Esempio di strategia in fuga**: "Il throughput time è passato da 48h a 24h, ma i nostri clienti non se ne sono accorti. Ricevono comunque la risposta alla fine della giornata lavorativa. Il loro problema reale era la *prevedibilità*, non la velocità."
 
-**Esempio di strategia ancorata al valore**: "Il throughput time è passato da 48h a 24h e i clienti hanno smesso di chiamarci per chiedere lo stato. Il 25% del tempo del team dedicato al lavoro si è liberato. Il cliente lo nota, il team lo nota, le metriche lo confermano."
+**Esempio di strategia ancorata al valore**: "Il throughput time è passato da 48h a 24h e i clienti hanno smesso di chiamarci per chiedere lo stato. Si è liberato il 25% del tempo del team, quello dedicato al lavoro di trazione. Il cliente lo nota, il team lo nota, le metriche lo confermano."
 
 Se il test 3 fallisce, probabilmente hai sbagliato a definire cosa il cliente vuole davvero. Stai ottimizzando la variabile sbagliata.
 
@@ -940,7 +940,7 @@ Una volta impostato il flusso, fai in modo che sia il cliente a tirare il valore
 
 - **Lotti piccoli, rilasci frequenti.** Spingere lotti grandi al cliente è push. Rilasci piccoli e frequenti, allineati con il consumo del cliente, sono pull. La metrica è il *batch size* (dimensione del lotto): più è piccolo, più il sistema è pull.
 
-- **Cap su WIP come pull naturale.** Un sistema con cap su WIP funziona automaticamente in pull: nessun nuovo item può entrare nello step finché il successivo non lo ha tirato. È la logica lean del kanban (cartellino, oggi spesso digitale) applicata a un sistema enterprise.
+- **Cap su WIP come pull naturale.** Un sistema con cap su WIP funziona automaticamente in pull: nessun nuovo item può entrare nello step finché lo step successivo non ne ha tirato uno. È la logica lean del kanban (cartellino, oggi spesso digitale) applicata a un sistema enterprise.
 
 - **Feedback loop corti.** Il pull richiede di sapere cosa il cliente sta consumando *adesso*. Senza feedback continuo, il pull diventa un push basato su ipotesi, travestito da agile.
 
@@ -1027,7 +1027,7 @@ Il Digital Lean Index è un indice composito che misura la "salute lean" di un p
 | **Dimensione** | **Cosa misura** | **Come si calcola** | **Range** |
 | --- | --- | --- | --- |
 | **Waste Score** | Quanti dei 9 muda sono presenti e con che intensità | Assessment su ciascun muda (0=assente, 1=lieve, 2=moderato, 3=grave). Somma dei 9 punteggi. | 0 (pulito) → 27 (critico) |
-| **Flow Ratio** | Quanto del throughput time è effettivamente lavoro vs. attesa | Tempo a valore / Tempo totale del processo end-to-end × 100 | 0% → 100% (ideale) |
+| **Flow Ratio** | Quanto del throughput time è effettivamente lavoro vs. attesa | Tempo di lavoro effettivo / Tempo totale del processo end-to-end × 100 | 0% → 100% (ideale) |
 | **Complexity Score** | Numero di tool, handoff, approvazioni, dipendenze nel processo | Conteggio ponderato: tool ×1 + handoff ×2 + livelli approvazione ×3 + dipendenze esterne ×2 | 0 (semplice) → illimitato |
 | **Value Alignment** | Quanto ogni attività è collegata a un outcome misurabile per il cliente/utente | % di attività nel processo con collegamento diretto a un outcome di valore definito | 0% → 100% (ideale) |
 
@@ -1151,7 +1151,7 @@ Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transve
 
 **STREAM:** mappa il flusso dal momento in cui l'utente apre il ticket (o richiede il dato) al momento in cui ottiene il servizio. Identifica il bottleneck: di solito è un L2 saturo, un vendor con un fuso orario diverso o un'unica persona che valida il dato. Identifica i rimbalzi tra livelli: sono il segnale più chiaro di una catena cliente-fornitore rotta.
 
-**CLEAN:** elimina ticket duplicati, escalation automatiche fuori controllo, tool che si sovrappongono, "report di stato" che esistono solo perché lo SLA è lento. Per i dati: elimina pipeline morte, dataset duplicati, dashboard inutilizzate (Perfection Trap delle "dashboard perfette" che nessuno apre).
+**CLEAN:** elimina ticket duplicati, escalation automatiche fuori controllo, tool che si sovrappongono, "report di stato" che esistono solo perché il servizio è lento. Per i dati: elimina pipeline morte, dataset duplicati, dashboard inutilizzate (Perfection Trap delle "dashboard perfette" che nessuno apre).
 
 **FLOW:** verifica il WIP nei livelli di supporto e automatizza le risposte ai pattern ricorrenti. Per i dati: usa data contracts (accordi su formato e qualità dei dati) che riducono la variabilità a monte. Integra l'observability nel data layer. È il Pillar 5 (Jidoka digitale) applicato ai dati: anomaly detection automatica e stop-the-line sulle pipeline che producono dati corrotti.
 
@@ -1288,7 +1288,7 @@ Quando qualcuno pone un problema nuovo, le connessioni si formano: esperienze, i
 
 Vedere l'organizzazione come un sistema di sistemi interconnessi, non come silos separati. Capire che un intervento in un punto ha effetti a cascata su altri punti. Leggere le dinamiche tra team, processi, tecnologie e persone come un unico flusso.
 
-**Alimenta il principio STREAM a livello macro e il Pillar 2 (catena cliente-fornitore interno)**: il team digital è l'unico attore con visione cross-funzionale ed end-to-end. Questo è il suo valore unico. È anche il superpotere necessario per riconoscere che eliminare un bottleneck lo sposta, non lo elimina.
+**Alimenta il principio STREAM a livello macro e il Pillar 2 (catena cliente-fornitore interno)**: il team digital è l'unico attore con visione cross-funzionale ed end-to-end. Questo è il suo valore unico. È anche il superpotere necessario per riconoscere che quando risolvi un bottleneck, il vincolo si sposta in un altro punto.
 
 *L'ombra: il rischio di paralisi da complessità, cioè voler capire tutto prima di agire.*
 
@@ -1377,7 +1377,7 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **MTTR** | Sigla con più significati: tempo medio di risposta (Respond) o di ripristino (Restore). Il significato dipende dal processo: dichiaralo sempre. | 10.1, 12.2 |
 | **Muda** | Spreco. Attività che consuma risorse senza produrre valore. Il DLF codifica 9 muda digitali. | 10.3 |
 | **9 Muda Digitali** | Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap. | 10.3 |
-| **Oceano** | Quadrante della matrice: alto flow + basso resource. Modelli flow lean dove il cliente paga la velocità. | 7.5 |
+| **Oceano** | Quadrante della matrice: alto flow + resource medio/basso. Modelli flow lean dove il cliente paga la velocità. | 7.5 |
 | **Pareto (80-20)** | Poche cause generano di solito la maggior parte dell'effetto. Serve a scegliere le cause da affrontare. È un orientamento, non una soglia fissa. | 11.7 |
 | **Percorso A / B / C** | I tre percorsi operativi della Legge Zero: A processo non digitalizzato; B remediation di processo già digitalizzato; C processi umani e organizzativi. | 5.1 |
 | **Perfection Trap** | 9° muda digitale, originale del DLF: ricerca della perfezione che blocca i rilasci e impedisce il feedback dal campo. | 10.3 |

@@ -1,8 +1,8 @@
 # DLF terminology canon — Italian → English
 
-The reference files of this skill are the canonical Italian texts of DLF v2.5. Use this table to render them in English. When a term is not listed, keep the standard lean/tech English form.
+The reference files of this skill are the English texts of DLF v2.5 and already use these terms. Use this table when the user, a document or a process uses the Italian terms. When a term is not listed, keep the standard lean/tech English form.
 
-| Italian (canonical text) | English (use this) |
+| Italian | English (use this) |
 |---|---|
 | Legge Zero | Law Zero |
 | Il processo prima della tecnologia | Process before technology |

@@ -379,5 +379,5 @@ Se li elimini, elimini anche il lavoro di trazione (status update,
 escalation, dashboard di tracking, ecc.). È il doppio dividendo.
 ```
 
-Dopo il Muda Assessment, prosegui con Step 4 (Calcolo DLI) nel file
-`references/assessment-dli.md`.
+Dopo il Muda Assessment, prosegui con lo Step 4 (Calcolo DLI) dell'
+[Assessment DLI](assessment-dli-v2.5.md).

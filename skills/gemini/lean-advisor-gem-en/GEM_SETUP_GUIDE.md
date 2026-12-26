@@ -9,16 +9,16 @@ lean-advisor-gem-en/
 └── knowledge/              → 9 files to upload as Knowledge (cap: 10)
     ├── lean-advisor-full-instructions.md
     ├── terminology-en.md
-    ├── digital-lean-framework.md     (canonical Italian text)
-    ├── guida-operativa.md            (canonical Italian text)
-    ├── assessment-dli.md             (canonical Italian text)
-    ├── muda-checklist.md             (canonical Italian text)
-    ├── sprint-kaizen.md              (canonical Italian text)
-    ├── legge-zero-workflow.md        (canonical Italian text)
-    └── ai-readiness-assessment.md    (canonical Italian text, v0.2)
+    ├── digital-lean-framework.md
+    ├── operating-guide.md
+    ├── dli-assessment.md
+    ├── muda-checklist.md
+    ├── sprint-kaizen.md
+    ├── law-zero-workflow.md
+    └── ai-readiness-assessment.md    (v0.2)
 ```
 
-The Gem answers in English and renders the Italian canonical texts through `terminology-en.md`.
+The Gem answers in English and reads the English texts of the framework. `terminology-en.md` helps when a user or a document uses the Italian terms.
 
 ## Steps
 

@@ -84,6 +84,21 @@ Approved by the author on 2026-12-26. The previous version is DLF v2.4 (release 
 - The v2.4 PDF files are removed from `pdf/it/`. They stay available in release v2.4.1.
 - The Efficiency Matrix and Efficiency Frontier figures are redrawn, in Italian and English. The content does not change.
 
+**English edition**
+
+- The seven documents are now available in English in `framework/en/`. The Italian edition stays the canonical one: if a passage is in doubt, the Italian text prevails.
+- The seven English PDF editions are in `pdf/en/`, with the same visual identity as the Italian ones.
+- The English Lean Advisor packages (Claude and Gemini) now contain the English texts, no longer the Italian ones. Three files have an English name: `dli-assessment.md`, `operating-guide.md` and `law-zero-workflow.md`. The two copies of `terminology-en.md` are now equal.
+
+**Corrected during the translation**
+
+- Framework Sez 11.1: the Flow Ratio formula says "actual work time", as in Sez 11.4, in the glossary and in the DLI Assessment. The calculation does not change.
+- Framework Sez 1 and AI Readiness Step 0: adoption in debt is no longer called an exception to Law Zero. It is a debt with a payback plan, as Sez 5 says.
+- Framework, wording only: the example of a strategy anchored to value, the WIP cap in a pull system, the slow service behind status reports, the constraint that moves after a bottleneck is solved.
+- Glossaries of the Framework and of the Operating Guide: the resource level of the Ocean is "medium/low", as in the tables.
+- Sprint Kaizen: the Planning question speaks of "none of the interventions", because a sprint has one to three.
+- DLI Assessment and Muda Checklist: the links between the two documents now work.
+
 **Not updated yet**
 
 - `CITATION.cff` still points to v2.4, until the v2.5 release is created.

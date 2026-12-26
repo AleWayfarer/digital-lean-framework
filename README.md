@@ -34,8 +34,8 @@ digital-lean-framework/
 ├── docs/                    DLF on a page: deprecated since 2026-12-19, only a notice remains
 ├── framework/
 │   ├── it/                  Canonical edition (Italian): master framework, Operating Guide, 5 operational assets
-│   └── en/                  English edition (figures in en/img/)
-├── pdf/it/                  PDF editions (Italian), with figures
+│   └── en/                  English edition: the same seven documents
+├── pdf/                     PDF editions with figures (it/, en/)
 ├── talks/                   Slides: "Lean Digital: The Next Step" (EN, 41 slides)
 ├── skills/
 │   ├── claude/              Lean Advisor skill for Claude (lean-advisor-en, lean-advisor)
@@ -51,11 +51,13 @@ digital-lean-framework/
 | Muda Checklist | 2.4 | Diagnostic questions, scoring and indirect needs for the 9 muda |
 | Sprint Kaizen | 2.3 | Rituals, templates and the Lean Test |
 | Law Zero Workflow | 2.2 | Decision workflow with three paths (A: not digitized · B: remediation · C: human processes) |
-| AI Readiness Assessment | 0.2 (Italian only) | AI Adoption track: how ready a process is for AI and which application model fits, with cost, lock-in, return of value, change impact and roadmap |
+| AI Readiness Assessment | 0.2 | AI Adoption track: how ready a process is for AI and which application model fits, with cost, lock-in, return of value, change impact and roadmap |
 
 The author has approved DLF v2.5. The previous version, DLF v2.4, is in release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1).
 
-PDF editions with figures: [pdf/it/](pdf/it/). They hold the v2.5 texts, plus the AI Readiness Assessment v0.2. The English PDF editions will follow.
+The texts are in [framework/en/](framework/en/). The Italian edition in [framework/it/](framework/it/) is the canonical one.
+
+PDF editions with figures: [pdf/en/](pdf/en/) in English, [pdf/it/](pdf/it/) in Italian. They hold the v2.5 texts, plus the AI Readiness Assessment v0.2.
 
 Slides: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), a 41-slide introduction to DLF v2.4 in English.
 

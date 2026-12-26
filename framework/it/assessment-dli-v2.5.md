@@ -503,7 +503,7 @@ WARNING (orientano lo Step 5, non entrano nel DLI):
 
 ## <a name="step-3"></a>Step 3 — Muda Assessment (fonte-aware)
 
-Per questo step, carica `references/muda-checklist.md`. Segui la guida dettagliata per ciascun muda.
+Per questo step, usa la [Muda Checklist](muda-checklist-v2.4.md). Segui la guida dettagliata per ciascun muda.
 
 Scoring: 0 = assente, 1 = lieve, 2 = moderato, 3 = grave. Sostieni ogni punteggio con almeno una evidenza concreta.
 

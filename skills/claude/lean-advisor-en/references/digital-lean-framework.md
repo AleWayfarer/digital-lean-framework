@@ -1,1406 +1,1406 @@
-# Digital Lean Framework — Pillar e Principi Operativi
+# Digital Lean Framework — Pillars and Operating Principles
 
-**Versione 2.5** · Dicembre 2026 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
+**Version 2.5** · December 2026 · Author: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
 
-*Meno complessità, più risultati.*
+*Less complexity, more results.*
 
-> Applicazione sistematica dei principi del lean thinking ai processi umani e digitali delle organizzazioni.
-> Manifesto, architettura, cinque pillar, principi operativi VALUE/STREAM/CLEAN/FLOW/KAIZEN, Digital Lean Index e applicazione per dominio.
+> Systematic application of the principles of lean thinking to the human and digital processes of organizations.
+> Manifesto, architecture, five pillars, VALUE/STREAM/CLEAN/FLOW/KAIZEN operating principles, Digital Lean Index and application by domain.
 
-DLF — Digital Lean Framework © 2026 Alessio Setaro · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Edizione PDF nella cartella [pdf/it/](https://github.com/AleWayfarer/digital-lean-framework/tree/main/pdf/it).
+DLF — Digital Lean Framework © 2026 Alessio Setaro · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · PDF edition in the folder [pdf/en/](https://github.com/AleWayfarer/digital-lean-framework/tree/main/pdf/en).
 
 ---
 
 # 1. Manifesto
 
-***Meno complessità, più risultati.***
+***Less complexity, more results.***
 
-Il Digital Lean Framework (DLF) è un supporto per applicare in modo sistematico i principi lean ai processi umani e digitali delle organizzazioni. Copre quattro ambiti: IT and digital service delivery, cybersecurity, leadership e sviluppo delle persone, AI adoption. Copre anche i programmi di trasformazione end-to-end che attraversano questi ambiti specialistici. Ogni processo in cui si annidano complessità e spreco è un possibile terreno di applicazione.
+The Digital Lean Framework (DLF) helps you apply lean principles in a systematic way to the human and digital processes of organizations. It covers four areas: IT and digital service delivery, cybersecurity, leadership and people development, AI adoption. It also covers the end-to-end transformation programs that cross these specialist areas. Every process where complexity and waste hide is a possible field of application.
 
-***Perché "Digital"?***
+***Why "Digital"?***
 
-*Digital Lean non significa lean applicato solo alla tecnologia. Significa lean per l'era digitale, un'era in cui processi umani, organizzativi e tecnologici sono inseparabili e vanno trattati come un sistema unico. Nell'era digitale, la trasformazione delle persone è la precondizione della trasformazione di business che a sua volta è precondizione per quella tecnologica. Le persone non sono un dominio separato: sono il sistema operativo su cui tutto il resto gira.*
+*Digital Lean does not mean lean applied only to technology. It means lean for the digital era, an era in which human, organizational and technological processes are inseparable and must be treated as a single system. In the digital era, the transformation of people is the precondition for business transformation, which in turn is the precondition for technological transformation. People are not a separate domain: they are the operating system on which everything else runs.*
 
-***La Legge Zero del DLF è "il processo prima della tecnologia" e il processo è fatto di persone.***
+***Law Zero of the DLF is "process before technology", and the process is made of people.***
 
-Il DLF si applica a 4 operational tracks specialistici (gli ambiti operativi) + 1 transversal layer di orchestrazione (il livello che li attraversa):
+The DLF applies to 4 specialist operational tracks (the operational areas) + 1 transversal layer of orchestration (the level that crosses them):
 
-**IT and Digital Service Delivery:** I servizi IT e i servizi digitali a supporto del business. Esempi: incident management, access management, data engineering, data platforms, BI (Business Intelligence), MLOps (gestione operativa dei modelli di machine learning), observability, digital operations. L'unità di flusso è la richiesta dell'utente, il dato richiesto, la dashboard da produrre, il requisito da sviluppare. È il track più voluminoso nelle organizzazioni post-trasformazione: i sistemi sono attivi, ma il flusso end-to-end è ancora rotto.
+**IT and Digital Service Delivery:** The IT services and the digital services that support the business. Examples: incident management, access management, data engineering, data platforms, BI (Business Intelligence), MLOps (operational management of machine learning models), observability, digital operations. The flow unit is the user's request, the data requested, the dashboard to produce, the requirement to develop. It is the largest track in post-transformation organizations: the systems are active, but the end-to-end flow is still broken.
 
-**Cybersecurity:** La protezione dei processi di business da una classe di rischi. Comprende SOC (Security Operations Center), threat intelligence, vulnerability management, IAM (Identity and Access Management), compliance cyber. L'unità di flusso è il processo di cui garantire l'integrità. Qui lo spreco equivale a esposizione al rischio: ogni minuto di throughput time in più è un'opportunità per l'attaccante.
+**Cybersecurity:** The protection of business processes from a class of risks. It includes SOC (Security Operations Center), threat intelligence, vulnerability management, IAM (Identity and Access Management), cyber compliance. The flow unit is the process whose integrity must be guaranteed. Here, waste equals exposure to risk: every additional minute of throughput time is an opportunity for the attacker.
 
-**Leadership & People:** Lo sviluppo delle persone come processo lean: formazione, coaching, succession, decision-making, governance, dinamiche organizzative. L'unità di flusso è il bisogno formativo o decisionale che diventa competenza applicata o decisione presa. Il valore si misura nel comportamento cambiato, non nella soddisfazione del corso.
+**Leadership & People:** The development of people as a lean process: training, coaching, succession, decision-making, governance, organizational dynamics. The flow unit is the learning or decision need that becomes an applied competence or a decision made. Value is measured in changed behavior, not in satisfaction with the course.
 
-**AI Adoption:** L'uso dell'AI per accelerare i processi e per aprire nuove opportunità, secondo il principio "process before model" (il processo prima del modello). Comprende prompt engineering, model deployment, AI workflow automation, agent orchestration. Non serve solo a togliere il lavoro ripetitivo. Agisce su tre leve: efficienza, profittabilità e produttività. A queste si aggiunge l'ottimizzazione etica dei costi: le persone si riqualificano, non si eliminano (reskill, non kill), con un piano che fa parte dell'adozione. L'unità di flusso è il processo da accelerare o la nuova capacità da creare. L'AI è il più potente acceleratore disponibile, ma anche il più pericoloso amplificatore di complessità. Per questo il DLF stabilisce che vada applicata solo dopo aver pulito il processo. L'unica eccezione è l'adozione in debito, con un piano di rientro (Sez 12.4).
+**AI Adoption:** The use of AI to accelerate processes and to open new opportunities, according to the principle "process before model". It includes prompt engineering, model deployment, AI workflow automation, agent orchestration. Its purpose is not only to remove repetitive work. It acts on three levers: efficiency, profitability and productivity. The ethical optimization of costs is added to these: people are reskilled, not removed (reskill, not kill), with a plan that is part of the adoption. The flow unit is the process to accelerate or the new capability to create. AI is the most powerful accelerator available, but also the most dangerous amplifier of complexity. For this reason, the DLF states that AI must be applied only after you clean the process. If you must start earlier, it is an adoption in debt, with a payback plan (Sec. 12.4).
 
-Messi insieme, questi 4 tracks specialistici rendono il DLF applicabile anche a un transversal layer, che sta sopra di loro:
+Together, these 4 specialist tracks make the DLF applicable also to a transversal layer, which is above them:
 
-**Digital Transformation Programs:** Iniziative end-to-end di redesign, migrazione o lancio di un processo di business, che attraversano più operational tracks contemporaneamente. Un esempio tipico è il lancio di una nuova piattaforma e-commerce. Richiede IT (nuova infrastruttura + dati), Cybersecurity (modelli di accesso e audit), Leadership & People (formazione team) e AI Adoption (raccomandazioni prodotto). A livello di programma, il DLF orchestra i 4 tracks sottostanti e misura l'iniziativa nel suo complesso. L'unità di flusso del programma è l'outcome di business del processo trasformato.
+**Digital Transformation Programs:** End-to-end initiatives to redesign, migrate or launch a business process, which cross several operational tracks at the same time. A typical example is the launch of a new e-commerce platform. It requires IT (new infrastructure + data), Cybersecurity (access models and audit), Leadership & People (team training) and AI Adoption (product recommendations). At program level, the DLF orchestrates the 4 underlying tracks and measures the initiative as a whole. The flow unit of the program is the business outcome of the transformed process.
 
-***Nota di scope:*** *oggi il DLF è validato su questi 4 + 1. Le prossime versioni estenderanno il DLF ad altri operational tracks (es. Architecture & Platform, Product & UX). Lo estenderanno anche ad altri transversal layers (es. Governance & Compliance Programs, Vendor & Partnership Programs). L'estensione avverrà man mano che il framework viene validato in quei contesti.*
+***Scope note:*** *today the DLF is validated on these 4 + 1. Future versions will extend the DLF to other operational tracks (e.g. Architecture & Platform, Product & UX). They will also extend it to other transversal layers (e.g. Governance & Compliance Programs, Vendor & Partnership Programs). The extension will take place as the framework is validated in those contexts.*
 
-Il contesto che rende il DLF necessario:
+The context that makes the DLF necessary:
 
-| **Dato** | **Fonte** |
+| **Data** | **Source** |
 | --- | --- |
-| Il 70% dei progetti di digital transformation non raggiunge gli obiettivi | BCG, 2024; Gartner, 2025 |
-| Un terzo della spesa cloud globale è spreco (~$260 miliardi nel 2024) | Flexera State of the Cloud Report, 2025 |
-| Solo il 15% delle PMI italiane ha una maturità cyber adeguata | Osservatorio Cybersecurity & Data Protection, Politecnico di Milano, 2026 |
-| Solo il 10% dei programmi di leadership produce impatti misurabili | Voxy Global Learning & Skills Trends Report, 2025; ATD Research |
+| 70% of digital transformation projects do not reach their objectives | BCG, 2024; Gartner, 2025 |
+| One third of global cloud spending is waste (~$260 billion in 2024) | Flexera State of the Cloud Report, 2025 |
+| Only 15% of Italian SMEs (small and medium-sized enterprises) have adequate cyber maturity | Osservatorio Cybersecurity & Data Protection, Politecnico di Milano, 2026 |
+| Only 10% of leadership programs produce measurable impacts | Voxy Global Learning & Skills Trends Report, 2025; ATD Research |
 
-**Il denominatore comune?** Complessità non necessaria, processi non ottimizzati, tecnologia aggiunta senza aver prima pulito.
+**The common denominator?** Unnecessary complexity, processes that are not optimized, technology added without cleaning first.
 
-***Il Digital Lean Framework propone un ribaltamento: prima semplifica, poi digitalizza, poi automatizza. Mai il contrario.***
+***The Digital Lean Framework proposes a reversal: first simplify, then digitize, then automate. Never the opposite.***
 
-E per chi ha già digitalizzato? Il DLF non chiede di ricominciare da zero. Chiede di risalire il processo, mappare lo spreco generato dalla digitalizzazione stessa e semplificare dall'interno. La remediation (il risanamento di un processo già digitalizzato) è parte integrante del metodo.
+And for those who have already digitized? The DLF does not ask you to start again from zero. It asks you to go back up the process, map the waste generated by the digitization itself and simplify from the inside. Remediation (the repair of a process that is already digitized) is an integral part of the method.
 
-# Glossario rapido
+# Quick glossary
 
-*Una mappa minima per orientarsi nel resto del framework. Le definizioni complete sono in Sezione 2 (architettura), nei singoli pillar (Sezioni 5-9) e nel glossario completo alla fine del documento.*
+*A minimum map to find your way in the rest of the framework. The complete definitions are in Section 2 (architecture), in the individual pillars (Sections 5-9) and in the full glossary at the end of the document.*
 
-| **Termine** | **Definizione minima** |
+| **Term** | **Minimum definition** |
 | --- | --- |
-| **Legge Zero** | Il processo prima della tecnologia. Si applica come workflow con tre percorsi (A: non digitalizzato; B: remediation; C: processi umani). |
-| **Pillar** | Uno dei cinque fondamenti concettuali del framework. I pillar dicono come è fatto e come si comporta il processo. |
-| **Unità di flusso** | Chi o cosa attraversa il processo e ne riceve valore: il paziente, il ticket, la richiesta, la decisione. Mai lo strumento o l'output. |
-| **Flow efficiency** | Quanto velocemente il valore attraversa il processo, dal punto di vista dell'unità di flusso. |
-| **Resource efficiency** | Quanto le risorse del processo sono utilizzate. Il paradosso lean: se la spingi al 100%, il flow rallenta. |
-| **Matrice di Efficienza** | I quattro quadranti dati dagli assi flow × resource: Deserto, Isole, Oceano, Stato Perfetto. |
-| **Bisogno diretto** | Il valore "hard" che il cliente vuole davvero. |
-| **Bisogno indiretto** | Il valore "soft" generato dall'attesa o dal flow basso: status, escalation, rassicurazione. È sintomo, non valore. |
-| **Muda** | Spreco. Attività che consuma risorse senza produrre valore per il cliente. Il DLF codifica 9 muda digitali. |
-| **Practitioner** | Chi applica il framework: conduce assessment, facilita sprint, applica la Legge Zero. |
-| **Kaizen** | Miglioramento continuo a piccoli passi. Nel DLF è organizzato in Sprint da 2 settimane. |
-| **DLI — Digital Lean Index** | Indice composito 0-100 della "salute lean" del processo. È la baseline (il punto di partenza) e il KPI (l'indicatore) di progresso. |
-| **Catena cliente-fornitore interno** | Ogni step è cliente del precedente e fornitore del successivo. L'esigenza viaggia all'indietro lungo la catena. |
+| **Law Zero** | Process before technology. It is applied as a workflow with three paths (A: not digitized; B: remediation; C: human processes). |
+| **Pillar** | One of the five conceptual foundations of the framework. The pillars say how the process is made and how it behaves. |
+| **Flow unit** | Who or what goes through the process and receives value from it: the patient, the ticket, the request, the decision. Never the tool or the output. |
+| **Flow efficiency** | How fast value goes through the process, from the point of view of the flow unit. |
+| **Resource efficiency** | How much the resources of the process are used. The lean paradox: if you push it to 100%, the flow slows down. |
+| **Efficiency Matrix** | The four quadrants given by the flow × resource axes: Desert, Islands, Ocean, Perfect State. |
+| **Direct need** | The "hard" value that the customer really wants. |
+| **Indirect need** | The "soft" value generated by waiting or by low flow: status, escalation, reassurance. It is a symptom, not value. |
+| **Muda** | Waste. An activity that consumes resources and does not produce value for the customer. The DLF codifies 9 digital muda. |
+| **Practitioner** | The person who applies the framework: conducts assessments, facilitates sprints, applies Law Zero. |
+| **Kaizen** | Continuous improvement in small steps. In the DLF it is organized in 2-week Sprints. |
+| **DLI — Digital Lean Index** | Composite index 0-100 of the "lean health" of the process. It is the baseline (the starting point) and the KPI (Key Performance Indicator) of progress. |
+| **Internal customer-supplier chain** | Every step is the customer of the previous one and the supplier of the next. The need travels backward along the chain. |
 
-# 2. Architettura del framework
+# 2. Framework architecture
 
-## 2.1 I tre livelli di lettura
+## 2.1 The three reading levels
 
-Il DLF si articola in tre livelli di lettura, in quest'ordine: valori culturali, pillar teorici, pratica operativa.
+The DLF has three reading levels, in this order: cultural values, theoretical pillars, operational practice.
 
-**Valori culturali (Sezione 4):** le quattro disposizioni di base senza cui il framework non funziona:
+**Cultural values (Section 4):** the four basic dispositions without which the framework does not work:
 
-- **lavoro in team**
+- **teamwork**
 
-- **comunicazione**
+- **communication**
 
-- **sobrietà di risorse ed eliminazione dello spreco**
+- **frugality and waste elimination**
 
-- **miglioramento continuo**
+- **continuous improvement**
 
-Sono le condizioni culturali, non opzionali, su cui poggiano tutti i pillar e i principi. Senza i valori, gli strumenti diventano teatro.
+They are the cultural conditions, not optional, on which all the pillars and principles rest. Without the values, the tools become theater.
 
-**Pillar teorici (Sezioni 5-9):** le fondamenta concettuali sono cinque:
+**Theoretical pillars (Sections 5-9):** there are five conceptual foundations:
 
-- **Pillar 1 - Legge Zero**: il processo prima della tecnologia.
+- **Pillar 1 - Law Zero**: process before technology.
 
-- **Pillar 2 - La catena cliente-fornitore interno**: il processo è una catena di sotto-fasi. Ogni anello è cliente del precedente e fornitore del successivo. La catena si legge a vari livelli di astrazione (processi principali e sotto-processi).
+- **Pillar 2 - The internal customer-supplier chain**: the process is a chain of sub-phases. Every link is the customer of the previous one and the supplier of the next. The chain is read at different abstraction levels (main processes and sub-processes).
 
-- **Pillar 3 - Le Tre Leggi del Flusso + Matrice di Efficienza**: le tre leggi sono la fisica del processo (Legge di Little, Legge dei Colli di Bottiglia, Legge dell'Effetto della Variabilità). La matrice è il quadrante strategico dato dagli assi flow × resource.
+- **Pillar 3 - The Three Laws of Flow + Efficiency Matrix**: the three laws are the physics of the process (Little's Law, Law of Bottlenecks, Law of the Effects of Variation). The matrix is the strategic quadrant given by the flow × resource axes.
 
-- **Pillar 4 - Bisogni diretti e indiretti e le Tre fonti di inefficienza**: due letture complementari.
-  - La lente diagnostica del valore: cosa il flusso deve trasportare davvero e cosa è invece "lavoro di trazione" generato da flow basso.
-  - La lettura causale delle inefficienze: lungo throughput time (tempo di attraversamento), troppe unità di flusso in processo, troppi riavvii/handoff (passaggi di mano).
+- **Pillar 4 - Direct and indirect needs and the Three sources of inefficiency**: two complementary readings.
+  - The diagnostic lens of value: what the flow must really carry, and what is instead "chase work" generated by low flow.
+  - The causal reading of inefficiencies: long throughput time (time to cross the process), too many flow units in process, too many restarts/handoffs (work passed from one person to another).
 
-- **Pillar 5 - Visibilità del flusso e gestione delle anomalie (Jidoka digitale)**: rendere visibile lo stato del flusso, identificare le deviazioni dallo standard, attivare l'intervento. Jidoka è il principio Toyota di fermarsi quando emerge un'anomalia.
+- **Pillar 5 - Flow visibility and anomaly management (Digital Jidoka)**: make the state of the flow visible, identify deviations from the standard, trigger the intervention. Jidoka is the Toyota principle of stopping when an anomaly emerges.
 
-Nel digitale, questo pillar diventa: dashboard di flow real-time, anomaly detection (rilevamento delle anomalie), digital andon (segnale visivo di anomalia), quality gate built-in (controlli di qualità integrati nel processo).
+In the digital context, this pillar becomes: real-time flow dashboard, anomaly detection, digital andon (visual signal of an anomaly), built-in quality gates (quality controls integrated in the process).
 
-*Una nota terminologica trasversale ai cinque pillar: l'unità di flusso è chi o cosa attraversa il processo e ne riceve valore. Esempi: il paziente in ospedale, il ticket IT, la richiesta dell'utente, la decisione da prendere.*
+*A terminology note that applies to all five pillars: the flow unit is who or what goes through the process and receives value from it. Examples: the patient in the hospital, the IT ticket, the user's request, the decision to make.*
 
-*Non è lo strumento o l'output, ma il soggetto del valore. Le unità di flusso possono essere materiale, informazione o persona (Modig & Åhlström). La natura dell'unità condiziona la forma dei bisogni indiretti, che sono massimi quando l'unità è una persona.*
+*It is not the tool or the output, but the subject of the value. Flow units can be material, information or people (Modig & Åhlström). The nature of the unit conditions the form of the indirect needs, which are at their maximum when the unit is a person.*
 
-*L'Assessment DLI formalizza il concetto in modo operativo. Il concetto è in Sezione 11, il workflow passo-passo è nella Sezione 2 della Guida Operativa.*
+*The DLI Assessment formalizes the concept in an operational way. The concept is in Section 11, the step-by-step workflow is in Section 2 of the Operating Guide.*
 
-**Pratica operativa (Sezioni 10-12):** il "come" applicare i pillar. Comprende tre elementi:
+**Operational practice (Sections 10-12):** the "how" of applying the pillars. It includes three elements:
 
-- **I 5 Principi**: VALUE (con il sotto-principio Prossimità al cliente e densità di trasferimento del valore), STREAM, CLEAN, FLOW (con i sotto-principi Pull e Standardizzazione), KAIZEN (con la capacità evolutiva).
+- **The 5 Principles**: VALUE (with the sub-principle Customer proximity and value transfer density), STREAM, CLEAN, FLOW (with the sub-principles Pull and Standardization), KAIZEN (with evolutionary capacity).
 
-- **Il Digital Lean Index**, con il layer di posizionamento sulla matrice.
+- **The Digital Lean Index**, with the layer of positioning on the matrix.
 
-- **L'applicazione per dominio**.
+- **The application by domain**.
 
-**DNA del practitioner (Sezione 13):** i 5 Superpoteri di chi applica il framework. Non sono valori, non sono pillar e non sono pratica: sono le caratteristiche personali di chi conduce il lavoro.
+**Practitioner DNA (Section 13):** the 5 Superpowers of the person who applies the framework. They are not values, they are not pillars and they are not practice: they are the personal characteristics of the person who leads the work.
 
-Senza i valori, i pillar non si reggono. Senza i pillar, la pratica si applica meccanicamente. Senza la pratica, i pillar sono filosofia. Servono tutti, e in quest'ordine di lettura. La Sezione 14 è trasversale e si può usare in modo indipendente.
+Without the values, the pillars do not stand. Without the pillars, the practice is applied mechanically. Without the practice, the pillars are philosophy. All of them are necessary, and in this reading order. Section 14 is transversal and can be used independently.
 
-## 2.2 Il Digital Lean Index (DLI) come parte dell'architettura
+## 2.2 The Digital Lean Index (DLI) as part of the architecture
 
-*Il DLI è trattato operativamente in Sezione 11. Va però collocato già qui, nell'architettura, perché è il dispositivo che traduce i pillar in misura: senza una metrica composita, i pillar restano filosofia e i principi restano dichiarazioni.*
+*The DLI is covered operationally in Section 11. But it must be placed already here, in the architecture, because it is the device that translates the pillars into measurement: without a composite metric, the pillars remain philosophy and the principles remain declarations.*
 
-Il **Digital Lean Index** è l'indice composito che misura la "salute lean" di un processo o di un'organizzazione. Serve come baseline da cui partire e come KPI per misurare il progresso da uno Sprint Kaizen all'altro.
+The **Digital Lean Index** is the composite index that measures the "lean health" of a process or of an organization. It serves as the baseline from which to start and as the KPI to measure progress from one Sprint Kaizen to the next.
 
-Sintetizza in un unico punteggio 0-100 quattro dimensioni che corrispondono direttamente ai pillar e ai principi del framework:
+It summarizes in a single 0-100 score four dimensions that correspond directly to the pillars and principles of the framework:
 
-- **Waste Score**: quanti dei 9 muda sono presenti e con che intensità. Misura quanto il processo sta servendo il Pillar 4 (bisogni indiretti) e il principio CLEAN.
+- **Waste Score**: how many of the 9 muda are present and with what intensity. It measures how well the process is serving Pillar 4 (indirect needs) and the CLEAN principle.
 
-- **Flow Ratio**: quanta parte del throughput time è lavoro effettivo e quanta è attesa. È la misura diretta della fisica del flusso (Pillar 3).
+- **Flow Ratio**: how much of the throughput time is actual work and how much is waiting. It is the direct measure of flow physics (Pillar 3).
 
-- **Complexity Score**: numero di tool, handoff, approvazioni, dipendenze. Misura quanto è snella la catena cliente-fornitore interno (Pillar 2).
+- **Complexity Score**: number of tools, handoffs, approvals, dependencies. It measures how lean the internal customer-supplier chain is (Pillar 2).
 
-- **Value Alignment**: quanta parte del processo è collegata a un outcome (risultato) misurabile per il cliente. Misura quanto il principio VALUE è applicato.
+- **Value Alignment**: how much of the process is linked to a measurable outcome for the customer. It measures how much the VALUE principle is applied.
 
-Il DLI non è uno strumento tra gli altri: è il **dispositivo di posizionamento** del framework. Insieme alla Matrice di Efficienza (Pillar 3), dice dove il processo sta oggi, dove può arrivare e cosa lo tiene fermo. Per questo è parte dell'architettura, non un'appendice sulle metriche.
+The DLI is not one tool among others: it is the **positioning device** of the framework. Together with the Efficiency Matrix (Pillar 3), it says where the process is today, where it can arrive and what holds it back. For this reason it is part of the architecture, not an appendix on metrics.
 
-## 2.3 Muda, practitioner, kaizen — tre termini operativi dell'architettura
+## 2.3 Muda, practitioner, kaizen — three operational terms of the architecture
 
-*Tre termini ricorrono in ogni pagina del framework. Vanno definiti subito, qui nell'architettura, perché chi legge il DLF deve poterli usare con precisione fin dalla prima sezione. La definizione completa di ciascuno è in Sezione 10.3 (muda), Sezione 13 (practitioner), Sezione 10.5 (kaizen).*
+*Three terms occur on every page of the framework. They must be defined immediately, here in the architecture, because the reader of the DLF must be able to use them with precision from the first section. The complete definition of each one is in Section 10.3 (muda), Section 13 (practitioner), Section 10.5 (kaizen).*
 
-**Muda.** È la parola lean per *spreco*: qualsiasi attività che consuma risorse senza produrre valore per il cliente. Il DLF codifica **9 muda digitali** (Sezione 10.3). Ognuno è mappato sul bisogno indiretto che genera. Il muda è il sintomo osservabile sul processo; le tre fonti di inefficienza (Pillar 4) ne sono la lettura causale. Se aggredisci il muda alla fonte, spesso elimini più sintomi in un colpo.
+**Muda.** It is the lean word for *waste*: any activity that consumes resources and does not produce value for the customer. The DLF codifies **9 digital muda** (Section 10.3). Each one is mapped to the indirect need that it generates. The muda is the observable symptom on the process; the three sources of inefficiency (Pillar 4) are its causal reading. If you attack the muda at the source, you often remove several symptoms at once.
 
-**Practitioner.** È **chi applica il DLF**: conduce l'assessment DLI, facilita gli Sprint Kaizen, applica il workflow della Legge Zero, conduce il Lean Test.
+**Practitioner.** It is **the person who applies the DLF**: conducts the DLI assessment, facilitates the Sprint Kaizen, applies the Law Zero workflow, conducts the Lean Test.
 
-Non è un consulente esterno calato dall'alto e non è un mero esecutore di rituali. È una persona, interna o esterna all'organizzazione. Porta i **5 superpoteri del DNA** (Sezione 13) e la disciplina dei pillar nella vita operativa del processo. Il successo del practitioner è la propria progressiva obsolescenza: quando l'organizzazione migliora da sola (capacità evolutiva, Sezione 10.5.2), il framework ha attecchito.
+The practitioner is not an external consultant imposed from above and is not a mere executor of rituals. The practitioner is a person, internal or external to the organization. This person brings the **5 superpowers of the DNA** (Section 13) and the discipline of the pillars into the operational life of the process. The success of the practitioner is their own progressive obsolescence: when the organization improves by itself (evolutionary capacity, Section 10.5.2), the framework has taken root.
 
-**Kaizen.** Parola giapponese per **miglioramento continuo a piccoli passi**. Nel DLF, il kaizen non è un'iniziativa straordinaria: è il **battito cardiaco operativo** del framework. È organizzato in **Sprint Kaizen** da 2 settimane (Sezione 10.5.1) con rituali fissi (planning, stand-up, review + retrospettiva). Ogni sprint aggredisce una leva fisica del flusso: bottleneck (collo di bottiglia), WIP (Work in Progress, il lavoro in corso) o variabilità. Se uno sprint non muove nessuna leva fisica, dichiara il motivo. Senza motivo, è teatro lean (Sezione 3.6, Test 2).
+**Kaizen.** Japanese word for **continuous improvement in small steps**. In the DLF, kaizen is not an extraordinary initiative: it is the **operational heartbeat** of the framework. It is organized in 2-week **Sprint Kaizen** (Section 10.5.1) with fixed rituals (planning, stand-up, review + retrospective). Every sprint attacks a physical flow lever: bottleneck, WIP (Work in Progress) or variation. If a sprint does not move any physical lever, it declares the reason. Without a reason, it is lean theater (Section 3.6, Test 2).
 
-## 2.4 Documenti operativi e skill digitale a supporto del framework
+## 2.4 Operational documents and digital skill that support the framework
 
-*Il framework, da solo, non è autosufficiente nell'esecuzione. Il DLF è accompagnato da una doppia infrastruttura applicativa: documenti operativi e skill digitale. Il framework definisce i principi; la guida operativa li applica.*
+*The framework, alone, is not self-sufficient in execution. The DLF comes with a double application infrastructure: operational documents and digital skill. The framework defines the principles; the operating guide applies them.*
 
-**Documenti operativi.**
+**Operational documents.**
 
-La **Guida Operativa DLF** è il "come fare": traduce i pillar e i principi del framework in workflow passo-passo. Contiene:
+The **DLF Operating Guide** is the "how to": it translates the pillars and principles of the framework into step-by-step workflows. It contains:
 
-- l'assessment DLI step by step (inclusi gli Step 0A-0E);
+- the step-by-step DLI assessment (including Steps 0A-0E);
 
-- la conduzione degli Sprint Kaizen;
+- how to conduct the Sprint Kaizen;
 
-- l'applicazione del workflow della Legge Zero;
+- the application of the Law Zero workflow;
 
-- la checklist completa dei muda.
+- the complete muda checklist.
 
-**Documenti satellite:** *muda-checklist*, *assessment-dli*, *sprint-kaizen*, *legge-zero-workflow*. Completano il toolkit operativo. Per il track AI Adoption c'è anche *ai-readiness-assessment*.
+**Satellite documents:** *muda-checklist*, *dli-assessment*, *sprint-kaizen*, *law-zero-workflow*. They complete the operational toolkit. For the AI Adoption track there is also *ai-readiness-assessment*.
 
-**Skill digitale.** La **skill Lean Advisor** è l'advisor digitale del framework. In dialogo guidato con il practitioner, conduce assessment DLI, muda scan (ricerca dei muda), sprint planning e percorsi della Legge Zero. Guida anche il percorso AI Readiness. È il framework reso interattivo: si usa in tempo reale durante un assessment o uno sprint.
+**Digital skill.** The **Lean Advisor skill** is the digital advisor of the framework. In guided dialogue with the practitioner, it conducts DLI assessments, muda scans (search for muda), sprint planning and Law Zero paths. It also guides the AI Readiness path. It is the framework made interactive: you use it in real time during an assessment or a sprint.
 
-**Separazione di ruoli: il framework definisce i principi, la guida operativa li applica.** Il DLF (questo documento) stabilisce cosa il framework *è*: valori, pillar, principi, metriche, lente diagnostica. La Guida Operativa stabilisce come si *applica*: workflow, step, template, checklist.
+**Separation of roles: the framework defines the principles, the operating guide applies them.** The DLF (this document) establishes what the framework *is*: values, pillars, principles, metrics, diagnostic lens. The Operating Guide establishes how it is *applied*: workflows, steps, templates, checklists.
 
-Questa separazione non è formale, è strutturale. Segue il principio della Sezione 3.3 (gli strumenti come contromisure temporanee): **i principi sono stabili, gli strumenti operativi evolvono**. Quando emergono pratiche migliori dal campo, si aggiorna la Guida. Quando emerge una verità più profonda sul lean, si aggiorna il framework. La doppia infrastruttura permette al DLF di restare leggero nella teoria e ricco nella pratica.
+This separation is not formal, it is structural. It follows the principle of Section 3.3 (tools as temporary countermeasures): **the principles are stable, the operational tools evolve**. When better practices emerge from the field, the Guide is updated. When a deeper truth about lean emerges, the framework is updated. The double infrastructure lets the DLF stay light in theory and rich in practice.
 
-# 3. Framework di applicazione del lean thinking
+# 3. Framework for applying lean thinking
 
-*Prima di descrivere come il Digital Lean Framework si applica, va dichiarato cosa il framework è. L'errore più diffuso nei framework "applicati": prendere in prestito una scuola di pensiero, semplificarla, e finire per sostituirla con il proprio set di strumenti. È esattamente l'errore che Nishida descrive nel dialogo finale di This is Lean, confondere lo strumento con il principio, e perdere per strada la cosa più importante.*
+*Before we describe how the Digital Lean Framework is applied, we must declare what the framework is. The most common error in "applied" frameworks: they borrow a school of thought, simplify it, and end up replacing it with their own set of tools. It is exactly the error that Nishida describes in the final dialogue of This is Lean: to confuse the tool with the principle, and to lose the most important thing along the way.*
 
-## 3.1 Il DLF è veicolo applicativo, non scuola di pensiero alternativa
+## 3.1 The DLF is a vehicle of application, not an alternative school of thought
 
-**Il Digital Lean Framework non sostituisce il lean thinking. Lo applica.**
+**The Digital Lean Framework does not replace lean thinking. It applies it.**
 
-Il lean thinking, nella formulazione di Modig & Åhlström e nella tradizione Toyota da cui nasce, è una **strategia operativa**. Dà priorità alla flow efficiency rispetto alla resource efficiency, lavora sui processi prima che sulle risorse, dichiara come l'organizzazione produce valore. Il DLF assume tutto questo come fondazione: non lo discute e non lo rivede.
+Lean thinking, in the formulation of Modig & Åhlström and in the Toyota tradition from which it comes, is an **operational strategy**. It gives priority to flow efficiency over resource efficiency, works on processes before resources, declares how the organization produces value. The DLF takes all this as its foundation: it does not discuss it and does not revise it.
 
-Il DLF rende il lean thinking applicabile in modo ripetibile sui 4 operational tracks specialistici (IT and digital service delivery, cybersecurity, leadership & people, AI adoption). Lo rende applicabile anche sui programmi end-to-end di trasformazione che li attraversano. In questi contesti la complessità operativa rischia di sopraffare il pensiero strategico. Chi vuole applicare il lean, spesso, deve ricostruire tutto da zero.
+The DLF makes lean thinking applicable in a repeatable way on the 4 specialist operational tracks (IT and digital service delivery, cybersecurity, leadership & people, AI adoption). It also makes it applicable on the end-to-end transformation programs that cross them. In these contexts, operational complexity can overwhelm strategic thinking. People who want to apply lean must often rebuild everything from zero.
 
-In altre parole: il DLF sta al lean thinking come un framework operativo sta a una scuola di pensiero. Codifica un percorso che incorpora la verticale completa del lean: valori, principi, metodi, strumenti. Così il practitioner non deve reinventarla a ogni assessment.
+In other words: the DLF is to lean thinking as an operational framework is to a school of thought. It codifies a path that includes the complete lean vertical: values, principles, methods, tools. In this way, the practitioner does not have to reinvent it at every assessment.
 
-*Se applicando il DLF stai applicando strumenti senza i valori e i principi che li giustificano, fermati!*
+*If, while you apply the DLF, you are applying tools without the values and principles that justify them, stop!*
 
-*Stai facendo teatro lean. Il framework senza la scuola di pensiero che lo nutre è la peggiore forma di muda: muda travestito da metodo.*
+*You are doing lean theater. The framework without the school of thought that feeds it is the worst form of muda: muda disguised as method.*
 
-## 3.2 I quattro livelli di astrazione del lean
+## 3.2 The four abstraction levels of lean
 
-Pensare al lean come a un'unica cosa è la fonte di gran parte della confusione. Il lean vive su quattro livelli di astrazione distinti. Ogni livello serve quello sopra.
+To think of lean as a single thing is the source of most of the confusion. Lean lives on four distinct abstraction levels. Each level serves the one above.
 
-| **Livello** | **Cosa è** | **Cosa fa nel DLF** |
+| **Level** | **What it is** | **What it does in the DLF** |
 | --- | --- | --- |
-| **Valori** | Come l'organizzazione *è*. Disposizioni di base. | I 4 Valori Culturali (Sez 4): lavoro in team, comunicazione, sobrietà di risorse + eliminazione dello spreco, miglioramento continuo. |
-| **Principi** | Come l'organizzazione *pensa* e *decide*. | I 5 Pillar concettuali (Sez 5-9): Legge Zero, Catena cliente-fornitore interno, Tre Leggi del Flusso + Matrice, Bisogni diretti e indiretti, Visibilità del flusso. Sono direzioni di pensiero, non procedure. |
-| **Metodi** | Cosa l'organizzazione *fa* per applicare i principi. | I 5 Principi Operativi VALUE → STREAM → CLEAN → FLOW → KAIZEN (Sez 10). L'Assessment DLI, gli Sprint Kaizen, il workflow Legge Zero. |
-| **Strumenti** | Cosa l'organizzazione *ha* a disposizione. | VSM (Value Stream Mapping, la mappatura del flusso di valore), muda checklist, DLI dashboard, kanban board, matrice impatto/complessità, formule di calcolo, template. *Contromisure temporanee* ai problemi del contesto attuale. |
+| **Values** | How the organization *is*. Basic dispositions. | The 4 Cultural Values (Sec. 4): teamwork, communication, frugality + waste elimination, continuous improvement. |
+| **Principles** | How the organization *thinks* and *decides*. | The 5 conceptual Pillars (Sec. 5-9): Law Zero, Internal customer-supplier chain, Three Laws of Flow + Matrix, Direct and indirect needs, Flow visibility. They are directions of thought, not procedures. |
+| **Methods** | What the organization *does* to apply the principles. | The 5 Operating Principles VALUE → STREAM → CLEAN → FLOW → KAIZEN (Sec. 10). The DLI Assessment, the Sprint Kaizen, the Law Zero workflow. |
+| **Tools** | What the organization *has* available. | VSM (Value Stream Mapping, the mapping of the flow of value), muda checklist, DLI dashboard, kanban board, impact/complexity matrix, calculation formulas, templates. *Temporary countermeasures* to the problems of the current context. |
 
-**Il DLF abbraccia tutti e quattro i livelli, non solo uno.** Questa è la differenza tra un framework di applicazione e una scatola di strumenti. Una scatola di strumenti vive solo al livello 4 e produce teatro. Un framework di applicazione vive sui quattro livelli in coerenza verticale. I valori orientano i principi, i principi guidano i metodi, i metodi scelgono gli strumenti. Il tutto serve il valore del cliente, che sta sopra ogni livello.
+**The DLF embraces all four levels, not only one.** This is the difference between a framework of application and a toolbox. A toolbox lives only at level 4 and produces theater. A framework of application lives on the four levels in vertical coherence. The values orient the principles, the principles guide the methods, the methods choose the tools. All of this serves the value of the customer, which is above every level.
 
-## 3.3 Gli strumenti come contromisure temporanee
+## 3.3 Tools as temporary countermeasures
 
-Un punto sottile ma importante: gli strumenti lean sono **contromisure temporanee** ai problemi che il contesto attuale presenta. Vale per kanban (lavoro visualizzato su una board) e andon (segnale visivo di anomalia). Vale per 5S (ordine del posto di lavoro) e A3 (analisi di un problema su un foglio). Vale anche per il DLI e per i template del DLF.
+A subtle but important point: lean tools are **temporary countermeasures** to the problems that the current context presents. This is true for kanban (work made visible on a board) and andon (visual signal of an anomaly). It is true for 5S (order of the workplace) and A3 (analysis of a problem on one sheet). It is also true for the DLI and for the DLF templates.
 
-Gli strumenti non sono il framework. Sono le soluzioni che oggi funzionano meglio per i problemi specifici dell'organizzazione che li applica. Domani, in un contesto diverso, possono cambiare. Toyota, punto di riferimento della filosofia lean, ha mantenuto i valori e i principi per decenni. Gli strumenti li ha aggiornati continuamente.
+The tools are not the framework. They are the solutions that today work best for the specific problems of the organization that applies them. Tomorrow, in a different context, they can change. Toyota, the reference point of lean philosophy, has kept its values and principles for decades. It has continuously updated its tools.
 
-**Implicazione operativa:** quando uno strumento del DLF non sta producendo valore, è candidato alla revisione o all'eliminazione. La verifica è semplice: lo strumento serve ancora i principi e i valori? Se sì, mantienilo. Se no, sostituiscilo.
+**Operational implication:** when a DLF tool is not producing value, it is a candidate for revision or elimination. The check is simple: does the tool still serve the principles and the values? If yes, keep it. If no, replace it.
 
-Non c'è devozione a nessuno strumento del framework. C'è solo devozione al valore che il framework deve servire.
+There is no devotion to any tool of the framework. There is only devotion to the value that the framework must serve.
 
-### Un framework per ragionare, non un albero delle decisioni
+### A framework for reasoning, not a decision tree
 
-Un albero delle decisioni dà la risposta al posto della persona. Il DLF fa il contrario: rende visibili fatti, ipotesi e conseguenze, poi la persona decide. Nei testi del DLF ci sono tre tipi di regola:
+A decision tree gives the answer in place of the person. The DLF does the opposite: it makes facts, assumptions and consequences visible, then the person decides. In the DLF texts there are three types of rule:
 
-| **Tipo** | **Esempi** | **Come si usa** |
+| **Type** | **Examples** | **How to use it** |
 | --- | --- | --- |
-| **Vincolo** | Leggi, contratti, diritti delle persone | Non si deroga |
-| **Metodo comune** | Formula del DLI, definizioni, scale, prove richieste | Non cambia da un caso all'altro: senza un metodo comune i risultati non si confrontano. Il risultato però si interpreta |
-| **Indicazione** | Soglie, ordine di priorità, livelli, verdetti, azioni suggerite | È il punto di partenza. Si può scegliere altro, con un motivo |
+| **Constraint** | Laws, contracts, rights of people | It is never waived |
+| **Shared method** | DLI formula, definitions, scales, required evidence | It does not change from one case to another: without a shared method, results cannot be compared. But the result must be interpreted |
+| **Guidance** | Thresholds, order of priority, levels, verdicts, suggested actions | It is the starting point. You can choose something else, with a reason |
 
-**Quando scegli diversamente da un'indicazione, scrivi quattro cose:**
+**When you choose differently from guidance, write four things:**
 
-- il fatto o la sfumatura che l'indicazione non considera;
+- the fact or the nuance that the guidance does not consider;
 
-- la scelta e il suo motivo;
+- the choice and its reason;
 
-- il rischio che accetti e chi lo accetta;
+- the risk that you accept and who accepts it;
 
-- il segnale o la data che ti fa rivedere la scelta.
+- the signal or the date that makes you review the choice.
 
-Più alto è il rischio, più alto è il livello di chi decide.
+The higher the risk, the higher the level of the person who decides.
 
-**Solo per l'AI esiste un quarto tipo, la protezione.** Riguarda autonomia e andon, dati, lock-in non accettabile e partenza graduale con impatto alto. Si supera solo con una deroga firmata da un organo decisionale. I livelli di deroga sono nell'AI Readiness, Step 9.
+**Only for AI there is a fourth type, the protection.** It concerns autonomy and andon, data, lock-in that is not acceptable and a gradual start when the impact is high. It can be overridden only with a waiver signed by a decision body. The waiver levels are in the AI Readiness, Step 9.
 
-**Un dato incerto non ferma il ragionamento.** Scrivilo come ipotesi, con una fascia di valori. Guarda se la scelta cambia dentro quella fascia. Se cambia, è il primo dato da misurare.
+**Uncertain data does not stop the reasoning.** Write it as an assumption, with a range of values. See if the choice changes inside that range. If it changes, it is the first data to measure.
 
-**Domanda di chiusura, per ogni assessment, sprint o decisione:** "Cosa sappiamo di questo caso che i criteri non dicono?".
+**Closing question, for every assessment, sprint or decision:** "What do we know about this case that the criteria do not say?".
 
-## 3.4 La confusione dei livelli — l'errore più diffuso
+## 3.4 The confusion of levels — the most common error
 
-L'errore più frequente non è applicare male il lean. È applicarlo al livello sbagliato di astrazione. Tre antipattern (errori ricorrenti) classici:
+The most frequent error is not to apply lean badly. It is to apply it at the wrong abstraction level. Three classic antipatterns (recurring errors):
 
-- **Lo strumento confuso con il metodo:** "Facciamo lean perché usiamo le kanban board." La kanban board è uno strumento. Serve un metodo che la inquadri: cap (limite massimo) sul WIP, pull system (il lavoro parte solo su richiesta di chi sta a valle), focus sul bottleneck. Senza, produce solo una to-do list più colorata.
+- **The tool confused with the method:** "We do lean because we use kanban boards." The kanban board is a tool. It needs a method that frames it: cap (maximum limit) on WIP, pull system (work starts only at the request of the person downstream), focus on the bottleneck. Without it, the board produces only a more colorful to-do list.
 
-- **Il metodo confuso con la strategia:** "Implementiamo il DLF." Implementare il framework è un mezzo. La strategia è spostare l'organizzazione verso la flow efficiency. Se l'implementazione del framework non avvicina alla strategia, è teatro lean.
+- **The method confused with the strategy:** "We are implementing the DLF." To implement the framework is a means. The strategy is to move the organization toward flow efficiency. If the implementation of the framework does not bring you closer to the strategy, it is lean theater.
 
-- **La strategia confusa con il valore:** "Vogliamo essere flow-efficient." La flow efficiency è strategia. Il valore è cosa serve davvero al cliente. Se la flow efficiency non serve l'esigenza del cliente, la strategia scelta è sbagliata.
+- **The strategy confused with the value:** "We want to be flow-efficient." Flow efficiency is strategy. Value is what the customer really needs. If flow efficiency does not serve the need of the customer, the chosen strategy is wrong.
 
-*Il DLF è un mezzo, non un fine. Se applicarlo non sta avvicinando l'organizzazione al valore del cliente, fermati. Ricontrolla la catena valore → strategia → metodo → strumento. Qualcosa si è rotto a un livello superiore.*
+*The DLF is a means, not an end. If applying it is not bringing the organization closer to the value of the customer, stop. Check again the chain value → strategy → method → tool. Something broke at a higher level.*
 
-## 3.5 Cosa questo implica per chi usa il DLF
+## 3.5 What this implies for those who use the DLF
 
-Chi applica il DLF tiene a mente sei corollari operativi:
+Those who apply the DLF keep in mind six operational corollaries:
 
-- Non chiedere "come si fa il Value Stream Mapping (VSM)?". Chiedi "cosa stiamo cercando di vedere?". Lo strumento serve la domanda, non viceversa.
+- Do not ask "how do you do Value Stream Mapping (VSM)?". Ask "what are we trying to see?". The tool serves the question, not the reverse.
 
-- Non misurare il successo del DLF sul numero di assessment fatti o di sprint completati. Misuralo sul progresso del processo verso il quadrante target della Matrice di Efficienza.
+- Do not measure the success of the DLF by the number of assessments done or sprints completed. Measure it by the progress of the process toward the target quadrant of the Efficiency Matrix.
 
-- Quando uno strumento del framework non sta producendo valore, è candidato all'eliminazione. Anche gli strumenti lean possono diventare muda se applicati meccanicamente. *Sono contromisure, non dogmi.*
+- When a tool of the framework is not producing value, it is a candidate for elimination. Lean tools can also become muda if applied mechanically. *They are countermeasures, not dogmas.*
 
-- La Legge Zero (Sezione 5) dice "processo prima della tecnologia". Questa sezione dice qualcosa di simile, ma a un livello superiore. Valore prima della strategia, strategia prima del metodo, metodo prima dello strumento. Mai il contrario.
+- Law Zero (Section 5) says "process before technology". This section says something similar, but at a higher level. Value before strategy, strategy before method, method before tool. Never the opposite.
 
-- Se l'organizzazione "fa lean" da anni senza risultati, quasi sempre la diagnosi è una: strumenti applicati senza la strategia che li giustifica. Non serve più formazione sugli strumenti. Serve allineare l'organizzazione sulla strategia.
+- If the organization has been "doing lean" for years without results, the diagnosis is almost always one: tools applied without the strategy that justifies them. More training on the tools is not necessary. It is necessary to align the organization on the strategy.
 
-- Il DLF non è un'alternativa al lean thinking. È un suo veicolo applicativo. Se il framework e il lean thinking entrano in conflitto, vince il lean thinking.
+- The DLF is not an alternative to lean thinking. It is one of its vehicles of application. If the framework and lean thinking come into conflict, lean thinking wins.
 
-## 3.6 Il Lean Test — Tre domande anti-teatro lean
+## 3.6 The Lean Test — Three questions against lean theater
 
-*La Sezione 3 dichiara cos'è il DLF e contro cosa si oppone (il teatro lean). Ma una dichiarazione non basta, serve un test operativo che il practitioner possa fare regolarmente per riconoscere il teatro lean in flagranza, mentre sta accadendo, non a posteriori.*
+*Section 3 declares what the DLF is and what it opposes (lean theater). But a declaration is not enough. An operational test is necessary, which the practitioner can do regularly to recognize lean theater in the act, while it is happening, not afterward.*
 
-*Sono tre domande, una per ciascun livello della gerarchia lean (strumento, metodo, strategia). Si pongono periodicamente, di norma a fine sprint, durante la retrospettiva, prima che la prossima riunione cancelli l'onestà che la retrospettiva richiede.*
+*There are three questions, one for each level of the lean hierarchy (tool, method, strategy). You ask them periodically, normally at the end of the sprint, during the retrospective, before the next meeting cancels the honesty that the retrospective requires.*
 
-Il Lean Test non è una checklist di compliance. È un check di onestà intellettuale. Le risposte non si scrivono nel report: si pensano. Se anche una sola delle tre risposte è "no" o "non lo so", il framework sta scivolando verso il teatro lean. Correggilo subito, prima che la deriva diventi cultura.
+The Lean Test is not a compliance checklist. It is a check of intellectual honesty. You do not write the answers in the report: you think them. If even one of the three answers is "no" or "I do not know", the framework is sliding toward lean theater. Correct it immediately, before the drift becomes culture.
 
-### Test 1 — Lo strumento orfano (livello strumento → metodo)
+### Test 1 — The orphan tool (tool → method level)
 
-| *Prendi ogni strumento del DLF che hai applicato in questo sprint: VSM, DLI, kanban, sprint planning, retrospettiva, dashboard, soglie, matrice. Riesci a nominare in 30 secondi: (a) il principio del framework che lo strumento serve; (b) il valore concreto che il cliente del processo riceve grazie a quel principio?* |
+| *Take every DLF tool that you applied in this sprint: VSM, DLI, kanban, sprint planning, retrospective, dashboard, thresholds, matrix. Can you name in 30 seconds: (a) the framework principle that the tool serves; (b) the concrete value that the customer of the process receives thanks to that principle?* |
 | --- |
 
-Se non riesci, lo strumento è **orfano**: è una procedura che fai perché si fa, scollegata dai principi e dai valori. È la forma più diffusa di teatro lean: gli strumenti restano, il significato evapora.
+If you cannot, the tool is **orphan**: it is a procedure that you do because it is done, disconnected from the principles and the values. It is the most common form of lean theater: the tools remain, the meaning evaporates.
 
-**Esempio di strumento orfano**: "Facciamo lo stand-up del lunedì perché lo sprint lo prevede." (Strumento senza principio.)
+**Example of an orphan tool**: "We do the Monday stand-up because the sprint requires it." (Tool without a principle.)
 
-**Esempio di strumento collegato**: "Facciamo lo stand-up del lunedì per verificare le deviazioni del flow rispetto alla dashboard di flow (Pillar 5). Così possiamo intervenire prima che la deviazione diventi un problema strutturale che genera bisogni indiretti per il cliente."
+**Example of a connected tool**: "We do the Monday stand-up to check the deviations of the flow against the flow dashboard (Pillar 5). In this way we can intervene before the deviation becomes a structural problem that generates indirect needs for the customer."
 
-Se il test 1 fallisce, ferma l'uso dello strumento orfano fino a quando non ne riconosci il principio. ***Meglio non farlo che farlo a vuoto.***
+If test 1 fails, stop using the orphan tool until you recognize its principle. ***It is better not to do it than to do it for nothing.***
 
-### Test 2 — Il metodo cosmetico (livello metodo → strategia)
+### Test 2 — The cosmetic method (method → strategy level)
 
-| *Negli ultimi 3 sprint, una delle metriche di flusso del processo si è mossa? Il DLI è salito? Il Flow Ratio è migliorato? La posizione sulla Matrice di Efficienza si è spostata? Il throughput time è sceso? Il lavoro di trazione (status update, escalation, sollecito) è diminuito?* |
+| *In the last 3 sprints, has one of the flow metrics of the process moved? Has the DLI gone up? Has the Flow Ratio improved? Has the position on the Efficiency Matrix moved? Has the throughput time gone down? Has chase work (status updates, escalations, reminders) decreased?* |
 | --- |
 
-Hai fatto 3 sprint con i rituali completi (planning, stand-up, review, retrospettiva), ma nessuna delle metriche di flusso si è mossa? Stai facendo **metodo cosmetico**: i rituali ci sono, ma il processo non sta migliorando. È la seconda forma più diffusa di teatro lean: la macchina del framework gira a vuoto.
+Have you done 3 sprints with the complete rituals (planning, stand-up, review, retrospective), but none of the flow metrics has moved? You are doing **cosmetic method**: the rituals are there, but the process is not improving. It is the second most common form of lean theater: the machine of the framework runs without effect.
 
-**Esempio di metodo cosmetico**: "Abbiamo completato gli sprint, le retrospettive sono state ricche, gli interventi sono stati eseguiti. Ma il DLI è fermo a 45 da 6 settimane e il Flow Ratio non è cambiato." (Metodo senza effetto.)
+**Example of cosmetic method**: "We completed the sprints, the retrospectives were rich, the interventions were carried out. But the DLI has been stuck at 45 for 6 weeks and the Flow Ratio has not changed." (Method without effect.)
 
-**Esempio di metodo che produce strategia**: "Dopo 3 sprint, il DLI è passato da 32 a 48 e il throughput time si è ridotto del 30%. Il quadrante è passato da Deserto alla parte bassa di Isole." (Metodo che muove la strategia operativa.)
+**Example of a method that produces strategy**: "After 3 sprints, the DLI went from 32 to 48 and the throughput time decreased by 30%. The quadrant went from Desert to the lower part of Islands." (Method that moves the operational strategy.)
 
-Se hai fatto meno di 3 sprint, scrivi "troppo presto" e guarda la direzione delle metriche.
+If you have done fewer than 3 sprints, write "too early" and look at the direction of the metrics.
 
-Se il test 2 fallisce, ferma gli sprint e fai una **diagnosi dura**. La causa è probabilmente una di queste tre:
+If test 2 fails, stop the sprints and do a **hard diagnosis**. The cause is probably one of these three:
 
-- (a) stai aggredendo i sintomi e non la fonte di inefficienza dominante (Pillar 4);
+- (a) you are attacking the symptoms and not the dominant source of inefficiency (Pillar 4);
 
-- (b) gli interventi sono troppo piccoli per produrre un effetto misurabile;
+- (b) the interventions are too small to produce a measurable effect;
 
-- (c) il management ha cambiato priorità, ma nessuno l'ha detto, e il framework sta operando senza mandato.
+- (c) management has changed priorities, but nobody has said so, and the framework is operating without a mandate.
 
-### Test 3 — La strategia in fuga (livello strategia → valore)
+### Test 3 — The strategy adrift (strategy → value level)
 
-| *Negli ultimi 3 sprint, qualche cliente del processo, interno o finale, ha avuto un'esperienza tangibilmente migliore? Chi aspetta percepisce un throughput time più corto? Il cliente deve fare meno solleciti, scrivere meno escalation, chiedere meno volte "a che punto è"?* |
+| *In the last 3 sprints, has any customer of the process, internal or final, had a tangibly better experience? Do the people who wait perceive a shorter throughput time? Does the customer have to send fewer reminders, write fewer escalations, ask "where are we with this?" fewer times?* |
 | --- |
 
-Se i miglioramenti sono solo nelle metriche interne e *nessun cliente se ne accorge fuori*, la strategia è **in fuga dal valore**. Stai ottimizzando il processo, ma il valore non sta arrivando dove deve arrivare. È la forma più sottile e più pericolosa di teatro lean. Passa anche il test 2 (le metriche si muovono!), ma fallisce dove conta davvero (il cliente non riceve di più).
+If the improvements are only in the internal metrics and *no customer notices them outside*, the strategy is **adrift from value**. You are optimizing the process, but the value is not arriving where it must arrive. It is the most subtle and most dangerous form of lean theater. It also passes test 2 (the metrics move!), but it fails where it really matters (the customer does not receive more).
 
-**Esempio di strategia in fuga**: "Il throughput time è passato da 48h a 24h, ma i nostri clienti non se ne sono accorti. Ricevono comunque la risposta alla fine della giornata lavorativa. Il loro problema reale era la *prevedibilità*, non la velocità."
+**Example of a strategy adrift**: "The throughput time went from 48h to 24h, but our customers did not notice. They still receive the answer at the end of the working day. Their real problem was *predictability*, not speed."
 
-**Esempio di strategia ancorata al valore**: "Il throughput time è passato da 48h a 24h e i clienti hanno smesso di chiamarci per chiedere lo stato. Il 25% del tempo del team dedicato al lavoro si è liberato. Il cliente lo nota, il team lo nota, le metriche lo confermano."
+**Example of a strategy anchored to value**: "The throughput time went from 48h to 24h and customers stopped calling us to ask for the status. 25% of the team time, the part spent on chase work, has been freed. The customer notices it, the team notices it, the metrics confirm it."
 
-Se il test 3 fallisce, probabilmente hai sbagliato a definire cosa il cliente vuole davvero. Stai ottimizzando la variabile sbagliata.
+If test 3 fails, you probably made an error when you defined what the customer really wants. You are optimizing the wrong variable.
 
-### Come e quando si applica il Lean Test
+### How and when to apply the Lean Test
 
-Cadenza consigliata:
+Recommended cadence:
 
-- **Mai meno di 1 volta a sprint** (a fine sprint, dentro la retrospettiva, come 6ª domanda)
+- **Never less than 1 time per sprint** (at the end of the sprint, inside the retrospective, as the 6th question)
 
-- **Sempre prima di una promozione di framework** (da dev a production, da versione a versione)
+- **Always before a framework promotion** (from dev to production, from version to version)
 
-- **Sempre dopo una richiesta di "scaling"** ("estendiamo il DLF al team X"). Lo scaling moltiplica il teatro lean, se il teatro è già presente nel piccolo
+- **Always after a request for "scaling"** ("let's extend the DLF to team X"). Scaling multiplies lean theater, if the theater is already present on a small scale
 
-Chi conduce il test: idealmente il practitioner *con* l'Owner (il responsabile) del processo, *senza* chi ha un interesse a mantenere lo status quo. Le risposte oneste richiedono un setting onesto. Se fai il test in plenaria con il management, le risposte saranno cosmetiche. Il test stesso diventa teatro lean.
+Who conducts the test: ideally the practitioner *with* the Owner (the person responsible) of the process, *without* people who have an interest in keeping the status quo. Honest answers require an honest setting. If you do the test in a plenary session with management, the answers will be cosmetic. The test itself becomes lean theater.
 
-*Tre risposte sì = il framework sta funzionando come pensato. Una risposta no = correggi subito. Due risposte no = fermati e rifletti prima del prossimo sprint. Tre risposte no = il framework è in teatro lean: torna alla Legge Zero. Il numero di no è un segnale: conta il motivo. Cercalo prima di scegliere cosa fare.*
+*Three yes answers = the framework is working as intended. One no answer = correct immediately. Two no answers = stop and reflect before the next sprint. Three no answers = the framework is in lean theater: go back to Law Zero. The number of no answers is a signal: the reason is what counts. Look for it before you choose what to do.*
 
-# 4. I 4 Valori Culturali del Digital Lean
+# 4. The 4 Cultural Values of Digital Lean
 
-*I valori sono ciò che il framework richiede all'organizzazione, prima ancora che agli strumenti. Senza questi quattro, il framework si applica ma non produce risultati duraturi. Sono il "Toyota Way" rivisitato per il contesto digitale.*
+*The values are what the framework requires from the organization, even before it requires anything from the tools. Without these four, the framework is applied but does not produce lasting results. They are the "Toyota Way" revisited for the digital context.*
 
-La distinzione tra valori e principi operativi è importante e va dichiarata.
+The distinction between values and operating principles is important and must be declared.
 
-I 5 principi operativi (VALUE, STREAM, CLEAN, FLOW, KAIZEN) dicono come si applica il framework. I 4 valori culturali dicono come si sta nel framework: quali disposizioni l'organizzazione deve incarnare perché i principi producano risultati. Senza i valori, i principi diventano procedure. Con i valori, diventano cultura.
+The 5 operating principles (VALUE, STREAM, CLEAN, FLOW, KAIZEN) say how the framework is applied. The 4 cultural values say how to be in the framework: which dispositions the organization must embody so that the principles produce results. Without the values, the principles become procedures. With the values, they become culture.
 
-## 4.1 Lavoro in team
+## 4.1 Teamwork
 
-Nessun assessment, nessuno sprint, nessun miglioramento è un atto individuale. Il DLF è strutturalmente collettivo: l'unità di flusso attraversa più persone, più team, più funzioni. Quindi anche il pensiero che la migliora deve essere collettivo. Il practitioner non sostituisce il team: lo facilita.
+No assessment, no sprint, no improvement is an individual act. The DLF is structurally collective: the flow unit crosses several people, several teams, several functions. Therefore the thinking that improves it must also be collective. The practitioner does not replace the team: the practitioner facilitates it.
 
-Nel digitale enterprise (delle grandi organizzazioni) il rischio è alto, per tre motivi:
+In the digital enterprise (large organizations) the risk is high, for three reasons:
 
-- i tool individuali abilitano il lavoro isolato;
+- individual tools enable isolated work;
 
-- le metriche di produttività individuale incentivano l'ottimizzazione locale;
+- individual productivity metrics encourage local optimization;
 
-- le architetture a microservizi spingono verso team verticali, che ottimizzano il proprio output anziché il valore lungo la catena.
+- microservice architectures push toward vertical teams, which optimize their own output instead of the value along the chain.
 
-Il valore "lavoro in team" combatte questa deriva. Il DLF chiede esplicitamente che l'assessment si conduca in gruppo (Owner + operatori + stakeholder), che lo sprint sia collettivo, che la retrospettiva sia condivisa.
+The value "teamwork" fights this drift. The DLF explicitly asks that the assessment is conducted in a group (Owner + operators + stakeholders), that the sprint is collective, that the retrospective is shared.
 
-## 4.2 Comunicazione
+## 4.2 Communication
 
-La comunicazione strutturata è la linfa del lean. Senza, il flusso si interrompe, le decisioni non viaggiano, le anomalie non emergono, l'apprendimento non si accumula. Ma "comunicazione" non è una categoria unica. Il DLF ne distingue quattro tipi: due sono sempre valore, uno lo è a una condizione, uno è muda.
+Structured communication is vital for lean. Without it, the flow is interrupted, decisions do not travel, anomalies do not emerge, learning does not accumulate. But "communication" is not a single category. The DLF distinguishes four types: two are always value, one is value on one condition, one is muda.
 
-**Tassonomia della comunicazione lean:**
+**Taxonomy of lean communication:**
 
-| **Tipo** | **Cos'è** | **Esempi** | **Categoria** |
+| **Type** | **What it is** | **Examples** | **Category** |
 | --- | --- | --- | --- |
-| **Rituale** | Comunicazione cadenzata, prevedibile, con scopo dichiarato. | Sprint planning, stand-up del lunedì, sprint review, retrospettiva. | **Valore** |
-| **Strutturata** | Comunicazione formalizzata e tracciata, spesso asincrona. | Decision Record (Legge Zero), Value Stream Map, Report DLI, Sprint Card. | **Valore** |
-| **Di servizio** | Risposta a un bisogno reale del cliente che il processo non ha ancora soddisfatto. | Aiuto operativo, escalation legittima, gestione di una vera eccezione. | **Valore**, solo se non sostituisce la correzione del processo |
-| **Di trazione** | Comunicazione generata da flow basso. Sintomo, non valore. | "A che punto è X?", status update, dashboard di stato ticket, riunioni di review backlog, escalation di sollecito. | **Muda** |
+| **Ritual** | Communication with a regular cadence, predictable, with a declared purpose. | Sprint planning, Monday stand-up, sprint review, retrospective. | **Value** |
+| **Structured** | Formalized and tracked communication, often asynchronous. | Decision Record (Law Zero), Value Stream Map, DLI Report, Sprint Card. | **Value** |
+| **Service** | Answer to a real need of the customer that the process has not yet satisfied. | Operational help, legitimate escalation, management of a true exception. | **Value**, only if it does not replace the correction of the process |
+| **Chase** | Communication generated by low flow. A symptom, not value. | "What is the status of X?", status updates, ticket status dashboards, backlog review meetings, chasing escalations. | **Muda** |
 
-Distinguere è cruciale. Esempi di investimento in comunicazione di trazione: più riunioni di stato, dashboard più dettagliate, escalation più rapide, customer support più ampio per gestire i solleciti. Investire qui significa investire in muda, anche se sembra "servizio al cliente". La leva è ridurre il throughput time, non aumentare la comunicazione che lo nasconde.
+The distinction is crucial. Examples of investment in chase communication: more status meetings, more detailed dashboards, faster escalations, larger customer support to manage reminders. To invest here means to invest in muda, even if it looks like "customer service". The lever is to reduce the throughput time, not to increase the communication that hides it.
 
-La comunicazione di servizio merita una nota: è valore solo se non sostituisce la correzione del processo. Un service desk che risponde rapidamente ai solleciti su ticket aperti da settimane sta facendo comunicazione di trazione, non di servizio. Il test è la domanda: "se il processo chiudesse in metà del tempo, questa comunicazione esisterebbe ancora?". **Se no, è di trazione.**
+Service communication needs a note: it is value only if it does not replace the correction of the process. A service desk that answers quickly to reminders on tickets that have been open for weeks is doing chase communication, not service communication. The test is the question: "if the process closed in half the time, would this communication still exist?". **If not, it is chase communication.**
 
-## 4.3 Sobrietà di risorse ed eliminazione dello spreco
+## 4.3 Frugality and waste elimination
 
-Questo è il valore più importante da riformulare correttamente. Nel Toyota Way classico si parla di "uso efficiente delle risorse". Questa formulazione, presa alla lettera, crea il paradosso dell'efficienza: se spingi ogni risorsa al 100% di utilizzo, il flow collassa e la variabilità si amplifica.
+This is the most important value to reformulate correctly. The classic Toyota Way speaks of "efficient use of resources". This formulation, taken literally, creates the efficiency paradox: if you push every resource to 100% utilization, the flow collapses and variation is amplified.
 
-Per il DLF il valore va riformulato in modo non ambiguo:
+For the DLF, the value must be reformulated in an unambiguous way:
 
-***Sobrietà di risorse + eliminazione dello spreco.***
+***Frugality + waste elimination.***
 
-**Sobrietà di risorse** significa: non disperdere energia, attenzione, capitale e persone su iniziative parallele, tool ridondanti, processi che non servono il valore. Significa anche tenere buffer (riserve) di capacità per assorbire la variabilità. La sobrietà non è saturazione massima.
+**Frugality** means: do not disperse energy, attention, capital and people on parallel initiatives, redundant tools, processes that do not serve value. It also means to keep capacity buffers (reserves) to absorb variation. Frugality is not maximum saturation.
 
-**Eliminazione dello spreco** significa: aggredire in modo sistematico i 9 muda (Sezione 10.3), con la lente dei bisogni indiretti come amplificatore (Sezione 8).
+**Waste elimination** means: attack the 9 muda in a systematic way (Section 10.3), with the lens of indirect needs as an amplifier (Section 8).
 
-La distinzione è netta: la saturazione delle risorse al 100% non è efficienza, è dispersione di flow. Un team al 100% di utilizzo non ha la capacità di assorbire un picco, e quindi genera coda. La coda è muda. Quindi spingere l'utilizzo al 100% genera muda. È un valore controintuitivo. Il framework lo dichiara apertamente perché è il punto su cui il lean occidentale spesso fallisce.
+The distinction is clear: the saturation of resources at 100% is not efficiency, it is dispersion of flow. A team at 100% utilization does not have the capacity to absorb a peak, and therefore generates a queue. The queue is muda. Therefore, to push utilization to 100% generates muda. It is a counterintuitive value. The framework declares it openly because it is the point on which Western lean often fails.
 
-## 4.4 Miglioramento continuo
+## 4.4 Continuous improvement
 
-Il miglioramento non è un progetto. È un'abitudine, una cadenza, una disposizione mentale. Non si esaurisce con il primo Sprint Kaizen né con il primo Report DLI. Il DLF struttura il miglioramento continuo con sprint da 2 settimane, retrospettive e ri-assessment del DLI sprint su sprint (Step 6 dell'assessment). Ma l'abitudine viene prima della cadenza: senza la disposizione, la cadenza è teatro.
+Improvement is not a project. It is a habit, a cadence, a mental disposition. It does not end with the first Sprint Kaizen or with the first DLI Report. The DLF structures continuous improvement with 2-week sprints, retrospectives and re-assessment of the DLI sprint after sprint (Step 6 of the assessment). But the habit comes before the cadence: without the disposition, the cadence is theater.
 
-Concretamente, questo valore richiede che:
+In concrete terms, this value requires that:
 
-- la retrospettiva produca cambiamenti, non solo elenchi;
+- the retrospective produces changes, not only lists;
 
-- il Report DLI venga aggiornato e confrontato con la baseline;
+- the DLI Report is updated and compared with the baseline;
 
-- il movimento sulla Matrice di Efficienza venga tracciato sprint su sprint;
+- the movement on the Efficiency Matrix is tracked sprint after sprint;
 
-- i superpoteri del practitioner (Sezione 13) includano il coraggio di sottrarre: togliere ciò che non funziona, anche se è stato faticoso costruirlo.
+- the superpowers of the practitioner (Section 13) include the courage to subtract: to remove what does not work, even if it was hard to build.
 
-## 4.5 Come la metodologia attua i 4 valori
+## 4.5 How the methodology implements the 4 values
 
-Il framework può dichiarare valori, ma se la metodologia non li attua, restano slogan. Questa tabella collega ogni valore alle parti del framework che lo realizzano. È il test di coerenza interna del DLF.
+The framework can declare values, but if the methodology does not implement them, they remain slogans. This table links every value to the parts of the framework that realize it. It is the internal coherence test of the DLF.
 
-| **Valore** | **Come la metodologia lo attua** | **Dove vive nel framework** |
+| **Value** | **How the methodology implements it** | **Where it lives in the framework** |
 | --- | --- | --- |
-| **Lavoro in team** | Rituali Sprint Kaizen (planning, stand-up, review, retrospettiva) collettivi per costruzione. Assessment DLI condotto in gruppo (Owner + 2-3 operatori + 1 stakeholder, mai dal solo practitioner). VSM costruito in sessione condivisa. La catena cliente-fornitore interno (Pillar 2) richiede che ogni step dichiari al team adiacente cosa sta consegnando: comunicazione collettiva, non individuale. | Sez 6 (Pillar 2), Sez 10.5 (KAIZEN), Guida Operativa Sez 4 (Sprint), Sez 2 (Assessment con CON CHI definito) |
-| **Comunicazione** | Stand-up del lunedì come comunicazione settimanale strutturata. Decision Record (Legge Zero) come comunicazione delle scelte. VSM come comunicazione visiva del processo. La distinzione bisogni diretti/indiretti dichiara apertamente quale comunicazione è valore e quale è muda. La mini-tassonomia (4.2) inquadra i quattro tipi. | Sez 4.2 (tassonomia), Sez 8 (Pillar 4 bisogni), Sez 6 (Pillar 2 catena), Sez 10.5 (KAIZEN) |
-| **Sobrietà di risorse + eliminazione dello spreco** | Principio CLEAN ed eliminazione dei 9 muda. La Legge Zero impedisce di accumulare tool. La matrice impatto/complessità dà priorità agli investimenti. Il cap sul WIP (Pillar 3 - Legge di Little) impedisce di disperdere energia su iniziative parallele. La Matrice di Efficienza spiega perché spingere ogni risorsa al 100% è dispersione, non efficienza. | Sez 7 (Pillar 3 + Matrice), Sez 10.3 (CLEAN), Sez 5 (Legge Zero) |
-| **Miglioramento continuo** | Principio KAIZEN. Sprint da 2 settimane con review + retrospettiva. Step 6 dell'assessment (ri-assessment). DLI pre/post per tracciare il progresso. Le metriche di fisica del flusso monitorate sprint su sprint. Movimento sulla Matrice di Efficienza tracciato nel tempo. | Sez 10.5 (KAIZEN), Sez 11 (DLI + Matrice), Guida Operativa Sez 4 |
+| **Teamwork** | Sprint Kaizen rituals (planning, stand-up, review, retrospective), collective by design. DLI Assessment conducted in a group (Owner + 2-3 operators + 1 stakeholder, never by the practitioner alone). VSM built in a shared session. The internal customer-supplier chain (Pillar 2) requires every step to declare to the adjacent team what it is delivering: collective communication, not individual. | Sec. 6 (Pillar 2), Sec. 10.5 (KAIZEN), Operating Guide Sec. 4 (Sprint), Sec. 2 (Assessment with WITH WHOM defined) |
+| **Communication** | Monday stand-up as structured weekly communication. Decision Record (Law Zero) as communication of choices. VSM as visual communication of the process. The distinction between direct/indirect needs openly declares which communication is value and which is muda. The mini-taxonomy (4.2) frames the four types. | Sec. 4.2 (taxonomy), Sec. 8 (Pillar 4 needs), Sec. 6 (Pillar 2 chain), Sec. 10.5 (KAIZEN) |
+| **Frugality + waste elimination** | CLEAN principle and elimination of the 9 muda. Law Zero prevents the accumulation of tools. The impact/complexity matrix gives priority to investments. The cap on WIP (Pillar 3 - Little's Law) prevents the dispersion of energy on parallel initiatives. The Efficiency Matrix explains why to push every resource to 100% is dispersion, not efficiency. | Sec. 7 (Pillar 3 + Matrix), Sec. 10.3 (CLEAN), Sec. 5 (Law Zero) |
+| **Continuous improvement** | KAIZEN principle. 2-week sprints with review + retrospective. Step 6 of the assessment (re-assessment). DLI pre/post to track progress. Flow physics metrics monitored sprint after sprint. Movement on the Efficiency Matrix tracked over time. | Sec. 10.5 (KAIZEN), Sec. 11 (DLI + Matrix), Operating Guide Sec. 4 |
 
-*Se applicando il DLF non vedi questi quattro valori emergere nella tua organizzazione, fermati: stai applicando gli strumenti senza il sistema. Il framework senza i valori è teatro lean, la peggiore forma di muda.*
+*If, while you apply the DLF, you do not see these four values emerge in your organization, stop: you are applying the tools without the system. The framework without the values is lean theater, the worst form of muda.*
 
-# 5. Pillar 1 — Legge Zero
+# 5. Pillar 1 — Law Zero
 
-**Il Processo prima della Tecnologia**
+**Process before Technology**
 
-***Non partire mai dalla tecnologia per plasmare il processo. Parti dal processo per scegliere la tecnologia.***
+***Never start from technology to shape the process. Start from the process to choose the technology.***
 
-Questa è la legge fondamentale del Digital Lean Framework. Viene prima di tutto il resto perché, se violata, rende inutile qualsiasi altro principio. È il peccato originale della trasformazione digitale: comprare il tool e poi adattargli il processo. Scegliere la piattaforma e poi costringere le persone a lavorare come il software ha deciso.
+This is the fundamental law of the Digital Lean Framework. It comes before everything else because, if it is violated, it makes any other principle useless. It is the original sin of digital transformation: to buy the tool and then adapt the process to it. To choose the platform and then force people to work as the software has decided.
 
-**La Legge Zero non ha eccezioni.** Se un'urgenza obbliga a partire in deroga, il processo non semplificato o adattato allo strumento è un debito. È il primo debito da sanare, con un responsabile e una data.
+**Law Zero has no exceptions.** If an urgent need forces you to start with a waiver, the process that is not simplified, or that is adapted to the tool, is a debt. It is the first debt to repay, with a person responsible and a date.
 
-Il peccato originale ha due facce: partire dalla tecnologia per plasmare il processo, e trasformare digitalmente un processo senza prima ripensarlo. Sistemi nuovi, logiche vecchie. Interfacce moderne che nascondono flussi obsoleti. La complessità è la stessa di prima: cambia solo l'aspetto.
+The original sin has two faces: to start from technology to shape the process, and to transform a process digitally without rethinking it first. New systems, old logic. Modern interfaces that hide obsolete flows. The complexity is the same as before: only the appearance changes.
 
-## 5.1 Legge Zero come workflow operativo
+## 5.1 Law Zero as an operational workflow
 
-La Legge Zero si applica come un workflow decisionale con tre percorsi:
+Law Zero is applied as a decision workflow with three paths:
 
-**Percorso A - Processo non ancora digitalizzato**
+**Path A - Process not yet digitized**
 
-- **COMPRENDI** il problema reale e il processo esistente. Parla con chi lo vive ogni giorno.
+- **UNDERSTAND** the real problem and the existing process. Talk with the people who live it every day.
 
-- **OTTIMIZZA** il processo a prescindere dalla tecnologia. Elimina gli sprechi, semplifica i passaggi, riduci gli handoff.
+- **OPTIMIZE** the process independently of the technology. Eliminate waste, simplify the steps, reduce handoffs.
 
-- **SCEGLI** la tecnologia che serve il processo ottimizzato. Non il contrario.
+- **CHOOSE** the technology that serves the optimized process. Not the opposite.
 
-- **ADATTA** la tecnologia al processo, mai il processo alla tecnologia.
+- **ADAPT** the technology to the process, never the process to the technology.
 
-**Percorso B - Processo già digitalizzato (Remediation)**
+**Path B - Process already digitized (Remediation)**
 
-- **MAPPA** lo stato attuale del processo digitalizzato. Descrivi come funziona davvero, non come dovrebbe funzionare sulla carta.
+- **MAP** the current state of the digitized process. Describe how it really works, not how it should work on paper.
 
-- **IDENTIFICA** il muda generato dalla digitalizzazione stessa: workaround (soluzioni di ripiego), duplicazioni, complessità aggiunta, funzionalità mai usate, processi adattati al software.
+- **IDENTIFY** the muda generated by the digitization itself: workarounds, duplications, added complexity, features never used, processes adapted to the software.
 
-- **SEMPLIFICA** il processo DENTRO il sistema esistente. Non buttare via tutto: riporta ordine in ciò che hai costruito.
+- **SIMPLIFY** the process INSIDE the existing system. Do not throw everything away: put what you built back in order.
 
-- **DECIDI** cosa tenere, cosa eliminare, cosa riprogettare. Basati su dati, non su opinioni.
+- **DECIDE** what to keep, what to eliminate, what to redesign. Use data, not opinions.
 
-**Percorso C - Processi umani e organizzativi (Leadership, People, Cultura)**
+**Path C - Human and organizational processes (Leadership, People, Culture)**
 
-La Legge Zero si applica anche ai processi non digitali. Qui la "tecnologia" da non anteporre al processo può essere un framework organizzativo, una metodologia di formazione, un modello di leadership, un tool di assessment.
+Law Zero also applies to non-digital processes. Here, the "technology" that you must not put before the process can be an organizational framework, a training methodology, a leadership model, an assessment tool.
 
-- **COMPRENDI** il bisogno organizzativo reale. Non partire dalla piattaforma di e-learning, dal modello di competenze preconfezionato o dall'assessment standardizzato.
+- **UNDERSTAND** the real organizational need. Do not start from the e-learning platform, the prepackaged competence model or the standardized assessment.
 
-- **OSSERVA** come funziona il processo umano oggi: come si prendono le decisioni, come si sviluppano le competenze, come circola l'informazione tra le persone.
+- **OBSERVE** how the human process works today: how decisions are made, how competences are developed, how information circulates between people.
 
-- **PROGETTA** l'intervento a partire dal processo umano, non dallo strumento. La formazione serve il processo, non il contrario.
+- **DESIGN** the intervention from the human process, not from the tool. Training serves the process, not the opposite.
 
-- **SCEGLI** lo strumento (se serve) solo dopo aver definito il processo. A volte lo strumento migliore è una conversazione strutturata, non una piattaforma.
+- **CHOOSE** the tool (if necessary) only after you define the process. Sometimes the best tool is a structured conversation, not a platform.
 
-# 6. Pillar 2 — La Catena Cliente-Fornitore Interno
+# 6. Pillar 2 — The Internal Customer-Supplier Chain
 
-*La Legge Zero dice DA DOVE partire (dal processo, non dalla tecnologia). La catena cliente-fornitore interno dice COME è fatto il processo e perché ogni sotto-fase non è un'isola ma un anello di valore.*
+*Law Zero says WHERE to start (from the process, not from the technology). The internal customer-supplier chain says HOW the process is made and why every sub-phase is not an island but a link of value.*
 
-## 6.1 Il concetto
+## 6.1 The concept
 
-Ogni processo è una catena di sotto-fasi. La sotto-fase B è cliente della sotto-fase A: riceve da A un output da lavorare. È anche fornitore della sotto-fase C: consegna a C un output da lavorare. All'estremo della catena c'è il cliente finale, che porta l'esigenza, l'unità di flusso. Quell'esigenza si propaga all'indietro lungo la catena. Ogni step interno serve l'esigenza del proprio cliente interno, e tutti insieme servono l'esigenza del cliente finale.
+Every process is a chain of sub-phases. Sub-phase B is the customer of sub-phase A: it receives from A an output to work on. It is also the supplier of sub-phase C: it delivers to C an output to work on. At the end of the chain there is the final customer, who brings the need, the flow unit. That need propagates backward along the chain. Every internal step serves the need of its own internal customer, and all together they serve the need of the final customer.
 
-Il principio è antico nel lean: è il "next operation as customer" (la fase successiva è il cliente) del Toyota Production System. Nel digitale, però, è raramente codificato. Ogni team tende a misurarsi sui propri output (sprint velocity, tickets closed, lines of code, projects delivered) anziché sul valore consegnato al team a valle. Il risultato sono ottimizzazioni locali che peggiorano il flusso complessivo. Ogni team ottimizza la propria produzione senza chiedersi cosa riceve la fase successiva.
+The principle is old in lean: it is the "next operation as customer" of the Toyota Production System. In the digital context, however, it is rarely codified. Every team tends to measure itself on its own outputs (sprint velocity, tickets closed, lines of code, projects delivered) instead of on the value delivered to the team downstream. The result is local optimizations that make the overall flow worse. Every team optimizes its own production and does not ask what the next phase receives.
 
-## 6.2 Perché è un pillar, non uno strumento
+## 6.2 Why it is a pillar, not a tool
 
-Il Value Stream Mapping (Principio STREAM, Sezione 10.2) è uno strumento: descrive cosa succede nel processo. La catena cliente-fornitore interno è un pillar: dichiara come va letto il processo, prima ancora di mapparlo. Senza questo pillar, il VSM è descrizione: dice dove va il tempo. Con questo pillar, il VSM diventa norma: ogni step si misura sul valore consegnato al proprio cliente interno, non sull'utilizzo della propria risorsa.
+Value Stream Mapping (STREAM Principle, Section 10.2) is a tool: it describes what happens in the process. The internal customer-supplier chain is a pillar: it declares how the process must be read, even before you map it. Without this pillar, the VSM is a description: it says where the time goes. With this pillar, the VSM becomes a norm: every step is measured on the value delivered to its own internal customer, not on the utilization of its own resource.
 
-È anche il collante strutturale tra la Legge Zero e le Tre Leggi del Flusso. La Legge Zero dice "parti dal processo". La catena dice "come è fatto il processo che stai analizzando". Le Tre Leggi spiegano come quel processo si comporta fisicamente. Senza la catena, manca il pezzo strutturale tra il "da dove" e il "come si comporta".
+It is also the structural link between Law Zero and the Three Laws of Flow. Law Zero says "start from the process". The chain says "how the process that you are analyzing is made". The Three Laws explain how that process behaves physically. Without the chain, the structural piece between the "where from" and the "how it behaves" is missing.
 
-## 6.3 Il test diagnostico: tre domande per ogni sotto-fase
+## 6.3 The diagnostic test: three questions for every sub-phase
 
-Per ogni sotto-fase del processo, il practitioner deve poter rispondere a tre domande. Se non sa rispondere, la sotto-fase non è ancora compresa.
+For every sub-phase of the process, the practitioner must be able to answer three questions. If the practitioner cannot answer, the sub-phase is not yet understood.
 
-- **Chi è il mio cliente interno?** Lo step immediatamente a valle: nome, ruolo, team, cosa riceve da me. Risposta vaga ("poi va in operations") = pillar non applicato.
+- **Who is my internal customer?** The step immediately downstream: name, role, team, what it receives from me. Vague answer ("then it goes to operations") = pillar not applied.
 
-- **Cosa gli sto consegnando?** L'output concreto: non un'astrazione, ma il dato/documento/decisione/sistema effettivo. Quel "cosa" serve davvero il bisogno del cliente finale, o è una convenzione interna sopravvissuta alla sua utilità? Il test: se elimino questo output, il cliente finale se ne accorge?
+- **What am I delivering to them?** The concrete output: not an abstraction, but the actual data/document/decision/system. Does that "what" really serve the need of the final customer, or is it an internal convention that has outlived its usefulness? The test: if I remove this output, does the final customer notice?
 
-- **Quale bisogno indiretto sto generando nel mio cliente interno?** Osservo se il cliente interno mi chiama per status, fa escalation, duplica il mio lavoro per controllare, chiede modifiche tardive. Se succede, è muda di trazione interno alla catena (vedi Pillar 4 e Sezione 4.2).
+- **Which indirect need am I generating in my internal customer?** I observe if the internal customer calls me for status, escalates, duplicates my work to check it, asks for late changes. If this happens, it is chase muda inside the chain (see Pillar 4 and Section 4.2).
 
-## 6.4 La catena amplifica la lente bisogni diretti/indiretti
+## 6.4 The chain amplifies the direct/indirect needs lens
 
-Il Pillar 4 (Sezione 8) introduce la lente Modig & Åhlström: i bisogni indiretti sono sintomo di flow basso e generano lavoro di trazione. Applicata alla catena interna, questa lente mostra di più: ogni step può generare bisogni indiretti nel proprio cliente interno, non solo nel cliente finale.
+Pillar 4 (Section 8) introduces the Modig & Åhlström lens: indirect needs are a symptom of low flow and generate chase work. Applied to the internal chain, this lens shows more: every step can generate indirect needs in its own internal customer, not only in the final customer.
 
-Un esempio concreto. Un team di sviluppo consegna codice scadente al team QA (Quality Assurance, il controllo qualità). Nel QA nascono bisogni indiretti: richieste di chiarimento ("cosa volevi fare qui?"), riconsegne ("questo non funziona, sistemalo"), "a che punto sei con la correzione?". Questi bisogni consumano il tempo che il QA avrebbe dovuto dedicare a testare seriamente. Il QA, intasato, consegna a sua volta un lavoro scadente al team operations. Operations, a sua volta, genera bisogni indiretti verso il cliente finale ("il deploy è in ritardo, vi terremo aggiornati"). E così via.
+A concrete example. A development team delivers poor code to the QA (Quality Assurance) team. Indirect needs arise in QA: requests for clarification ("what did you want to do here?"), returns ("this does not work, fix it"), "where are you with the correction?". These needs consume the time that QA should have dedicated to serious testing. QA, overloaded, in turn delivers poor work to the operations team. Operations, in turn, generates indirect needs toward the final customer ("the deploy is late, we will keep you updated"). And so on.
 
-***Il muda di trazione non è solo all'estremo della catena: si annida in ogni anello. La catena cliente-fornitore interno è il microscopio della lente Modig & Åhlström.***
+***Chase muda is not only at the end of the chain: it hides in every link. The internal customer-supplier chain is the microscope of the Modig & Åhlström lens.***
 
-Operativamente, questo significa che il muda generato lungo la catena è spesso più grande di quello visibile al cliente finale. Il cliente finale vede solo l'ultima delle riconsegne e dei ritardi. Ogni anello a monte ha visto anche i propri. Aggredire la catena interna è quindi spesso più efficace che aggredire l'interfaccia con il cliente finale. Si risolve a monte ciò che a valle si limita a manifestarsi.
+Operationally, this means that the muda generated along the chain is often larger than the muda visible to the final customer. The final customer sees only the last of the returns and delays. Every link upstream has also seen its own. To attack the internal chain is therefore often more effective than to attack the interface with the final customer. You solve upstream what only becomes visible downstream.
 
-## 6.5 Livelli di astrazione del processo
+## 6.5 Abstraction levels of the process
 
-Un processo può essere descritto a vari livelli di astrazione. Un'organizzazione può essere vista come un insieme di pochi processi principali. Ogni processo principale contiene vari sotto-processi, che a loro volta contengono attività. "Quanti processi ha l'azienda" non ha una risposta univoca: dipende dal livello di astrazione scelto. Lo stesso vale per i confini del sistema (vedi Step 0A nella Guida Operativa). Se cambi i confini, cambiano il throughput time misurato e il livello dei bisogni indiretti rilevati.
+A process can be described at different abstraction levels. An organization can be seen as a set of a few main processes. Every main process contains various sub-processes, which in turn contain activities. "How many processes does the company have" does not have a single answer: it depends on the abstraction level chosen. The same is true for the system boundaries (see Step 0A in the Operating Guide). If you change the boundaries, the measured throughput time and the level of indirect needs detected change.
 
-Implicazione operativa per la catena interna: la stessa catena cliente-fornitore può essere letta a livelli diversi.
+Operational implication for the internal chain: the same customer-supplier chain can be read at different levels.
 
-- **Livello macro:** il processo "incident response" come catena di team (Help Desk → L2, il supporto di secondo livello → Engineering → Communication).
+- **Macro level:** the "incident response" process as a chain of teams (Help Desk → L2, the second-level support → Engineering → Communication).
 
-- **Livello medio:** dentro il team L2, la catena di ruoli (analista junior → senior → team lead).
+- **Meso level:** inside the L2 team, the chain of roles (junior analyst → senior → team lead).
 
-- **Livello micro:** dentro l'attività dell'analista L2, la catena di passi (triage → analisi log → ipotesi → test → escalation).
+- **Micro level:** inside the activity of the L2 analyst, the chain of steps (triage → log analysis → hypothesis → test → escalation).
 
-Ogni livello produce una catena cliente-fornitore valida. La scelta del livello dipende dal problema che si vuole vedere. Per un assessment DLI iniziale, di norma si parte dal livello macro. Se emerge un bottleneck specifico, si passa al livello medio o micro proprio dentro quel bottleneck.
+Every level produces a valid customer-supplier chain. The choice of the level depends on the problem that you want to see. For an initial DLI assessment, you normally start from the macro level. If a specific bottleneck emerges, you move to the meso or micro level exactly inside that bottleneck.
 
-*Cambiare livello di astrazione non è ingrandire meccanicamente: è scegliere una nuova lente che fa vedere cose diverse. La scelta del livello è parte della definizione dei confini del sistema. Dichiarala esplicitamente nell'assessment (vedi Step 0A).*
+*To change the abstraction level is not to enlarge mechanically: it is to choose a new lens that shows different things. The choice of the level is part of the definition of the system boundaries. Declare it explicitly in the assessment (see Step 0A).*
 
-## 6.6 Come si opera nel processo
+## 6.6 How to operate in the process
 
-Nella pratica, il pillar si applica nello Step 0D dell'Assessment DLI (Guida Operativa Sezione 2.1.4). Prima si identificano l'unità di flusso (0A), l'orientamento sulla Matrice di Efficienza (0B) e i bisogni diretti/indiretti del cliente finale (0C). Poi si scompone il processo nelle sotto-fasi. Per ogni sotto-fase si compila una matrice (cliente interno / output consegnato / bisogno indiretto generato). Questa matrice è un prerequisito del VSM (Step 2).
+In practice, the pillar is applied in Step 0D of the DLI Assessment (Operating Guide Section 2.1.4). First, you identify the flow unit (0A), the orientation on the Efficiency Matrix (0B) and the direct/indirect needs of the final customer (0C). Then you break the process into sub-phases. For every sub-phase, you fill in a matrix (internal customer / output delivered / indirect need generated). This matrix is a prerequisite of the VSM (Step 2).
 
-Template della matrice catena interna:
+Template of the internal chain matrix:
 
-| **Sotto-fase** | **Cliente interno (chi sta a valle)** | **Output consegnato** | **Bisogno indiretto generato** |
+| **Sub-phase** | **Internal customer (who is downstream)** | **Output delivered** | **Indirect need generated** |
 | --- | --- | --- | --- |
-| Es: Triage Incident | Analista L2 | Ticket con classificazione severity (gravità) + log iniziali | Richieste di riclassificazione se la severity è imprecisa |
-| Es: Code Review | Team QA | Codice integrato con checklist review | Riconsegne se la review è formale ma non sostanziale |
+| E.g.: Incident Triage | L2 Analyst | Ticket with severity classification + initial logs | Requests for reclassification if the severity is imprecise |
+| E.g.: Code Review | QA Team | Integrated code with review checklist | Returns if the review is formal but not substantial |
 | [...] | [...] | [...] | [...] |
 
-# 7. Pillar 3 — Le Tre Leggi del Flusso + La Matrice di Efficienza
+# 7. Pillar 3 — The Three Laws of Flow + The Efficiency Matrix
 
-*La Legge Zero ti dice DA DOVE partire. La catena cliente-fornitore (Pillar 2) ti dice COME è fatto il processo. Le Tre Leggi del Flusso ti dicono COSA governa il processo una volta che ci sei dentro, qualunque tecnologia ci metti sopra. La Matrice di Efficienza ti mostra DOVE il processo si posiziona strategicamente come risultato di queste leggi.*
+*Law Zero tells you WHERE to start. The customer-supplier chain (Pillar 2) tells you HOW the process is made. The Three Laws of Flow tell you WHAT governs the process once you are inside it, whatever technology you put on top. The Efficiency Matrix shows you WHERE the process is positioned strategically as a result of these laws.*
 
-Sono leggi nate nel manufacturing e nella teoria delle code, studiate da decenni. Nei processi digitali e umani agiscono in modo identico, ma non sono ancora codificate per quel contesto. Spiegano il paradosso dell'efficienza descritto da Niklas Modig e Pär Åhlström in This is Lean. Spingere ogni risorsa al 100% di utilizzo non rende il processo più veloce: lo rende più lento. È controintuitivo, ma è fisica.
+These laws come from manufacturing and from queueing theory, and have been studied for decades. In digital and human processes they act in the same way, but they are not yet codified for that context. They explain the efficiency paradox described by Niklas Modig and Pär Åhlström in This is Lean. If you push every resource to 100% utilization, the process does not become faster: it becomes slower. It is counterintuitive, but it is physics.
 
-Capirle è la differenza tra "fare lean" e "fare lean che funziona".
+To understand them is the difference between "doing lean" and "doing lean that works".
 
-## 7.1 La Legge di Little: WIP e tempo di attraversamento
+## 7.1 Little's Law: WIP and throughput time
 
 **Throughput Time = Work In Progress × Cycle Time**
 
-In parole: il throughput time è il tempo che un'unità di flusso impiega ad attraversare un processo. Dipende da due fattori: il numero di unità in lavorazione contemporaneamente (WIP) e l'intervallo medio tra due unità completate (Cycle Time).
+In words: throughput time is the time that a flow unit takes to go through a process. It depends on two factors: the number of units in progress at the same time (WIP) and the average interval between two completed units (Cycle Time).
 
-**Attenzione.** Il Cycle Time non è il tempo di lavorazione di una singola unità. I due valori coincidono solo se il processo lavora un'unità alla volta, senza pause. Esempio: quattro persone lavorano in parallelo e ogni ticket richiede 2 ore. Il team completa un ticket ogni 30 minuti, quindi il Cycle Time è 0,5 ore. Con 20 ticket in corso, il throughput time è 20 × 0,5 = 10 ore.
+**Caution.** Cycle Time is not the processing time of a single unit. The two values are the same only if the process works on one unit at a time, without pauses. Example: four people work in parallel and each ticket requires 2 hours. The team completes one ticket every 30 minutes, so the Cycle Time is 0.5 hours. With 20 tickets in progress, the throughput time is 20 × 0.5 = 10 hours.
 
-**Analogia: la tangenziale.** Se ci sono 10 auto, ognuna scorre veloce. Se ce ne sono 200, ognuna avanza piano. La capacità della strada non cambia. Il tempo di passaggio della singola auto, invece, cresce con il numero di auto presenti.
+**Analogy: the ring road.** If there are 10 cars, each one moves fast. If there are 200, each one moves slowly. The capacity of the road does not change. The travel time of the single car, instead, increases with the number of cars present.
 
-**Implicazione operativa.** Se vuoi accorciare il throughput time di un processo, hai due leve:
+**Operational implication.** If you want to shorten the throughput time of a process, you have two levers:
 
-- **ridurre il Cycle Time, cioè completare le unità più spesso (difficile, richiede ingegneria del processo)**
+- **reduce the Cycle Time, that is, complete units more often (difficult, requires process engineering)**
 
-- **ridurre il WIP (più rapido, richiede disciplina)**
+- **reduce the WIP (faster, requires discipline)**
 
-Vale nel manufacturing pull, nelle metodologie Kanban e nelle pratiche di sviluppo software con WIP limit: è sempre la seconda leva a produrre risultati per prima.
+This is true in pull manufacturing, in Kanban methods and in software development practices with WIP limits: it is always the second lever that produces results first.
 
-**Dove si vede nel digitale.** Backlog (liste del lavoro da fare) gonfi. Sviluppatori con 7 task in parallelo. Team che gestiscono 30 incident aperti contemporaneamente. Programmi con 12 progetti "in corso" e 0 finiti. Sono tutti casi di WIP fuori controllo, che gonfia il throughput time di tutto il portafoglio.
+**Where you see it in digital work.** Swollen backlogs (lists of work to do). Developers with 7 tasks in parallel. Teams that manage 30 open incidents at the same time. Programs with 12 projects "in progress" and 0 finished. These are all cases of WIP out of control, which increases the throughput time of the whole portfolio.
 
-**Come si misura.** Per ogni step del value stream (il flusso di valore):
+**How to measure it.** For each step of the value stream (the flow of value):
 
-- conta le unità in attesa o in lavorazione in un momento dato (WIP);
+- count the units that wait or are in progress at a given moment (WIP);
 
-- calcola l'intervallo medio tra due unità completate (Cycle Time): dividi le ore lavorate per le unità completate, per esempio 8 ore / 16 ticket = 0,5 ore;
+- calculate the average interval between two completed units (Cycle Time): divide the hours worked by the units completed, for example 8 hours / 16 tickets = 0.5 hours;
 
-- moltiplica i due valori.
+- multiply the two values.
 
-Il risultato è il throughput time medio atteso, in ore lavorate. Vale se il WIP e il ritmo di completamento sono stabili nel periodo misurato. Una singola unità può impiegare molto di più: la differenza dipende da variabilità e bottleneck (vedi 7.2 e 7.3).
+The result is the expected average throughput time, in hours worked. It is valid if the WIP and the completion rate are stable in the period measured. A single unit can take much longer: the difference depends on variation and bottleneck (see 7.2 and 7.3).
 
-**Il limite della media.** Il Cycle Time descrive il gruppo, non il modo di lavorare dei singoli. Esempio: due gruppi di quattro persone chiudono 16 ticket simili in 8 ore. Il Cycle Time è 0,5 ore per entrambi. Nel primo gruppo ognuno chiude 4 ticket. Nel secondo le persone ne chiudono 7, 5, 3 e 1. Il secondo gruppo sembra efficiente, ma qualcuno compensa gli altri: può esserci talento sprecato (Unused Talent, #8). Prima di usare il dato del gruppo, controlla che il metodo di lavoro sia omogeneo (warning Metodo, Assessment DLI, Step 2).
+**The limit of the average.** Cycle Time describes the group, not how each person works. Example: two groups of four people close 16 similar tickets in 8 hours. The Cycle Time is 0.5 hours for both. In the first group each person closes 4 tickets. In the second group the people close 7, 5, 3 and 1. The second group seems efficient, but someone compensates for the others: there can be wasted talent (Unused Talent, #8). Before you use the group data, check that the work method is uniform (Method warning, DLI Assessment, Step 2).
 
-## 7.2 La Legge dei Colli di Bottiglia: Il throughput è governato dal sub-processo più lento
+## 7.2 The Law of Bottlenecks: Throughput is governed by the slowest sub-process
 
-Il tasso di completamento di un processo end-to-end coincide con il tasso di completamento del suo sotto-processo più lento. Non si può andare più veloci del bottleneck.
+The completion rate of an end-to-end process is the same as the completion rate of its slowest sub-process. You cannot go faster than the bottleneck.
 
-Ogni processo composto da step in sequenza ha uno step che è il bottleneck: quello con la capacità minore. Tutto il resto del sistema è governato da lui.
+Every process made of steps in sequence has one step that is the bottleneck: the step with the lowest capacity. It governs all the rest of the system.
 
-**Due segnali distintivi del bottleneck.**
+**Two distinctive signals of the bottleneck.**
 
-- **Si formano code** (accumulo di unità di flusso) PRIMA del bottleneck.
+- **Queues form** (accumulation of flow units) BEFORE the bottleneck.
 
-- **Si formano tempi morti** (sotto-processi che aspettano) DOPO il bottleneck.
+- **Idle time forms** (sub-processes that wait) AFTER the bottleneck.
 
-Questi due segnali sono sufficienti a identificare il bottleneck senza calcoli: bastano l'osservazione e la mappatura del value stream.
+These two signals are sufficient to identify the bottleneck without calculations: observation and the map of the value stream are enough.
 
-**Implicazione operativa.** Ottimizzare uno step che NON è il bottleneck non muove il throughput del processo intero. Esempio: accorci del 50% un sotto-processo che produce 1000 unità/ora, ma il bottleneck produce 100 unità/ora. Il sistema fa comunque 100 unità/ora: hai solo aumentato lo spreco di capacità altrove.
+**Operational implication.** If you optimize a step that is NOT the bottleneck, you do not move the throughput of the whole process. Example: you shorten by 50% a sub-process that produces 1000 units/hour, but the bottleneck produces 100 units/hour. The system still does 100 units/hour: you have only increased the waste of capacity elsewhere.
 
-**Implicazione strategica.** Applica al bottleneck il primo intervento di miglioramento su un processo. Un intervento altrove non aumenta il throughput. Può avere altri motivi, per esempio la sicurezza o il carico delle persone: in quel caso scrivili.
+**Strategic implication.** Apply the first improvement intervention on a process to the bottleneck. An intervention elsewhere does not increase the throughput. It can have other reasons, for example security or the workload of people: in that case, write them down.
 
-**Dove si vede nel digitale.** Il deploy "week-end only" (solo nel fine settimana) mentre lo sviluppo è continuo. L'approvazione di security che blocca i rilasci di 10 team. Un solo subject matter expert (esperto della materia) necessario per ogni decisione architetturale. Una persona che fa la code review per tutti. Il responsabile compliance che firma manualmente ogni richiesta.
+**Where you see it in digital work.** The "weekend only" deploy (only on Saturday and Sunday) while development is continuous. The security approval that blocks the releases of 10 teams. Only one subject matter expert (a person with deep knowledge of the topic) necessary for every architectural decision. One person who does the code review for everyone. The compliance manager who signs every request manually.
 
-**Attenzione.** Quando elimini un bottleneck, il bottleneck si sposta su un altro step. Il sistema ha sempre un bottleneck: la domanda è solo dove. Per questo l'eliminazione dei bottleneck è un'attività ciclica, non un intervento singolo.
+**Caution.** When you remove a bottleneck, the bottleneck moves to another step. The system always has a bottleneck: the only question is where. For this reason, the removal of bottlenecks is a cyclic activity, not a single intervention.
 
-## 7.3 La Legge dell'Effetto della Variabilità: La variabilità amplifica il throughput time, e l'amplificazione esplode con l'utilizzo
+## 7.3 The Law of the Effects of Variation: Variation amplifies throughput time, and the amplification explodes with utilization
 
-Più i tempi di arrivo o di lavorazione variano, più cresce il tempo di attesa medio. L'effetto si amplifica man mano che l'utilizzo si avvicina al 100%.
+The more the arrival times or the processing times vary, the more the average waiting time increases. The effect is amplified as utilization gets closer to 100%.
 
-In termini semplici: se gli arrivi e i tempi sono perfettamente regolari, puoi spingere l'utilizzo molto in alto senza creare code. Se sono irregolari, anche utilizzi medi (70-80%) generano code che crescono fuori controllo.
+In simple terms: if arrivals and times are perfectly regular, you can push utilization very high without queues. If they are irregular, even medium utilization (70-80%) generates queues that grow out of control.
 
-**Esempio.** Una persona del customer support riceve esattamente 1 chiamata ogni 10 minuti. Ogni chiamata dura esattamente 8 minuti. L'utilizzo è dell'80% e non si forma mai coda. Ora le chiamate arrivano "in media" 1 ogni 10 minuti, ma a volte 5 nello stesso quarto d'ora. A volte durano 2 minuti e a volte 25. Cinque chiamate da 8 minuti in un quarto d'ora sono 40 minuti di lavoro: si forma una coda. In media la capacità basta. È la variabilità a creare la coda.
+**Example.** A customer support person receives exactly 1 call every 10 minutes. Each call lasts exactly 8 minutes. Utilization is 80% and a queue never forms. Now the calls arrive "on average" 1 every 10 minutes, but sometimes 5 in the same quarter of an hour. Sometimes they last 2 minutes and sometimes 25. Five calls of 8 minutes in a quarter of an hour are 40 minutes of work: a queue forms. On average, the capacity is enough. It is variation that creates the queue.
 
-**Da dove nasce la variabilità.** Nell'esempio il customer support può lavorare bene e avere comunque la coda. Se le chiamate nascono da problemi che l'organizzazione ha generato, diversi tra loro, la causa è a monte. Migliorare il customer support cura solo il sintomo. In questo caso accendi il warning Causa radice (Assessment DLI, Step 2) e cerca la causa dove il problema nasce.
+**Where variation comes from.** In the example, customer support can work well and still have the queue. If the calls come from problems that the organization generated, different from each other, the cause is upstream. An improvement of customer support treats only the symptom. In this case, raise the Root cause warning (DLI Assessment, Step 2) and look for the cause where the problem starts.
 
-**Il paradosso dell'efficienza.** Spingere ogni risorsa al 100% di utilizzo (resource efficiency massima) sembra eliminare lo spreco. Invece amplifica la variabilità e fa esplodere il throughput time.
+**The efficiency paradox.** To push every resource to 100% utilization (maximum resource efficiency) seems to eliminate waste. Instead, it amplifies variation and makes throughput time explode.
 
-**Implicazione operativa.** Per ridurre la variabilità hai tre leve:
+**Operational implication.** To reduce variation you have three levers:
 
-- standardizza il processo (riduce la variabilità intrinseca);
+- standardize the process (reduces intrinsic variation);
 
-- tieni buffer di capacità (assorbono la variabilità residua);
+- keep capacity buffers (they absorb the residual variation);
 
-- riduci le code in ingresso (riduce la sensibilità al picco).
+- reduce the incoming queues (reduces the sensitivity to peaks).
 
-Per ridurre l'utilizzo medio: cap sul WIP, prioritizzazione rigorosa, eliminazione del lavoro che non genera valore.
+To reduce average utilization: cap on WIP, strict prioritization, elimination of work that does not generate value.
 
-## 7.4 Nota sulla misurazione della variabilità
+## 7.4 Note on the measurement of variation
 
-Nel DLF la variabilità è valutata qualitativamente, non quantitativamente. Una misurazione rigorosa richiede dati di distribuzione su arrivi e tempi di processo, fuori dallo scope di un assessment DLI standard. La valutazione qualitativa è sufficiente a identificare la presenza del problema. Le domande sono tre:
+In the DLF, variation is assessed qualitatively, not quantitatively. A rigorous measurement requires distribution data on arrivals and process times, which is outside the scope of a standard DLI assessment. The qualitative assessment is sufficient to identify the presence of the problem. The questions are three:
 
-- "I tempi sono stabili o variano?"
+- "Are the times stable or do they vary?"
 
-- "Gli arrivi sono prevedibili o a picchi?"
+- "Are the arrivals predictable or do they come in peaks?"
 
-- "Il team riesce ad assorbire i picchi senza generare coda?"
+- "Can the team absorb the peaks without generating a queue?"
 
-Per dimensionare il problema serve l'analisi quantitativa, che è un livello di maturità successivo.
+To size the problem you need the quantitative analysis, which is a subsequent maturity level.
 
-![Matrice di Efficienza — Pillar 3: i due assi flow × resource, i quattro quadranti (Deserto, Isole, Oceano, Stato Perfetto).](https://raw.githubusercontent.com/AleWayfarer/digital-lean-framework/main/framework/it/matrice_efficienza.png)
+![Efficiency Matrix — Pillar 3: the two axes flow × resource, the four quadrants (Desert, Islands, Ocean, Perfect State).](https://raw.githubusercontent.com/AleWayfarer/digital-lean-framework/main/framework/en/img/efficiency_matrix_en.png)
 
-*Figura 1 — La Matrice di Efficienza. I due assi indipendenti sono flow efficiency × resource efficiency. I quattro quadranti orientano la lettura strategica del processo. Il Deserto è l'unica posizione mai scelta deliberatamente. Isole e Oceano sono entrambi quadranti legittimi, a seconda della strategia operativa. Lo Stato Perfetto è un asintoto teorico (un limite a cui ci si avvicina senza raggiungerlo), schiacciato dalla variabilità (vedi Figura 2).*
+*Figure 1 — The Efficiency Matrix. The two independent axes are flow efficiency × resource efficiency. The four quadrants guide the strategic reading of the process. The Desert is the only position that is never chosen deliberately. Islands and Ocean are both legitimate quadrants, depending on the operational strategy. The Perfect State is a theoretical asymptote (a limit that you approach but do not reach), pushed down by variation (see Figure 2).*
 
-## 7.5 La Matrice di Efficienza
+## 7.5 The Efficiency Matrix
 
-Le tre leggi spiegano la fisica del processo. La Matrice di Efficienza ne mostra il risultato strategico: dove un processo si posiziona rispetto a due dimensioni indipendenti. Le dimensioni sono flow efficiency (asse verticale) e resource efficiency (asse orizzontale).
+The three laws explain the physics of the process. The Efficiency Matrix shows their strategic result: where a process is positioned on two independent dimensions. The dimensions are flow efficiency (vertical axis) and resource efficiency (horizontal axis).
 
-**7.5.1 I quattro quadranti**
+**7.5.1 The four quadrants**
 
-| **Quadrante** | **Flow** | **Resource** | **Cosa significa** |
+| **Quadrant** | **Flow** | **Resource** | **What it means** |
 | --- | --- | --- | --- |
-| **Deserto** | Basso | Basso | Si lavora male E si consuma risorsa. Nessuno sceglie deliberatamente di stare qui. Chi ci sta, ci sta per inerzia, scarsa governance o cattiva gestione del flow e della risorsa insieme. È l'unico quadrante che il DLF dichiara come "da uscire" universalmente. |
-| **Isole di Efficienza** | Basso | Alto | Le risorse sono sature, il cliente aspetta. È il quadrante delle aziende a basso costo: il cliente accetta esplicitamente il flow basso in cambio del prezzo (low-cost airline, fast food, retail discount, self-service). È una scelta legittima quando il modello di business lo richiede. È un antipattern solo se subìta per inerzia o per misurazione miope dell'utilizzo. |
-| **Oceano di Efficienza** | Alto | Medio/basso | Il valore arriva veloce al cliente; le risorse hanno buffer di capacità per assorbire la variabilità. È il quadrante dei servizi premium, del B2B (servizi tra aziende) time-sensitive, della sanità, dell'IT critico. È il modello lean classico, quello che il capitolo 7 di This is Lean descrive come obiettivo standard. |
-| **Stato Perfetto** | Alto | Alto | Asintoto teorico: alta velocità E alto utilizzo contemporaneamente. Raggiungibile solo con variabilità ≈ 0. |
+| **Desert** | Low | Low | People work badly AND resources are consumed. Nobody chooses deliberately to be here. Those who are here are here because of inertia, poor governance or bad management of flow and resource together. It is the only quadrant that the DLF declares universally as "to leave". |
+| **Islands of Efficiency** | Low | High | The resources are saturated, the customer waits. It is the quadrant of low-cost companies: the customer explicitly accepts low flow in exchange for the price (low-cost airline, fast food, retail discount, self-service). It is a legitimate choice when the business model requires it. It is an anti-pattern only if it is the result of inertia or of a short-sighted measurement of utilization. |
+| **Ocean of Efficiency** | High | Medium/low | Value reaches the customer fast; the resources have capacity buffers to absorb variation. It is the quadrant of premium services, of time-sensitive B2B (services between companies), of healthcare, of critical IT. It is the classic lean model, the one that chapter 7 of This is Lean describes as the standard objective. |
+| **Perfect State** | High | High | Theoretical asymptote: high speed AND high utilization at the same time. Reachable only with variation ≈ 0. |
 
-### 7.5.2 La frontiera dell'efficienza
+### 7.5.2 The efficiency frontier
 
-Tra Isole e Stato Perfetto, e tra Oceano e Stato Perfetto, c'è una frontiera curva che limita quanto in alto a destra si può andare. La variabilità del processo schiaccia questa frontiera verso il basso:
+Between Islands and Perfect State, and between Ocean and Perfect State, there is a curved frontier that limits how far up and to the right you can go. The variation of the process pushes this frontier down:
 
-- Con variabilità bassa (processi standardizzati, domanda regolare), la frontiera è alta e ci si può avvicinare allo Stato Perfetto.
+- With low variation (standardized processes, regular demand), the frontier is high and you can get close to the Perfect State.
 
-- Con variabilità alta (processi non standardizzati, domanda a picchi), la frontiera si abbassa. Gran parte del quadrante in alto a destra è semplicemente irraggiungibile.
+- With high variation (non-standardized processes, demand in peaks), the frontier goes down. A large part of the top right quadrant is simply unreachable.
 
-Questa è la stessa Legge dell'Effetto della Variabilità (7.3) vista dal lato strategico. La variabilità non solo amplifica il throughput time: limita anche lo spazio strategico raggiungibile. Operativamente, un processo molto variabile non può ambire alla zona alta del quadrante Oceano. Può ambire solo alla parte inferiore dell'Oceano. Per salire ulteriormente, deve prima ridurre la variabilità.
+This is the same Law of the Effects of Variation (7.3), seen from the strategic side. Variation does not only amplify throughput time: it also limits the reachable strategic space. Operationally, a highly variable process cannot aim for the upper area of the Ocean quadrant. It can aim only for the lower part of the Ocean. To go higher, it must first reduce variation.
 
-*La frontiera dell'efficienza è curva e si abbassa con la variabilità. Lo Stato Perfetto è benchmark (termine di confronto), non destinazione. La parte alta dell'Oceano è raggiungibile solo dopo aver standardizzato e ridotto la variabilità.*
+*The efficiency frontier is curved and goes down with variation. The Perfect State is a benchmark (a term of comparison), not a destination. The upper part of the Ocean is reachable only after you standardize and reduce variation.*
 
-### 7.5.3 Implicazione strategica
+### 7.5.3 Strategic implication
 
-Il DLF non prescrive un quadrante target. Il framework aiuta a:
+The DLF does not prescribe a target quadrant. The framework helps you to:
 
-- Posizionare il processo attuale sulla matrice (Assessment DLI, Step 0B della Guida Operativa).
+- Position the current process on the matrix (DLI Assessment, Step 0B of the Operating Guide).
 
-- Definire il quadrante di "ambizione" strategica.
+- Define the quadrant of strategic "ambition".
 
-- Stimare qualitativamente la frontiera raggiungibile, dato il livello di variabilità rilevato.
+- Estimate qualitatively the reachable frontier, given the level of variation found.
 
-- Produrre il vettore di movimento (da dove a dove) e le azioni concrete per realizzarlo.
+- Produce the movement vector (from where to where) and the concrete actions to achieve it.
 
-Il Deserto è l'unica posizione che il framework dichiara come "da uscire" universalmente. Tutti gli altri quadranti sono scelte strategiche legittime, purché consapevoli. Una compagnia low-cost che sta nelle Isole sta nel suo modello di business. Uscire dalle Isole per andare nell'Oceano significherebbe cambiare modello. È una decisione strategica, da non prendere perché "l'Oceano è il quadrante lean".
+The Desert is the only position that the framework declares universally as "to leave". All the other quadrants are legitimate strategic choices, if they are conscious. A low-cost company that is in the Islands is in its own business model. To leave the Islands and go to the Ocean would mean a change of model. It is a strategic decision: do not take it because "the Ocean is the lean quadrant".
 
-![Frontiera dell'Efficienza — La curva si schiaccia all'aumentare della variabilità; lo Stato Perfetto è asintoto teorico.](https://raw.githubusercontent.com/AleWayfarer/digital-lean-framework/main/framework/it/frontiera_efficienza.png)
+![Efficiency Frontier — The curve is pushed down as variation increases; the Perfect State is a theoretical asymptote.](https://raw.githubusercontent.com/AleWayfarer/digital-lean-framework/main/framework/en/img/efficiency_frontier_en.png)
 
-*Figura 2 — La Frontiera dell'Efficienza. La curva che limita lo spazio strategico accessibile non è fissa: dipende dal livello di variabilità del processo. Variabilità bassa → frontiera vicina allo Stato Perfetto. Variabilità alta → frontiera schiacciata: lo spazio accessibile si riduce. Lo Stato Perfetto resta un asintoto teorico: non si raggiunge mai pienamente, perché la variabilità non si annulla mai del tutto. Implicazione: la leva che amplia lo spazio strategico è la riduzione della variabilità (Legge dell'Effetto della Variabilità, Sezione 7.3), non solo l'utilizzo o la velocità.*
+*Figure 2 — The Efficiency Frontier. The curve that limits the accessible strategic space is not fixed: it depends on the level of variation of the process. Low variation → frontier close to the Perfect State. High variation → frontier pushed down: the accessible space becomes smaller. The Perfect State remains a theoretical asymptote: you never reach it fully, because variation never goes completely to zero. Implication: the lever that widens the strategic space is the reduction of variation (Law of the Effects of Variation, Section 7.3), not only utilization or speed.*
 
-### 7.5.4 Strategia d'impresa vs strategia operativa, cosa è dentro e cosa è fuori dal framework
+### 7.5.4 Business strategy vs operational strategy, what is inside and what is outside the framework
 
-Modig & Åhlström distinguono con precisione due livelli che spesso vengono confusi:
+Modig & Åhlström distinguish precisely two levels that are often confused:
 
-- **Strategia d'impresa:** definisce *che valore* l'organizzazione vuole offrire al cliente. Risponde alla domanda "in che mercato siamo, con quale proposta, contro quali concorrenti, per quali clienti". È la scelta del modello di business: premium vs low-cost, time-to-market (velocità di arrivo sul mercato) vs prezzo, customizzazione vs standardizzazione.
+- **Business strategy:** defines *what value* the organization wants to offer to the customer. It answers the question "in which market are we, with which proposition, against which competitors, for which customers". It is the choice of the business model: premium vs low-cost, time-to-market (speed of arrival on the market) vs price, customization vs standardization.
 
-- **Strategia operativa:** definisce *come* l'organizzazione realizza la strategia d'impresa. Risponde alla domanda "come produciamo valore, in che ordine mettiamo flow efficiency e resource efficiency, come bilanciamo le due". Il quadrante target sulla Matrice di Efficienza è una scelta di strategia operativa.
+- **Operational strategy:** defines *how* the organization achieves the business strategy. It answers the question "how do we produce value, in which order do we put flow efficiency and resource efficiency, how do we balance the two". The target quadrant on the Efficiency Matrix is a choice of operational strategy.
 
-**Il DLF è strategia operativa applicata. La strategia d'impresa è esplicitamente out of scope (fuori dal perimetro).** Il framework non dice all'azienda "vai nell'Oceano" o "resta nelle Isole". Chiede di dichiarare il quadrante target *come conseguenza della propria strategia d'impresa*. Poi guida l'organizzazione nel come arrivarci.
+**The DLF is applied operational strategy. Business strategy is explicitly out of scope (outside the perimeter).** The framework does not tell the company "go to the Ocean" or "stay in the Islands". It asks the company to declare the target quadrant *as a consequence of its own business strategy*. Then it guides the organization on how to get there.
 
-Questo non è un limite del framework: è una scelta dichiarata, per tre ragioni.
+This is not a limit of the framework: it is a declared choice, for three reasons.
 
-- **La strategia d'impresa è troppo grande per stare dentro un framework di applicazione lean.** Riguarda mercato, proposta di valore, posizionamento competitivo, modello finanziario. Sono questioni che il top management deve affrontare con strumenti diversi (analisi competitiva, scenario planning, strategia di M&A, cioè fusioni e acquisizioni). Il DLF si occupa di come l'organizzazione *opera*, non di cosa l'organizzazione *è*.
+- **Business strategy is too big to fit inside a framework for lean application.** It concerns market, value proposition, competitive positioning, financial model. Top management must address these questions with different tools (competitive analysis, scenario planning, M&A strategy, that is, mergers and acquisitions). The DLF is about how the organization *operates*, not about what the organization *is*.
 
-- **Forzare la strategia d'impresa dal lato operativo porta a errori sistematici.** Se il DLF prescrivesse "vai nell'Oceano" come default, condannerebbe i modelli low-cost legittimi (che stanno correttamente nelle Isole). Se prescrivesse "ottimizza l'utilizzo" come default, contraddirebbe il paradosso dell'efficienza. Il framework è onesto solo se resta neutrale rispetto al quadrante target.
+- **To force business strategy from the operational side leads to systematic errors.** If the DLF prescribed "go to the Ocean" as the default, it would condemn legitimate low-cost models (which are correctly in the Islands). If it prescribed "optimize utilization" as the default, it would contradict the efficiency paradox. The framework is honest only if it stays neutral about the target quadrant.
 
-- **L'applicazione del framework può però influenzare la strategia d'impresa.** Questo è il punto sottile e importante. La strategia d'impresa è out of scope come *input*. I suoi output, però, sono evidenze che possono e devono raggiungere il livello strategico: Report DLI, posizionamento sulla matrice, frontiera raggiungibile, lavoro di trazione misurato. Un'organizzazione può scoprire, applicando il DLF, di stare nel Deserto mentre crede di essere nell'Oceano. In quel caso ha un'evidenza preziosa per discutere la propria strategia d'impresa al livello giusto.
+- **But the application of the framework can influence business strategy.** This is the subtle and important point. Business strategy is out of scope as an *input*. The outputs of the framework, however, are evidence that can and must reach the strategic level: DLI Report, position on the matrix, reachable frontier, measured chase work. An organization that applies the DLF can discover that it is in the Desert while it believes that it is in the Ocean. In that case, it has valuable evidence to discuss its own business strategy at the right level.
 
-*L'ambizione del framework non è imporre la strategia operativa dall'alto. È fornire al management evidenze pulite per discutere la strategia operativa in modo informato. Attraverso quella discussione, il framework può influenzare (non sostituire) la strategia d'impresa. Il DLI e la Matrice di Efficienza non sono KPI di business strategy. Sono termometri operativi che possono diventare input per le scelte strategiche.*
+*The ambition of the framework is not to impose the operational strategy from above. It is to give management clean evidence for an informed discussion of the operational strategy. Through that discussion, the framework can influence (not replace) the business strategy. The DLI and the Efficiency Matrix are not business strategy KPIs. They are operational thermometers that can become input for strategic choices.*
 
-Implicazione operativa: nel Report DLI, la dichiarazione del quadrante target è sempre del management (Step 0B). Il practitioner non la decide. Se il management non sa dichiarare il quadrante target, il practitioner chiede una riflessione di strategia operativa. Questa può richiedere anche una discussione di strategia d'impresa. Intanto l'assessment continua con un target provvisorio, scritto come ipotesi: gli Step 1-4 misurano il processo di oggi e restano validi. Il management conferma il target prima dello Step 5. Se non lo conferma, si scelgono solo azioni utili con qualunque target.
+Operational implication: in the DLI Report, the declaration of the target quadrant always belongs to management (Step 0B). The practitioner does not decide it. If management cannot declare the target quadrant, the practitioner asks for a reflection on operational strategy. This can also require a discussion of business strategy. Meanwhile, the assessment continues with a provisional target, written as an assumption: Steps 1-4 measure the process of today and remain valid. Management confirms the target before Step 5. If management does not confirm it, choose only actions that are useful with any target.
 
-### 7.5.5 La matrice nelle azioni concrete
+### 7.5.5 The matrix in concrete actions
 
-Data la coppia (quadrante attuale → quadrante target), la skill Lean Advisor indica azioni specifiche. La mappa è codificata nell'Assessment DLI, Step 5 (Sezione 11.7). Le transizioni principali sono:
+Given the pair (current quadrant → target quadrant), the Lean Advisor skill indicates specific actions. The map is codified in the DLI Assessment, Step 5 (Section 11.7). The main transitions are:
 
-| **Transizione** | **Diagnosi del come** | **Azioni** |
+| **Transition** | **Diagnosis of the how** | **Actions** |
 | --- | --- | --- |
-| **Da Deserto a qualunque quadrante** | Il Deserto è l'unica posizione mai scelta deliberatamente. La direzione target è una scelta strategica dell'azienda. | Sempre: cap sul WIP, attacco al bottleneck, prima standardizzazione. Poi azioni specifiche secondo il target. |
-| **Verso Isole (modello low-cost)** | Scelta legittima quando il cliente accetta il flow basso in cambio del prezzo. La coda è parte del prodotto, non muda. | Spinta sull'utilizzo della risorsa, accettazione esplicita del flow basso, gestione della coda come capacità prevedibile. Eliminazione, comunque, dei bisogni indiretti residui (anche chi sceglie le Isole non vuole pagare muda di trazione). |
-| **Verso Oceano (modello flow lean)** | Scelta quando il cliente paga la velocità. Da Isole verso Oceano è il cambio di paradigma più duro: richiede una riduzione temporanea dell'utilizzo per liberare flow. | Cap rigoroso sul WIP, buffer di capacità, attacco al bottleneck, attacco alla variabilità. Comunicazione esplicita che l'utilizzo si abbasserà: è normale, non è regressione. |
-| **Verso Stato Perfetto** | Asintoto. La frontiera curva, schiacciata dalla variabilità, impedisce di arrivarci pienamente. Ci si avvicina solo riducendo la variabilità. | Riduzione drastica della variabilità della domanda (arrivi più regolari, pull) e della lavorazione (standardizzazione, automazione delle parti deterministiche). Dichiarazione aperta che è benchmark, non destinazione. |
-| **Mantenimento (stesso quadrante target raggiunto)** | Posizione raggiunta in coerenza con la strategia. | Sprint Kaizen di mantenimento, monitoraggio delle metriche di fisica del flusso, codifica come best practice. Attenzione al backsliding (il ritorno indietro) sotto pressione di breve termine sui costi. |
+| **From Desert to any quadrant** | The Desert is the only position that is never chosen deliberately. The target direction is a strategic choice of the company. | Always: WIP cap, attack on the bottleneck, first standardization. Then specific actions according to the target. |
+| **Toward Islands (low-cost model)** | Legitimate choice when the customer accepts low flow in exchange for the price. The queue is part of the product, not muda. | Push on resource utilization, explicit acceptance of low flow, management of the queue as predictable capacity. In any case, elimination of the residual indirect needs (even those who choose the Islands do not want to pay for chase muda). |
+| **Toward Ocean (lean flow model)** | Choice when the customer pays for speed. From Islands toward Ocean is the hardest paradigm shift: it requires a temporary reduction of utilization to free the flow. | Strict WIP cap, capacity buffers, attack on the bottleneck, attack on variation. Explicit communication that utilization will go down: this is normal, it is not regression. |
+| **Toward Perfect State** | Asymptote. The curved frontier, pushed down by variation, prevents you from reaching it fully. You get closer only if you reduce variation. | Drastic reduction of the variation of demand (more regular arrivals, pull) and of processing (standardization, automation of the deterministic parts). Open statement that it is a benchmark, not a destination. |
+| **Hold (same target quadrant reached)** | Position reached, consistent with the strategy. | Sprint Kaizen to hold the position, monitoring of the flow physics metrics, codification as best practice. Caution: backsliding (a return to the previous state) under short-term cost pressure. |
 
-# 8. Pillar 4 — Bisogni Diretti e Indiretti
+# 8. Pillar 4 — Direct and Indirect Needs
 
-*Tre leggi spiegano la fisica del flusso. La catena cliente-fornitore (Pillar 2) ne spiega la struttura. La quarta lente, non una legge fisica, ma uno strumento diagnostico fondamentale, spiega cosa il flusso deve trasportare: il valore.*
+*Three laws explain the physics of flow. The customer-supplier chain (Pillar 2) explains its structure. The fourth lens, not a physical law but a fundamental diagnostic tool, explains what the flow must carry: value.*
 
-Esistono due tipi di bisogno dell'unità di flusso:
+There are two types of need of the flow unit:
 
-**Bisogno diretto.** È il valore "hard" che il cliente/utente vuole davvero. Per un paziente in ospedale: la diagnosi e la cura. Per chi apre un ticket IT: l'accesso ripristinato. Per chi segue un corso di formazione: la competenza applicabile. Per chi attende un rilascio software: la feature funzionante.
+**Direct need.** It is the "hard" value that the customer/user really wants. For a patient in hospital: the diagnosis and the treatment. For a person who opens an IT ticket: the restored access. For a person who attends a training course: the applicable competence. For a person who waits for a software release: the feature that works.
 
-**Bisogno indiretto.** È il valore "soft" che nasce mentre l'unità di flusso aspetta o attraversa un processo lento: informazione, rassicurazione, aggiornamento, contatto. Il paziente in attesa che chiama per sapere a che punto è la lista. L'utente che apre un secondo ticket per chiedere a che punto è il primo. Il manager che convoca una riunione di stato per capire perché il progetto è in ritardo. Il project manager che chiede status update settimanali ai team.
+**Indirect need.** It is the "soft" value that arises while the flow unit waits or goes through a slow process: information, reassurance, updates, contact. The waiting patient who calls to know the status of the list. The user who opens a second ticket to ask about the status of the first. The manager who calls a status meeting to understand why the project is late. The project manager who asks the teams for weekly status updates.
 
-**L'insight di Modig e Åhlström.** I bisogni indiretti non sono valore, sono sintomo di flow basso. Quando il flusso è veloce e prevedibile, i bisogni indiretti spariscono: nessuno chiama per chiedere aggiornamenti se ha già la risposta. Quando il flusso è lento, i bisogni indiretti generano altro muda: chiamate, riunioni di stato, escalation, dashboard di tracking, comunicazioni di reassurance (rassicurazione). Tutto questo lavoro non esisterebbe se il flusso funzionasse.
+**The insight of Modig and Åhlström.** Indirect needs are not value, they are a symptom of low flow. When the flow is fast and predictable, indirect needs disappear: nobody calls to ask for updates if they already have the answer. When the flow is slow, indirect needs generate more muda: calls, status meetings, escalations, tracking dashboards, reassurance communications (messages to calm people who wait). All this work would not exist if the flow worked.
 
-**Implicazione per il framework.** Il principio VALUE non si esaurisce nel definire il valore. Deve porre anche una domanda esplicita: quali bisogni indiretti sto generando perché il flow è basso, e quanto lavoro mi costa servirli? La risposta indica spesso una delle più grandi sorgenti di muda nel processo. È anche una delle meno visibili, perché chi serve un bisogno indiretto pensa di fare "il proprio lavoro".
+**Implication for the framework.** The VALUE principle does not end with the definition of value. It must also ask an explicit question: which indirect needs am I generating because the flow is low, and how much work does it cost me to serve them? The answer often points to one of the largest sources of muda in the process. It is also one of the least visible, because the person who serves an indirect need thinks that they are doing "their job".
 
-**Esempio digitale.** Un processo di service request con flow basso impiega settimane per chiudere una richiesta. Genera quindi altro lavoro: il tier 1 (primo livello di supporto) rispiega lo stato a ogni utente che chiama. I manager aggiornano dashboard interne sullo stato dei ticket. Partono escalation perché "non se ne può più". Ogni settimana si tiene una riunione di review del backlog. Tutto questo lavoro non esisterebbe se il processo chiudesse i ticket in 8 ore. È il muda di trazione generato dai bisogni indiretti.
+**Digital example.** A service request process with low flow takes weeks to close a request. It therefore generates other work: tier 1 (the first level of support) explains the status again to every user who calls. Managers update internal dashboards on the status of the tickets. Escalations start because "we cannot take it anymore". Every week there is a backlog review meeting. All this work would not exist if the process closed the tickets in 8 hours. It is the chase muda generated by indirect needs.
 
-## 8.1 Le tre fonti di inefficienza — da dove nascono i bisogni indiretti
+## 8.1 The three sources of inefficiency — where indirect needs come from
 
-I bisogni indiretti non nascono per caso. Li producono, in modo sistematico, tre cause strutturali presenti in qualunque organizzazione iperfocalizzata sulla resource efficiency. Sono le **tre fonti di inefficienza**, cioè la lettura causale del paradosso dell'efficienza. Indicano dove guardare quando fai la diagnosi di un processo.
+Indirect needs do not arise by chance. Three structural causes produce them systematically. These causes are present in any organization that is hyper-focused on resource efficiency. They are the **three sources of inefficiency**, that is, the causal reading of the efficiency paradox. They show where to look when you diagnose a process.
 
-| **Fonte di inefficienza** | **Cosa è** | **Bisogni indiretti che genera (digitale)** | **Muda primario associato** |
+| **Source of inefficiency** | **What it is** | **Indirect needs that it generates (digital)** | **Associated primary muda** |
 | --- | --- | --- | --- |
-| **1. Lungo throughput time** | L'unità di flusso resta nel sistema più del necessario. Le persone non gestiscono bene attese lunghe. | Status update, dashboard di tracking, reassurance, escalation di sollecito, riapertura di richieste credute perse, secondi ticket per chiedere a che punto è il primo. | Waiting, Inventory |
-| **2. Troppe unità di flusso in processo (WIP)** | Il sistema gestisce molte cose contemporaneamente. Le persone perdono il quadro d'insieme, gli errori aumentano, lo stress sale. | Riunioni di review backlog, prioritizzazione continua, dashboard "cosa è aperto", scope creep e dimenticanze, comunicazioni di "aggiornamento progetto". | Overprocessing, Inventory, Unused Talent, Perfection Trap |
-| **3. Troppi riavvii/handoff per unità di flusso** | Ogni unità passa per molte mani; ogni passaggio è un riavvio mentale. Distorsione informativa ("gioco del telegramma"), perdita di contesto, atteggiamento "non è mio". | Richieste di chiarimento a ogni handoff, riconsegne tra team, double-check ridondante, escalation per "capire chi ha la palla", riunioni di sincronizzazione cross-team. | Transport, Defects, Motion, Overproduction |
+| **1. Long throughput time** | The flow unit stays in the system longer than necessary. People do not handle long waits well. | Status updates, tracking dashboards, reassurance, chasing escalations, reopening of requests believed lost, second tickets to ask about the status of the first. | Waiting, Inventory |
+| **2. Too many flow units in process (WIP)** | The system manages many things at the same time. People lose the overall picture, errors increase, stress goes up. | Backlog review meetings, continuous prioritization, "what is open" dashboards, scope creep and forgotten items, "project update" communications. | Overprocessing, Inventory, Unused Talent, Perfection Trap |
+| **3. Too many restarts/handoffs per flow unit** | Each unit goes through many hands; each handoff is a mental restart. Distortion of information ("telephone game"), loss of context, "it is not mine" attitude. | Requests for clarification at each handoff, redeliveries between teams, redundant double-checks, escalations to "understand who has the ball", cross-team synchronization meetings. | Transport, Defects, Motion, Overproduction |
 
-**Le associazioni della tabella sono tipiche, non automatiche.** Lo stesso muda può nascere da un'altra fonte: verifica con le evidenze del caso.
+**The associations in the table are typical, not automatic.** The same muda can come from another source: check with the evidence of the case.
 
-**Le tre fonti sono interconnesse.** Modig insiste su questo: un sistema iperfocalizzato sulla resource efficiency tende ad averle tutte e tre insieme. Spingere l'utilizzo al 100% fa aumentare il WIP, perché serve una riserva di unità di flusso per non avere mai risorse ferme. Il WIP alto fa allungare il throughput time (Legge di Little). Il throughput time lungo richiede coordinamento, riavvii e gestione di interruzioni, cioè più handoff. Ogni fonte alimenta le altre.
+**The three sources are interconnected.** Modig insists on this: a system that is hyper-focused on resource efficiency tends to have all three together. If you push utilization to 100%, WIP increases, because you need a reserve of flow units so that resources are never idle. High WIP makes throughput time longer (Little's Law). Long throughput time requires coordination, restarts and management of interruptions, that is, more handoffs. Each source feeds the others.
 
-**Perché stanno qui, dentro il Pillar 4, e non in mezzo ai muda.** I 9 muda (Sezione 10.3) sono il *catalogo dei sintomi*: dicono cosa si osserva nel processo. Le tre fonti sono la *lettura causale*: dicono perché i muda nascono e dove attaccarli alla radice. Un assessment che lavora solo sui 9 muda rischia di affrontare i sintomi uno per uno. Un assessment che incrocia i muda con le tre fonti di inefficienza vede le cause comuni e attacca quelle.
+**Why they are here, inside Pillar 4, and not among the muda.** The 9 muda (Section 10.3) are the *catalog of symptoms*: they say what you observe in the process. The three sources are the *causal reading*: they say why the muda arise and where to attack them at the root. An assessment that works only on the 9 muda risks dealing with the symptoms one by one. An assessment that combines the muda with the three sources of inefficiency sees the common causes and attacks those.
 
-**Operativamente, nell'assessment:** dopo aver identificato i muda dominanti (Step 3 dell'assessment), il practitioner collega ognuno a una o più delle tre fonti. Se più muda risalgono alla stessa fonte, la priorità di intervento è chiara. Esempio: tre muda diversi sono tutti causati da WIP alto. Non aggredire i tre muda uno per uno: aggredisci la fonte, e per prima cosa metti un cap sul WIP (un limite massimo). È la logica dei "cinque perché" di Toyota applicata in modo sistematico.
+**Operationally, in the assessment:** after the practitioner identifies the dominant muda (Step 3 of the assessment), they connect each one to one or more of the three sources. If several muda trace back to the same source, the intervention priority is clear. Example: three different muda are all caused by high WIP. Do not attack the three muda one by one: attack the source, and first of all put a cap on WIP (a maximum limit). It is the logic of Toyota's "five whys", applied systematically.
 
-*Le tre fonti di inefficienza sono la lente diagnostica causale del DLF. I muda sono i sintomi che si osservano; le tre fonti sono le cause da cui ripartire. Aggredire la fonte spesso elimina più muda in un colpo.*
+*The three sources of inefficiency are the causal diagnostic lens of the DLF. The muda are the symptoms that you observe; the three sources are the causes to start from. An attack on the source often eliminates several muda at once.*
 
-## 8.2 La lente lungo la catena interna
+## 8.2 The lens along the internal chain
 
-Il Pillar 2 (catena cliente-fornitore interno) e il Pillar 4 (bisogni diretti/indiretti) sono collegati. La lente bisogni diretti/indiretti non si applica solo al cliente finale: si applica a ogni anello della catena interna. Quando uno step a monte consegna un output scadente, il suo cliente interno (lo step a valle) comincia a generare bisogni indiretti. Sono richieste di chiarimento, riconsegne, status update, escalation. È lo stesso meccanismo del cliente finale, ma dentro l'organizzazione.
+Pillar 2 (internal customer-supplier chain) and Pillar 4 (direct/indirect needs) are connected. The direct/indirect needs lens does not apply only to the final customer: it applies to each link of the internal chain. When an upstream step delivers a poor output, its internal customer (the downstream step) starts to generate indirect needs. These are requests for clarification, redeliveries, status updates, escalations. It is the same mechanism as for the final customer, but inside the organization.
 
-Guarda i bisogni indiretti lungo tutta la catena, non solo all'estremo. Così identifichi il muda di trazione dove si genera, non solo dove si manifesta. Spesso il volume di muda interno alla catena è maggiore di quello visibile al cliente finale. Le tre fonti di inefficienza si moltiplicano lungo la catena. Un anello con WIP alto trasmette WIP alto al successivo. Gli handoff si moltiplicano a ogni passaggio. Il throughput time è la somma dei throughput time di ciascun anello.
+Look at the indirect needs along the whole chain, not only at the end. In this way you identify the chase muda where it is generated, not only where it becomes visible. Often the volume of muda inside the chain is larger than the volume visible to the final customer. The three sources of inefficiency multiply along the chain. A link with high WIP transmits high WIP to the next one. Handoffs multiply at each passage. The throughput time is the sum of the throughput times of each link.
 
-## 8.3 Come applicare la lente nell'assessment
+## 8.3 How to apply the lens in the assessment
 
-Per ogni processo, poni due domande sul cliente finale e tre domande per ogni anello della catena interna.
+For each process, ask two questions about the final customer and three questions for each link of the internal chain.
 
-**Sul cliente finale (Step 0C dell'assessment):**
+**On the final customer (Step 0C of the assessment):**
 
-- Qual è il bisogno diretto dell'unità di flusso? (Cosa vuole davvero il cliente?)
+- What is the direct need of the flow unit? (What does the customer really want?)
 
-- Quali bisogni indiretti sto generando? (Status update, escalation, reassurance, follow-up: qual è il lavoro di trazione che esiste solo perché il flow è basso?)
+- Which indirect needs am I generating? (Status updates, escalations, reassurance, follow-up: what is the chase work that exists only because the flow is low?)
 
-**Su ogni anello della catena interna (Step 0D dell'assessment, vedi Pillar 2):**
+**On each link of the internal chain (Step 0D of the assessment, see Pillar 2):**
 
-- Chi è il mio cliente interno?
+- Who is my internal customer?
 
-- Cosa gli sto consegnando? Quello che consegno serve il bisogno del cliente finale?
+- What am I delivering to them? Does what I deliver serve the need of the final customer?
 
-- Quale bisogno indiretto sto generando nel mio cliente interno?
+- Which indirect need am I generating in my internal customer?
 
-Il lavoro generato dai bisogni indiretti è muda, anche se sembra "servizio al cliente" o "comunicazione tra team". Contalo e aggrediscilo: riduci il throughput time, non aggiungere altre persone a rispondere.
+The work generated by indirect needs is muda, even if it looks like "customer service" or "communication between teams". Count it and attack it: reduce the throughput time, do not add more people to answer.
 
-# 9. Pillar 5 — Visibilità del Flusso e Gestione delle Anomalie (Jidoka digitale)
+# 9. Pillar 5 — Flow Visibility and Anomaly Management (Digital Jidoka)
 
-*Quattro pillar dicono come è fatto il processo e quale fisica governa il suo funzionamento. Il quinto pillar dice come si fa a vederlo mentre funziona e a intervenire quando devia. È il principio del jidoka, la "seconda faccia" del lean accanto al just-in-time, declinato al digitale.*
+*Four pillars say how the process is made and which physics governs how it works. The fifth pillar says how to see the process while it works and how to intervene when it deviates. It is the principle of jidoka, the "second face" of lean next to just-in-time, adapted to digital.*
 
-## 9.1 Cosa significa Jidoka nel contesto digitale
+## 9.1 What Jidoka means in the digital context
 
-Jidoka si declina in quattro dispositivi concreti: visual management, andon, "stop the line", built-in quality.
+Jidoka takes the form of four concrete devices: visual management, andon, "stop the line", built-in quality.
 
-| **Dispositivo Toyota Lean** | **Declinazione digitale DLF** | **Esempi concreti** |
+| **Toyota Lean device** | **DLF digital form** | **Concrete examples** |
 | --- | --- | --- |
-| **Visual management** — rendere visibile lo stato del flusso a chiunque, in qualunque momento | **Dashboard di flow real-time** — non di stato. Mostrano il throughput time corrente vs baseline, WIP per step, throughput dei bottleneck, % unità in coda vs in lavorazione. Non "quanti ticket sono aperti" (status), ma "quanto velocemente si muovono" (flow). | Cycle time chart in tempo reale; cumulative flow diagram aggiornato live; indicatori di WIP per ogni step del value stream; flow efficiency dashboard. |
-| **Andon** — segnale visivo/sonoro quando un'anomalia emerge | **Anomaly detection automatico con soglie esplicite** — il sistema notifica quando una metrica esce dal range atteso, non quando qualcuno se ne accorge. | Alert quando WIP supera cap; alert quando throughput time devia >X% dalla baseline; alert quando un ticket consuma l'80% del tempo previsto dallo SLA (Service Level Agreement, il livello di servizio concordato); alert su pattern anomali (es. tre handoff consecutivi sullo stesso item). |
-| **Stop the line** — potere di fermare il processo se la qualità non regge | **Digital stop-the-line — potere esplicito di bloccare il delivery** quando una soglia critica è superata, anche se "il business spinge". Non è un automatismo cieco, ma un diritto/dovere dichiarato dei team operativi. | Diritto del team di security di bloccare un rilascio; "no-go" di delivery se la code coverage (quota di codice coperta dai test) < soglia; blocco del backlog quando il WIP cresce fuori controllo; potere del PO (Product Owner) di rifiutare uno sprint review se le metriche non sono pulite. |
-| **Built-in quality** — la qualità si fa al passo, non a valle | **Quality gate built-in — controlli integrati nel processo, non a fine processo** | Code review pre-merge; security shift-left (controlli di sicurezza durante lo sviluppo, non a fine progetto); test automatici in pipeline; validazione output AI prima di propagarlo; controllo a vista pre-deploy. |
+| **Visual management** — make the status of the flow visible to anyone, at any time | **Real-time flow dashboards** — not status dashboards. They show the current throughput time vs baseline, WIP per step, throughput of the bottlenecks, % of units in queue vs in progress. Not "how many tickets are open" (status), but "how fast they move" (flow). | Cycle time chart in real time; cumulative flow diagram updated live; WIP indicators for each step of the value stream; flow efficiency dashboard. |
+| **Andon** — visual/sound signal when an anomaly appears | **Automatic anomaly detection with explicit thresholds** — the system notifies when a metric goes out of the expected range, not when someone notices it. | Alert when WIP exceeds the cap; alert when throughput time deviates >X% from the baseline; alert when a ticket uses 80% of the time allowed by the SLA (Service Level Agreement, the agreed level of service); alert on anomalous patterns (e.g. three consecutive handoffs on the same item). |
+| **Stop the line** — power to stop the process if the quality is not sufficient | **Digital stop-the-line — explicit power to block delivery** when a critical threshold is exceeded, even if "the business pushes". It is not a blind automatism, but a declared right/duty of the operational teams. | Right of the security team to block a release; delivery "no-go" if the code coverage (share of code covered by tests) < threshold; block of the backlog when WIP grows out of control; power of the PO (Product Owner) to reject a sprint review if the metrics are not clean. |
+| **Built-in quality** — quality is made at the step, not downstream | **Built-in quality gates — checks integrated in the process, not at the end of the process** | Pre-merge code review; security shift-left (security checks during development, not at the end of the project); automatic tests in the pipeline; validation of AI output before it is propagated; pre-deploy visual check. |
 
-**Andon e AI.** Nei processi con AI, l'andon è il modo in cui l'AI chiama la persona: segnala, si ferma e aspetta una decisione. È una parte dello human in the loop (la persona nel giro), non tutto. La persona ha cinque ruoli: indirizza, decide, valida, interviene, migliora. L'andon regola il ruolo "interviene". Il dettaglio è nell'AI Readiness Assessment, Step 3.
+**Andon and AI.** In processes with AI, the andon is how the AI calls the person: it signals, stops and waits for a decision. It is one part of the human in the loop (the person who keeps an active role in the process), not all of it. The person has five roles: directs, decides, validates, intervenes, improves. The andon governs the "intervenes" role. The details are in the AI Readiness Assessment, Step 3.
 
-**Punto cruciale: dashboard di flow vs dashboard di stato.** Una dashboard di stato risponde alla domanda "qual è la situazione?". La alimentano i bisogni indiretti del management e degli stakeholder, e nasce per servire la comunicazione di trazione. Una dashboard di flow risponde alla domanda "il processo sta funzionando come deve?". La alimentano soglie operative, ed è il primo strumento di intervento, non di comunicazione. Il DLF chiede dashboard di flow. Le dashboard di stato sono spesso muda travestito da governance.
+**Crucial point: flow dashboard vs status dashboard.** A status dashboard answers the question "what is the situation?". It is fed by the indirect needs of management and stakeholders, and it is created to serve chase communication. A flow dashboard answers the question "is the process working as it should?". It is fed by operational thresholds, and it is the first tool for intervention, not for communication. The DLF asks for flow dashboards. Status dashboards are often muda disguised as governance.
 
-## 9.2 Jidoka e la mini-tassonomia della comunicazione (Sez 4.2)
+## 9.2 Jidoka and the mini-taxonomy of communication (Sec. 4.2)
 
-Il Pillar 5 completa la tassonomia della comunicazione (Sez 4.2). La **comunicazione Jidoka** (deviation alert, anomaly notification, soglia superata) è un tipo di comunicazione specifico, che va collocato con precisione:
+Pillar 5 completes the communication taxonomy (Sec. 4.2). **Jidoka communication** (deviation alert, anomaly notification, threshold exceeded) is a specific type of communication, and you must classify it precisely:
 
-- È **di servizio** se segnala una deviazione *reale* dalla baseline e attiva un'azione (intervento, rerouting, escalation legittima). In questo caso è valore.
+- It is **service** communication if it signals a *real* deviation from the baseline and triggers an action (intervention, rerouting, legitimate escalation). In this case it is value.
 
-- È **di trazione** se è solo uno "status update" mascherato da alert. Sono notifiche che dicono "ecco com'è la situazione" senza un'azione attesa. Oppure sono alert ridondanti, che ripetono ciò che la dashboard di flow già mostra. In questo caso è muda.
+- It is **chase** communication if it is only a "status update" disguised as an alert. These are notifications that say "here is the situation" without an expected action. Or they are redundant alerts, which repeat what the flow dashboard already shows. In this case it is muda.
 
-Il test rimane lo stesso: "se il flow fosse veloce e prevedibile, questa comunicazione esisterebbe ancora?". Per Jidoka aggiungi un secondo test: "questa comunicazione attiva un intervento concreto e immediato, o è solo informazione passiva?". Solo nel primo caso è Jidoka legittimo.
+The test remains the same: "if the flow were fast and predictable, would this communication still exist?". For Jidoka, add a second test: "does this communication trigger a concrete and immediate intervention, or is it only passive information?". Only in the first case is it legitimate Jidoka.
 
-## 9.3 Come opera il Pillar 5 nell'assessment e negli sprint
+## 9.3 How Pillar 5 operates in the assessment and in the sprints
 
-**Nell'Assessment DLI (Sezione 11), il Pillar 5 ha uno Step 0E (Visibilità del flusso).** Il practitioner identifica prima unità di flusso (0A), matrice (0B), bisogni (0C) e catena interna (0D). Poi chiede:
+**In the DLI Assessment (Section 11), Pillar 5 has a Step 0E (Flow visibility).** The practitioner first identifies flow unit (0A), matrix (0B), needs (0C) and internal chain (0D). Then they ask:
 
-- Il processo ha dashboard di flow real-time visibili al team operativo? (Sì/parziale/no)
+- Does the process have real-time flow dashboards that are visible to the operational team? (Yes/partial/no)
 
-- Esistono soglie esplicite sulle metriche di flow, con anomaly detection automatico? (Sì/parziale/no)
+- Are there explicit thresholds on the flow metrics, with automatic anomaly detection? (Yes/partial/no)
 
-- I team hanno potere/dovere dichiarato di "stop the line" su soglie critiche? (Sì/parziale/no)
+- Do the teams have a declared power/duty to "stop the line" on critical thresholds? (Yes/partial/no)
 
-- I quality gate sono built-in (al passo) o a fine processo (a valle)? (Built-in / misti / a valle)
+- Are the quality gates built-in (at the step) or at the end of the process (downstream)? (Built-in / mixed / downstream)
 
-La valutazione complessiva del Pillar 5 entra come **componente qualitativa nel Report DLI**. Non modifica la formula del DLI composito, ma è una colonna esplicita nel report, come il posizionamento sulla matrice (vedi Sez 11.6.1).
+The overall assessment of Pillar 5 enters as a **qualitative component in the DLI Report**. It does not change the formula of the composite DLI, but it is an explicit column in the report, like the position on the matrix (see Sec. 11.6.1).
 
-**Negli Sprint Kaizen (Sezione 10.5.1), ogni sprint dichiara:**
+**In the Sprint Kaizen (Section 10.5.1), each sprint declares:**
 
-- Dove sta la dashboard di flow dello sprint (link o luogo fisico).
+- Where the flow dashboard of the sprint is (link or physical place).
 
-- Quali soglie di anomaly detection sono attive.
+- Which anomaly detection thresholds are active.
 
-- Se lo sprint introduce nuovi quality gate built-in.
+- If the sprint introduces new built-in quality gates.
 
-Se uno sprint non sa rispondere a queste tre domande, sta operando in modalità "just-in-time cieco". Cerca di accelerare il flow senza vedere che cosa fa il flow mentre accelera.
+If a sprint cannot answer these three questions, it operates in "blind just-in-time" mode. It tries to accelerate the flow without seeing what the flow does while it accelerates.
 
-**Visibilità minima.** Per partire bastano tre numeri aggiornati a mano su un foglio visibile: throughput time, WIP, throughput. In caso di urgenza, l'intervento parte insieme a questa visibilità minima.
+**Minimum visibility.** To start, three numbers updated by hand on a visible sheet are enough: throughput time, WIP, throughput. If the case is urgent, the intervention starts together with this minimum visibility.
 
-*Lo sprint senza visibilità del flow è teatro lean. È come correre più veloce senza guardare la strada: prima o poi esci di carreggiata, e quando succede non hai abbastanza tempo per reagire.*
+*A sprint without flow visibility is lean theater. It is like driving faster without looking at the road: sooner or later you go off the road, and when it happens you do not have enough time to react.*
 
-## 9.4 Anti-pattern del Jidoka digitale
+## 9.4 Anti-patterns of Digital Jidoka
 
-Tre errori frequenti che il DLF identifica esplicitamente:
+Three frequent errors that the DLF identifies explicitly:
 
-- **Dashboard di stato spacciate per dashboard di flow.** Mostrano "quanti item ci sono", non "quanto velocemente si muovono". Non sono Jidoka: servono solo la comunicazione di trazione.
+- **Status dashboards passed off as flow dashboards.** They show "how many items there are", not "how fast they move". They are not Jidoka: they serve only chase communication.
 
-- **Alert overload (eccesso di notifiche) senza soglie tarate.** Sono sistemi che generano centinaia di notifiche al giorno, di cui il team ignora il 95%. Non è anomaly detection, è rumore. Tara le soglie sulla baseline del processo, non sui valori di default del tool.
+- **Alert overload (too many notifications) without calibrated thresholds.** These are systems that generate hundreds of notifications a day, and the team ignores 95% of them. It is not anomaly detection, it is noise. Calibrate the thresholds on the baseline of the process, not on the default values of the tool.
 
-- **"Stop the line" che non viene mai esercitato.** È dichiarato come diritto teorico, ma nessuno lo esercita perché il business mette pressione. È peggio dell'assenza del principio, perché crea l'illusione che la capacità di intervento esista.
+- **"Stop the line" that is never exercised.** It is declared as a theoretical right, but nobody exercises it because the business applies pressure. It is worse than the absence of the principle, because it creates the illusion that the capacity to intervene exists.
 
-# 10. I 5 Principi Operativi del DLF
+# 10. The 5 Operating Principles of the DLF
 
-## 10.1 VALUE — Definisci il valore dal punto di vista del cliente
+## 10.1 VALUE — Define value from the point of view of the customer
 
-Prima di qualsiasi iniziativa, poni due domande:
+Before any initiative, ask two questions:
 
-- Chi è l'unità di flusso? Chi attraversa il processo e ne riceve valore?
+- Who is the flow unit? Who goes through the process and receives value from it?
 
-- Qual è il suo bisogno diretto? E quali bisogni indiretti il processo sta generando?
+- What is its direct need? And which indirect needs is the process generating?
 
-Il cliente o l'utente finale definisce il valore, non la tecnologia. Se non puoi spiegare il beneficio in una frase, è probabilmente muda. Collega ogni progetto, tool e processo a un outcome (risultato) misurabile.
+The final customer or user defines the value, not the technology. If you cannot explain the benefit in one sentence, it is probably muda. Connect each project, tool and process to a measurable outcome (result).
 
-Ma definire il valore solo come "outcome del bisogno diretto" è insufficiente. Aggiungi sempre la domanda: quali bisogni indiretti stiamo generando perché il flow è basso? Le chiamate di sollecito, le dashboard di stato, le riunioni di review backlog e le escalation sono tutte lavoro generato dal flow basso. Classificale come muda, non come servizio.
+But to define value only as the "outcome of the direct need" is not sufficient. Always add the question: which indirect needs are we generating because the flow is low? Reminder calls, status dashboards, backlog review meetings and escalations are all work generated by low flow. Classify them as muda, not as service.
 
-**Densità di trasferimento del valore.** La risorsa trasferisce valore quando l'unità di flusso *riceve* qualcosa, non quando la risorsa è impegnata. La distinzione è cruciale. Una risorsa al 100% di utilizzo non implica trasferimento di valore al 100%: significa solo che la risorsa sta lavorando. Se l'output di quel lavoro non raggiunge l'unità di flusso, non è valore, è dispersione. Il Flow Ratio del DLI misura proprio questo: la *densità* con cui l'unità di flusso riceve valore lungo il proprio attraversamento. Non misura la velocità delle risorse.
+**Value transfer density.** The resource transfers value when the flow unit *receives* something, not when the resource is busy. The distinction is crucial. A resource at 100% utilization does not imply 100% value transfer: it only means that the resource is working. If the output of that work does not reach the flow unit, it is not value, it is loss. The Flow Ratio of the DLI measures exactly this: the *density* with which the flow unit receives value along its path through the process. It does not measure the speed of the resources.
 
-Implicazione operativa: quando valuti le attività del processo (Value Alignment del DLI, Sez 11.4), non chiedere "questa attività è necessaria?". Chiedi "questa attività trasferisce valore all'unità di flusso adesso?". Le attività necessarie ma non a valore (governance, compliance, audit) restano necessarie. Classificale come "non a valore necessario", non come "valore". Senza questa precisione, il framework dà una misura falsa della propria flow efficiency.
+Operational implication: when you assess the activities of the process (Value Alignment of the DLI, Sec. 11.4), do not ask "is this activity necessary?". Ask "does this activity transfer value to the flow unit now?". Activities that are necessary but do not add value (governance, compliance, audit) remain necessary. Classify them as "necessary non-value", not as "value". Without this precision, the framework gives a false measure of its own flow efficiency.
 
-**Legge applicabile:** Bisogni diretti e indiretti (Pillar 4) + Tre fonti di inefficienza (Sez 8.1). Per ogni processo, esplicita entrambi prima di qualsiasi altra analisi.
+**Applicable law:** Direct and indirect needs (Pillar 4) + Three sources of inefficiency (Sec. 8.1). For each process, make both explicit before any other analysis.
 
-*Domanda chiave: "Se togliessimo questo, chi se ne accorgerebbe e perché? E quale lavoro 'di trazione' sparirebbe se il flusso fosse veloce?"*
+*Key question: "If we removed this, who would notice and why? And which 'chase' work would disappear if the flow were fast?"*
 
-**Applicazioni concrete.** Per ogni ambito, segui il flusso e chiedi quale lavoro di trazione genera. IT Service Delivery: dal ticket alla risoluzione. Quanta comunicazione di stato si genera perché il flow è basso? Cybersecurity: dal rilevamento alla risposta. Quante escalation e quanti meeting di sincronizzazione genera un MTTR (qui: Mean Time To Respond, il tempo medio di risposta) lungo? Sviluppo software: dal requisito al rilascio. Quante interazioni di status update genera un delivery lento? Formazione: dal bisogno alla competenza applicata. Quanto follow-up serve perché il trasferimento delle competenze è lento? Decision-making: dalla raccolta dati alla decisione operativa. Quante riunioni di "allineamento" servono perché la decisione tarda?
+**Concrete applications.** For each area, follow the flow and ask which chase work it generates. IT Service Delivery: from the ticket to the resolution. How much status communication is generated because the flow is low? Cybersecurity: from detection to response. How many escalations and how many synchronization meetings does a long MTTR (here: Mean Time To Respond, the average time to respond) generate? Software development: from the requirement to the release. How many status update interactions does a slow delivery generate? Training: from the need to the applied competence. How much follow-up is necessary because the transfer of skills is slow? Decision-making: from data collection to the operational decision. How many "alignment" meetings are necessary because the decision is late?
 
-### 10.1.1 Prossimità al cliente
+### 10.1.1 Customer proximity
 
-Il bisogno reale del cliente non coincide quasi mai con il bisogno dichiarato. Il cliente sa cosa vuole nel momento: un report, una risposta veloce, una dashboard. Ma raramente sa esprimere il bisogno sottostante: la decisione che deve prendere, l'incertezza che vuole ridurre, il rischio che vuole controllare. Per accedere al bisogno reale serve prossimità.
+The real need of the customer is almost never the same as the declared need. The customer knows what they want at the moment: a report, a fast answer, a dashboard. But they can rarely express the underlying need: the decision that they must make, the uncertainty that they want to reduce, the risk that they want to control. To access the real need, you need proximity.
 
-**Prossimità al cliente significa quattro cose concrete:**
+**Customer proximity means four concrete things:**
 
-- Vai dove il cliente vive il processo, non chiederglielo in sala riunioni. È il gemba walk lean (la visita sul luogo di lavoro) applicato al digitale. Osserva il cliente mentre usa il sistema, mentre aspetta, mentre cerca di capire dov'è il suo ticket.
+- Go where the customer lives the process, do not ask them in a meeting room. It is the lean gemba walk (the visit to the place of work) applied to digital. Observe the customer while they use the system, while they wait, while they try to understand where their ticket is.
 
-- Osserva cosa fa, non ascoltare solo cosa dice. Le richieste esplicite ("vorrei una dashboard") sono spesso surrogati di bisogni sottostanti ("vorrei sapere se devo preoccuparmi").
+- Observe what they do, do not only listen to what they say. Explicit requests ("I would like a dashboard") are often substitutes for underlying needs ("I would like to know if I need to worry").
 
-- Identifica il bisogno indiretto che genera. Il numero di solleciti, escalation e richieste di chiarimento è l'indicatore più affidabile del divario tra bisogno espresso e bisogno reale.
+- Identify the indirect need that they generate. The number of reminders, escalations and requests for clarification is the most reliable indicator of the gap between expressed need and real need.
 
-- Itera. La comprensione del bisogno migliora con prototipi e MVP (Minimum Viable Product, la prima versione minima utilizzabile), non con specifiche perfette. Qui il rischio è la Perfection Trap (Muda #9).
+- Iterate. The understanding of the need improves with prototypes and MVPs (Minimum Viable Product, the first minimum usable version), not with perfect specifications. Here the risk is the Perfection Trap (Muda #9).
 
-La lente bisogni diretti/indiretti del Pillar 4 funziona solo se la applichi con prossimità. Applicata a tavolino, intercetta solo i bisogni espressi e non i bisogni reali. La differenza è enorme. Un cliente che chiede "vorrei più dashboard di stato" esprime un bisogno indiretto generato da flow basso. Un cliente che apre più ticket per chiedere lo stato dello stesso problema mostra il bisogno reale: la chiusura veloce del processo.
+The direct/indirect needs lens of Pillar 4 works only if you apply it with proximity. If you apply it from a desk, it catches only the expressed needs and not the real needs. The difference is enormous. A customer who asks "I would like more status dashboards" expresses an indirect need generated by low flow. A customer who opens several tickets to ask for the status of the same problem shows the real need: the fast closure of the process.
 
-*La prossimità è il prerequisito della lente bisogni diretti/indiretti. Senza prossimità, la lente vede solo quello che è già esplicito. E quello è quasi sempre il bisogno indiretto, non il diretto.*
+*Proximity is the prerequisite of the direct/indirect needs lens. Without proximity, the lens sees only what is already explicit. And that is almost always the indirect need, not the direct one.*
 
-## 10.2 STREAM — Mappa il flusso di valore
+## 10.2 STREAM — Map the value stream
 
-Il Value Stream Mapping (VSM), nato nel manufacturing, si applica con la stessa efficacia ai processi digitali e umani. Mappa il flusso end-to-end: dove va il tempo? Dove vanno i soldi? Dove si blocca? Confronta il throughput time con il processing time (il tempo di lavorazione): quanto del tempo totale è attesa? Visualizza le dipendenze e mappa il flusso delle informazioni, non solo delle attività.
+Value Stream Mapping (VSM), created in manufacturing, applies with the same effectiveness to digital and human processes. Map the end-to-end flow: where does the time go? Where does the money go? Where does the flow stop? Compare the throughput time with the processing time (the time of actual work): how much of the total time is waiting? Make the dependencies visible and map the flow of information, not only of activities.
 
-**Legge applicabile:** Legge di Little (7.1) + Legge dei Colli di Bottiglia (7.2). Per ogni step del value stream, misura il WIP medio (unità in coda + in lavorazione) e il Cycle Time. Da qui ricava il Throughput Time atteso. Identifica anche dove si forma coda (cioè dove sta il bottleneck) e dove ci sono tempi morti a valle.
+**Applicable law:** Little's Law (7.1) + Law of Bottlenecks (7.2). For each step of the value stream, measure the average WIP (units in queue + in progress) and the Cycle Time. From these, calculate the expected Throughput Time. Also identify where a queue forms (that is, where the bottleneck is) and where there is idle time downstream.
 
-**Pillar applicabile:** La catena cliente-fornitore interno (Pillar 2). Il VSM non è solo una mappa di tempi e handoff. Per ogni step, dichiara chi è il cliente interno, cosa gli consegni e quale bisogno indiretto generi in lui. Questa è la lettura normativa del VSM.
+**Applicable pillar:** The internal customer-supplier chain (Pillar 2). The VSM is not only a map of times and handoffs. For each step, declare who the internal customer is, what you deliver to them and which indirect need you generate in them. This is the normative reading of the VSM.
 
-**Output:** Digital Value Stream Map con tempi, costi, handoff, muda e WIP per step. Contiene anche il bottleneck identificato e i segnali di variabilità qualitativa. Per ogni step include la matrice della catena interna (cliente / output / bisogno indiretto generato).
+**Output:** Digital Value Stream Map with times, costs, handoffs, muda and WIP per step. It also contains the identified bottleneck and the signals of qualitative variation. For each step it includes the internal chain matrix (customer / output / indirect need generated).
 
-## 10.3 CLEAN — Elimina i 9 Muda Digitali
+## 10.3 CLEAN — Eliminate the 9 Digital Muda
 
-Prima di aggiungere qualsiasi tecnologia, processo o strumento, elimina il muda. I 9 Muda Digitali adattano i 7 sprechi lean classici al contesto digitale enterprise. Aggiungono due muda specifici: il Talento Inutilizzato e la Perfection Trap.
+Before you add any technology, process or tool, eliminate the muda. The 9 Digital Muda adapt the 7 classic lean wastes to the digital enterprise context. They add two specific muda: Unused Talent and the Perfection Trap.
 
-**Legge applicabile:** Le Tre Leggi forniscono la diagnosi del muda strutturale. Il bottleneck è muda di throughput (riduce la capacità del sistema). L'alta variabilità amplifica il Waiting (muda #2). L'alto WIP allunga il throughput time. Quando elimini i 9 muda, verifica anche se l'intervento riduce variabilità o WIP, o sposta il bottleneck.
+**Applicable law:** The Three Laws give the diagnosis of structural muda. The bottleneck is throughput muda (it reduces the capacity of the system). High variation amplifies Waiting (muda #2). High WIP makes throughput time longer. When you eliminate the 9 muda, also check if the intervention reduces variation or WIP, or moves the bottleneck.
 
-| **Muda** | **Descrizione** | **Segnali** | **Bisogno indiretto associato** |
+| **Muda** | **Description** | **Signals** | **Associated indirect need** |
 | --- | --- | --- | --- |
-| **1. OVERPROCESSING** | Tool e processi più complessi del necessario. Report con 50 KPI quando ne servono 5. Architetture sovradimensionate. | "Abbiamo sempre fatto così." Tool che nessuno sa usare al 100%. Processi che richiedono un manuale. | Genera richieste di chiarimento, training su tool complessi, documentazione di processo. |
-| **2. WAITING** | Tempi morti tra decisione e azione. Approvazioni multiple. Silos organizzativi. Dipendenze non gestite. | Throughput time >> processing time. Email di sollecito. "Sto aspettando che mi rispondano..." | È il principale generatore: solleciti, status update, dashboard di tracking, escalation. |
-| **3. OVERPRODUCTION** | Report, dati, dashboard, output che nessuno usa. Meeting che non producono nulla. | Report automatici in archivio. Dashboard con 0 visualizzazioni. Meeting ricorrenti senza agenda. | Indirettamente: gli utenti ignorano gli output e chiedono un "report più semplice". |
-| **4. DEFECTS** | Rework (rilavorazione) causato da processi mal disegnati. Errori ripetitivi. Incidenti di sicurezza da configurazioni errate. | "L'abbiamo già corretto la settimana scorsa." Stessi errori. Incident ricorrenti. | Richieste di status sulla correzione, comunicazioni di scuse, follow-up. |
-| **5. MOTION** | Context switching (passaggio continuo da un'attività all'altra). Meeting inutili. Complessità organizzativa. Tempo speso a cercare informazioni invece che a usarle. | Più di 5 tool aperti. Più del 30% del tempo in meeting. "Non so dove trovare..." | Tipicamente no: è muda interno al team, non si manifesta come bisogno indiretto del cliente esterno. |
-| **6. INVENTORY** | Licenze software inutilizzate. Tech debt (debito tecnico) accumulato. Backlog infiniti. Progetti zombie. | Licenze pagate e non attivate. Backlog > 6 mesi. Progetti senza progressi da mesi. | Indirettamente: un backlog gonfio genera richieste di "a che punto è X?". |
-| **7. TRANSPORT** | Passaggi di mano non necessari. Duplicazione di informazioni tra sistemi. Dati copiati manualmente. | Copia-incolla tra sistemi. Handoff > 3 per processo. Info in 4 posti diversi. | Handoff multipli generano richieste di status update da chi ha consegnato. |
-| **8. UNUSED TALENT** | Persone senior su lavoro operativo ripetitivo. Competenze bloccate nei silos. Idee che muoiono perché "non è nel mio perimetro". | Senior su task da junior. "Non è di mia competenza." Nessuno chiede "perché lo facciamo?" | Tipicamente no: è muda interno organizzativo. |
-| **9. PERFECTION TRAP** | Cercare il prodotto perfetto invece dell'MVP. Feature che mancano sempre. Iterazioni infinite senza utenti reali. Sunk cost fallacy (continuare solo perché si è già speso). | "Manca solo questa feature." Progetti > 6 mesi senza utente reale. Specifiche in continuo cambiamento. | Rilasci lenti generano richieste continue di "quando arriva X?" e review di stato infinite. |
+| **1. OVERPROCESSING** | Tools and processes more complex than necessary. Reports with 50 KPIs when 5 are enough. Oversized architectures. | "We have always done it this way." Tools that nobody can use at 100%. Processes that require a manual. | Generates requests for clarification, training on complex tools, process documentation. |
+| **2. WAITING** | Idle time between decision and action. Multiple approvals. Organizational silos. Unmanaged dependencies. | Throughput time >> processing time. Reminder emails. "I am waiting for them to answer..." | It is the main generator: reminders, status updates, tracking dashboards, escalations. |
+| **3. OVERPRODUCTION** | Reports, data, dashboards, output that nobody uses. Meetings that produce nothing. | Automatic reports in the archive. Dashboards with 0 views. Recurring meetings without an agenda. | Indirectly: users ignore the outputs and ask for a "simpler report". |
+| **4. DEFECTS** | Rework (work done again) caused by badly designed processes. Repetitive errors. Security incidents from wrong configurations. | "We already fixed it last week." Same errors. Recurring incidents. | Status requests about the fix, apology communications, follow-up. |
+| **5. MOTION** | Context switching (continuous change from one activity to another). Unnecessary meetings. Organizational complexity. Time spent looking for information instead of using it. | More than 5 tools open. More than 30% of the time in meetings. "I do not know where to find..." | Typically no: it is muda internal to the team, it does not appear as an indirect need of the external customer. |
+| **6. INVENTORY** | Unused software licenses. Accumulated tech debt (technical debt). Endless backlogs. Zombie projects. | Licenses paid and not activated. Backlog > 6 months. Projects without progress for months. | Indirectly: a swollen backlog generates "what is the status of X?" requests. |
+| **7. TRANSPORT** | Unnecessary handoffs. Duplication of information between systems. Data copied manually. | Copy and paste between systems. Handoffs > 3 per process. Info in 4 different places. | Multiple handoffs generate status update requests from those who delivered. |
+| **8. UNUSED TALENT** | Senior people on repetitive operational work. Skills locked in silos. Ideas that die because "it is not in my scope". | Senior people on junior tasks. "It is not my responsibility." Nobody asks "why do we do it?" | Typically no: it is internal organizational muda. |
+| **9. PERFECTION TRAP** | Search for the perfect product instead of the MVP. Features that are always missing. Infinite iterations without real users. Sunk cost fallacy (to continue only because you have already spent). | "Only this feature is missing." Projects > 6 months without a real user. Specifications that change continuously. | Slow releases generate continuous "when does X arrive?" requests and infinite status reviews. |
 
-**Nota sull'8° e 9° muda:** Il Talento Inutilizzato è il classico 8° muda della scuola lean occidentale, aggiunto ai 7 originali di Ohno. Il DLF lo adatta al contesto digitale, dove l'AI rischia di amplificarlo. Se non liberi le persone per il pensiero di alto livello, l'automazione produce spreco più veloce. La Perfection Trap è un muda originale del DLF. Nasce da un'osservazione: nel digitale il ciclo di feedback non è fisico come nel manufacturing. Puoi quindi iterare all'infinito senza mai toccare la realtà.
+**Note on the 8th and 9th muda:** Unused Talent is the classic 8th muda of the Western lean school, added to Ohno's original 7. The DLF adapts it to the digital context, where AI risks amplifying it. If you do not free people for high-level thinking, automation produces waste faster. The Perfection Trap is an original muda of the DLF. It comes from an observation: in digital, the feedback cycle is not physical as in manufacturing. You can therefore iterate forever without ever touching reality.
 
-**Lettura della colonna "Bisogno indiretto associato".** I muda con bisogno indiretto sono particolarmente costosi perché generano muda di trazione: lavoro aggiuntivo che si attiva mentre il muda primario è in atto. **Aggredire questi muda dà un doppio dividendo: elimina il muda primario e fa sparire il lavoro di trazione conseguente.**
+**How to read the "Associated indirect need" column.** The muda with an indirect need are particularly expensive because they generate chase muda: additional work that starts while the primary muda is in progress. **An attack on these muda gives a double dividend: it eliminates the primary muda and makes the resulting chase work disappear.**
 
-## 10.4 FLOW — Ottimizza, digitalizza, automatizza
+## 10.4 FLOW — Optimize, digitize, automate
 
-Solo dopo aver pulito (principio CLEAN) e rispettando la Legge Zero, intervieni sul flusso.
+Intervene on the flow only after you have cleaned (CLEAN principle), and respect Law Zero.
 
-*Regola d'oro: Se il processo non funziona bene manualmente, automatizzarlo lo renderà solo un disastro più veloce.*
+*Golden rule: If the process does not work well manually, automation will only make it a faster disaster.*
 
-**Sequenza:** Semplifica → Standardizza → Automatizza → Migliora
+**Sequence:** Simplify → Standardize → Automate → Improve
 
-**Legge applicabile:** Tutte e tre le Leggi del Flusso (7.1, 7.2, 7.3) diventano criteri di prioritizzazione. Il primo intervento di FLOW aggredisce, in ordine di leva: il bottleneck (alza il throughput dell'intero processo); il WIP (accorcia il throughput time per Little); la variabilità (rende il throughput prevedibile e abbassa la sensibilità all'utilizzo).
+**Applicable law:** All three Laws of Flow (7.1, 7.2, 7.3) become prioritization criteria. The first FLOW intervention attacks, in order of leverage: the bottleneck (increases the throughput of the whole process); the WIP (shortens the throughput time, by Little's Law); variation (makes the throughput predictable and lowers the sensitivity to utilization).
 
-La matrice impatto/complessità ha quindi un criterio in più: tra due interventi a pari impatto/complessità, parti da quello che muove una di queste tre leve fisiche. È un'indicazione: se il contesto suggerisce altro, scrivi il motivo (Sez 3.3).
+The impact/complexity matrix therefore has one more criterion: between two interventions with equal impact/complexity, start with the one that moves one of these three physical levers. This is guidance: if the context suggests something else, write the reason (Sec. 3.3).
 
 ### 10.4.1 Pull system
 
-Una volta impostato il flusso, fai in modo che sia il cliente a tirare il valore dall'attività precedente, non il fornitore a spingerlo. È l'antidoto strutturale all'Overproduction (Muda #3) e una delle leve operative più potenti del lean.
+Once the flow is set up, let the customer pull the value from the previous activity, do not let the supplier push it. It is the structural antidote to Overproduction (Muda #3) and one of the most powerful operational levers of lean.
 
-**Cosa significa Pull nel digitale.**
+**What Pull means in digital.**
 
-- **Lavora su richiesta, non su previsione.** Non produrre feature che nessuno ha chiesto. Non aprire ticket "preventivamente". Non avviare progetti perché c'è capacità libera. Il trigger è la richiesta del cliente (interno o finale), non la disponibilità della risorsa.
+- **Work on request, not on forecast.** Do not produce features that nobody asked for. Do not open tickets "preventively". Do not start projects because there is free capacity. The trigger is the request of the customer (internal or final), not the availability of the resource.
 
-- **Lotti piccoli, rilasci frequenti.** Spingere lotti grandi al cliente è push. Rilasci piccoli e frequenti, allineati con il consumo del cliente, sono pull. La metrica è il *batch size* (dimensione del lotto): più è piccolo, più il sistema è pull.
+- **Small batches, frequent releases.** To push large batches to the customer is push. Small and frequent releases, aligned with the consumption of the customer, are pull. The metric is the *batch size* (the size of the batch): the smaller it is, the more the system is pull.
 
-- **Cap su WIP come pull naturale.** Un sistema con cap su WIP funziona automaticamente in pull: nessun nuovo item può entrare nello step finché il successivo non lo ha tirato. È la logica lean del kanban (cartellino, oggi spesso digitale) applicata a un sistema enterprise.
+- **Cap on WIP as natural pull.** A system with a cap on WIP works automatically in pull: no new item can enter the step until the next step has pulled one. It is the lean logic of the kanban (a card, today often digital) applied to an enterprise system.
 
-- **Feedback loop corti.** Il pull richiede di sapere cosa il cliente sta consumando *adesso*. Senza feedback continuo, il pull diventa un push basato su ipotesi, travestito da agile.
+- **Short feedback loops.** Pull requires you to know what the customer is consuming *now*. Without continuous feedback, pull becomes a push based on assumptions, disguised as agile.
 
-**Anti-pattern Pull comuni nel digitale:** roadmap pluriennali "spinte" dall'alto senza segnale di pull dal cliente; backlog grooming (revisione del backlog) che produce centinaia di item "in attesa di essere fatti" indipendentemente dalla richiesta; sviluppo basato su requisiti raccolti una volta e mai più validati; deploy "settimanali" indipendenti dal consumo del cliente.
+**Common Pull anti-patterns in digital:** multi-year roadmaps "pushed" from above without a pull signal from the customer; backlog grooming (review of the backlog) that produces hundreds of items "waiting to be done" independently of the request; development based on requirements collected once and never validated again; "weekly" deploys that are independent of the consumption of the customer.
 
-*Il pull non è una tecnica, è un cambio di prospettiva. Il sistema si attiva sulla domanda, non sulla disponibilità. Il cliente tira, il fornitore non spinge.*
+*Pull is not a technique, it is a change of perspective. The system starts on demand, not on availability. The customer pulls, the supplier does not push.*
 
-### 10.4.2 Standardizzazione
+### 10.4.2 Standardization
 
-Uno standard per definire standard. La standardizzazione è uno dei dispositivi fondamentali per ridurre la variabilità di processo. È quindi una precondizione strutturale per combinare alto flow e alto resource (vedi Pillar 3 + Matrice di Efficienza). Toyota la considera l'attività che permette il miglioramento continuo: senza uno standard di partenza, non c'è niente da migliorare.
+A standard to define standards. Standardization is one of the fundamental devices to reduce process variation. It is therefore a structural precondition to combine high flow and high resource (see Pillar 3 + Efficiency Matrix). Toyota considers it the activity that makes continuous improvement possible: without a starting standard, there is nothing to improve.
 
-**Cosa significa standardizzare nel digitale.**
+**What it means to standardize in digital.**
 
-- **Definisci la baseline.** Un processo standardizzato ha una baseline esplicita. Dice come si fa una code review e cosa contiene un ticket ben formato. Dice qual è il template di una Decision Record e qual è la sequenza standard per un incident di severity X. Senza baseline, ogni esecuzione è un caso a sé, con variabilità intrinseca al massimo.
+- **Define the baseline.** A standardized process has an explicit baseline. It says how to do a code review and what a well-formed ticket contains. It says what the template of a Decision Record is and what the standard sequence is for an incident of severity X. Without a baseline, each execution is a separate case, with intrinsic variation at its maximum.
 
-- **Lo standard è documentato e visibile.** Non basta che lo standard esista nelle teste: deve essere scritto, accessibile e referenziato. Esempi: un runbook (procedura operativa) condiviso, un playbook di response, un template di assessment.
+- **The standard is documented and visible.** It is not enough that the standard exists in people's heads: it must be written, accessible and referenced. Examples: a shared runbook (operational procedure), a response playbook, an assessment template.
 
-- **Lo standard è la base del miglioramento.** Quando un team migliora un processo, lo migliora *rispetto allo standard* e poi aggiorna lo standard. Senza questo ciclo, ogni miglioramento è personale e non si propaga.
+- **The standard is the base of improvement.** When a team improves a process, it improves it *against the standard* and then updates the standard. Without this cycle, each improvement is personal and does not spread.
 
-- **Standardizzare ≠ rigidità.** Lo standard non prescrive come fare le cose una volta per tutte. È il punto di partenza da cui si lavora per migliorare. Lo standard di oggi sarà obsoleto domani: è progettato per essere superato. L'impegno è verso il miglioramento, non verso lo standard corrente.
+- **To standardize ≠ rigidity.** The standard does not prescribe how to do things once and for all. It is the starting point from which you work to improve. The standard of today will be obsolete tomorrow: it is designed to be surpassed. The commitment is to improvement, not to the current standard.
 
-**Dove si applica la standardizzazione nel DLF.**
+**Where standardization applies in the DLF.**
 
-| **Dominio** | **Esempio di standard digitale** |
+| **Domain** | **Example of digital standard** |
 | --- | --- |
-| IT and Digital services delivery | Runbook di response per ogni severity; template di ticket; sequenza standard di handoff; pipeline standard di data ingestion; checklist di observability. |
-| Sviluppo software | Definition of Ready / of Done; template di user story; convenzioni di code review. |
-| Cybersecurity | Playbook di incident response; classificazione standard delle minacce; checklist di hardening. |
-| Decision-making | Template di Decision Record; matrice RACI standard (Responsible, Accountable, Consulted, Informed: chi fa cosa); sequenza di escalation. |
-| Formazione | Template di programma; checklist di transfer learning; metriche standard di applicazione. |
+| IT and Digital Service Delivery | Response runbook for each severity; ticket template; standard handoff sequence; standard data ingestion pipeline; observability checklist. |
+| Software development | Definition of Ready / of Done; user story template; code review conventions. |
+| Cybersecurity | Incident response playbook; standard classification of threats; hardening checklist. |
+| Decision-making | Decision Record template; standard RACI matrix (Responsible, Accountable, Consulted, Informed: who does what); escalation sequence. |
+| Training | Program template; transfer learning checklist; standard metrics of application. |
 
-**Anti-pattern di standardizzazione.** Standardizzare per controllo (per impedire deviazioni) anziché per ridurre variabilità (per liberare flow). Scrivere standard talmente dettagliati che diventano obsoleti il giorno dopo. Imporre standard dall'alto invece di costruirli con chi li applicherà. Non aggiornare mai gli standard, così che cristallizzino pratiche obsolete.
+**Standardization anti-patterns.** To standardize for control (to prevent deviations) instead of to reduce variation (to free the flow). To write standards so detailed that they become obsolete the next day. To impose standards from above instead of building them with the people who will apply them. To never update the standards, so that they crystallize obsolete practices.
 
-*Lo standard è il punto fermo da cui si parte per migliorare. Se l'organizzazione non ha standard, non sa misurare i miglioramenti e quindi non sa se sta migliorando.*
+*The standard is the fixed point from which you start to improve. If the organization has no standards, it cannot measure improvements and therefore does not know if it is improving.*
 
-### 10.4.3 Gestire la complessità esponenziale del FLOW
+### 10.4.3 Manage the exponential complexity of FLOW
 
-La complessità di applicare il FLOW può crescere in modo esponenziale rispetto alla complessità del processo. Per questo il DLF propone un approccio strutturato:
+The complexity of applying FLOW can grow exponentially compared with the complexity of the process. For this reason the DLF proposes a structured approach:
 
-**1. Matrice di prioritizzazione bottleneck-aware (che tiene conto del bottleneck).** Classifica ogni intervento sul flow su due assi: impatto sul valore (basso→alto) e complessità di intervento (bassa→alta). Parti dal quadrante alto impatto + bassa complessità (quick win lean). Per scegliere i candidati usa prima il Pareto (regola 80-20): poche cause generano di solito la maggior parte dell'effetto. Regola aggiuntiva: a parità di quadrante, preferisci l'intervento che muove bottleneck, WIP o variabilità.
+**1. Bottleneck-aware prioritization matrix (it takes the bottleneck into account).** Classify each intervention on the flow on two axes: impact on value (low→high) and complexity of intervention (low→high). Start from the quadrant high impact + low complexity (lean quick wins). To choose the candidates, first use Pareto (80-20 rule): a few causes usually generate most of the effect. Additional rule: in the same quadrant, prefer the intervention that moves bottleneck, WIP or variation.
 
-**2. Segmentazione del value stream.** Non ottimizzare mai il flow di un processo intero in un colpo. Dividi il value stream in segmenti. Ottimizza un segmento alla volta, misura, poi passa al successivo. Parti dal bottleneck: è il segmento dove l'intervento avrà più leva.
+**2. Segmentation of the value stream.** Never optimize the flow of a whole process all at once. Divide the value stream into segments. Optimize one segment at a time, measure, then go to the next. Start from the bottleneck: it is the segment where the intervention will have the most leverage.
 
-**3. AI come acceleratore lean.** Integra l'AI solo dove il processo è già pulito e il valore è chiaro. Automatizza ciò che è ripetitivo, standardizzato e a basso valore cognitivo. Usala anche per aprire capacità che oggi mancano (Sez 12.4). Usa l'AI per accelerare MVP, prototipi, requisiti, user stories, test case, ma solo su processi già semplificati. Attenzione: se metti l'AI a valle del bottleneck, non muovi nulla. Se la metti SUL bottleneck, e quel bottleneck è un'attività cognitiva ripetibile, allora muovi il throughput.
+**3. AI as a lean accelerator.** Integrate AI only where the process is already clean and the value is clear. Automate what is repetitive, standardized and of low cognitive value. Use it also to open capabilities that are missing today (Sec. 12.4). Use AI to accelerate MVPs, prototypes, requirements, user stories, test cases, but only on processes that are already simplified. Caution: if you put AI downstream of the bottleneck, you move nothing. If you put it ON the bottleneck, and that bottleneck is a repeatable cognitive activity, then you move the throughput.
 
-## 10.5 KAIZEN — Miglioramento continuo a cicli brevi
+## 10.5 KAIZEN — Continuous improvement in short cycles
 
-**Il miglioramento non è un progetto, è un'abitudine.** Il DLF struttura il Kaizen in sprint di 2 settimane con rituali definiti.
+**Improvement is not a project, it is a habit.** The DLF structures Kaizen in sprints of 2 weeks with defined rituals.
 
-**Legge applicabile:** Ogni sprint Kaizen misura il delta su almeno una delle tre metriche fisiche del flusso: variazione del WIP, movimento del bottleneck (eliminato? spostato altrove? di quanto?) o riduzione della variabilità percepita (qualitativa). Il DLI composito sintetizza, ma queste sono le metriche di fisica del processo da tenere sotto controllo sprint su sprint.
+**Applicable law:** Each Sprint Kaizen measures the delta on at least one of the three physical metrics of flow: change of the WIP, movement of the bottleneck (eliminated? moved elsewhere? by how much?) or reduction of the perceived variation (qualitative). The composite DLI summarizes, but these are the process physics metrics to keep under control sprint after sprint.
 
-### 10.5.1 Struttura dello Sprint Kaizen (2 settimane)
+### 10.5.1 Structure of the Sprint Kaizen (2 weeks)
 
-**Rituale di apertura — Sprint Planning (1h).** Scrivi l'obiettivo dello sprint in una frase. Scegli 1-3 interventi concreti con owner. Definisci le metriche di successo prima di partire. Collega lo sprint al DLI (Digital Lean Index) e indica quale delle tre leve fisiche (bottleneck/WIP/variabilità) aggredisce. Indica il movimento atteso sulla Matrice di Efficienza. Dichiara la dashboard di flow dello sprint e le soglie di anomaly detection (Pillar 5).
+**Opening ritual — Sprint Planning (1h).** Write the goal of the sprint in one sentence. Choose 1-3 concrete interventions with an owner. Define the success metrics before you start. Link the sprint to the DLI (Digital Lean Index) and state which of the three physical levers (bottleneck/WIP/variation) it attacks. State the expected movement on the Efficiency Matrix. Declare the flow dashboard of the sprint and the anomaly detection thresholds (Pillar 5).
 
-**Rituale settimanale — Monday Stand-up (15 min).** Cosa è stato fatto? Cosa faremo questa settimana? Quali blocchi e dipendenze ci sono? Aggiorna rapidamente le metriche. Verifica la dashboard di flow: il flow sta deviando? Sono scattate soglie? Cosa hanno attivato?
+**Weekly ritual — Monday Stand-up (15 min).** What was done? What will we do this week? Which blockers and dependencies are there? Update the metrics quickly. Check the flow dashboard: is the flow deviating? Did any thresholds fire? What did they trigger?
 
-**Rituale di chiusura — Sprint Review + Retrospettiva (1h).** Confronta i risultati con gli obiettivi (con dati). Raccogli le lesson learned: cosa ha funzionato, cosa no, cosa cambiamo. Aggiorna il DLI. Definisci il prossimo sprint. Standardizza: cosa di questo sprint diventa nuovo standard? Cosa va aggiornato nei runbook/template?
+**Closing ritual — Sprint Review + Retrospective (1h).** Compare the results with the goals (with data). Collect the lessons learned: what worked, what did not, what we change. Update the DLI. Define the next sprint. Standardize: what from this sprint becomes the new standard? What must be updated in the runbooks/templates?
 
-**Principio fondamentale:** affettare l'elefante. Nessun intervento deve essere più grande di ciò che un team può completare in 2 settimane. Se è più grande, spezzalo.
+**Fundamental principle:** slice the elephant. An intervention must not be larger than what a team can complete in 2 weeks. If it is larger, split it.
 
-### 10.5.2 La capacità evolutiva — il terzo livello del miglioramento
+### 10.5.2 Evolutionary capacity — the third level of improvement
 
-**Tre livelli di capacità organizzativa di miglioramento:**
+**Three levels of organizational capacity for improvement:**
 
-| **Livello** | **Cosa è** | **Come si vede nel DLF** |
+| **Level** | **What it is** | **How you see it in the DLF** |
 | --- | --- | --- |
-| **1. Capacità di produzione routinaria** | L'organizzazione sa eseguire bene il processo standard. Le persone fanno il proprio lavoro con qualità adeguata. | Processo esistente, runbook seguiti, output prodotti. È il punto di partenza dell'assessment. |
-| **2. Capacità di apprendimento routinario (kaizen)** | L'organizzazione sa migliorare il processo. Cicli regolari di osservazione, miglioramento, standardizzazione. | Sprint Kaizen, retrospettive, DLI sprint-su-sprint, aggiornamento standard. |
-| **3. Capacità evolutiva, capacità di costruire capacità** | L'organizzazione sa costruire la propria capacità di migliorare. Crea le condizioni perché il kaizen diventi sistemico, autonomo, replicabile. | Practitioner che formano altri practitioner. Pillar 5 (Jidoka) che diventa cultura, non rituale. Il DLF non è più applicato, ma vissuto. |
+| **1. Routine production capacity** | The organization can execute the standard process well. People do their work with adequate quality. | Existing process, runbooks followed, outputs produced. It is the starting point of the assessment. |
+| **2. Routine learning capacity (kaizen)** | The organization can improve the process. Regular cycles of observation, improvement, standardization. | Sprint Kaizen, retrospectives, DLI sprint after sprint, update of standards. |
+| **3. Evolutionary capacity, the capacity to build capacity** | The organization can build its own capacity to improve. It creates the conditions for kaizen to become systemic, autonomous, replicable. | Practitioners who train other practitioners. Pillar 5 (Jidoka) that becomes culture, not ritual. The DLF is no longer applied, but lived. |
 
-Il KAIZEN del DLF non si esaurisce al livello 2. L'obiettivo finale è il livello 3: **"imparare a pescare, non catturare il pesce più grosso"**. La misura del successo del DLF non è quanti sprint produce o quanto sale il DLI. È se l'organizzazione diventa capace di migliorarsi da sola, senza più bisogno di un practitioner esterno o di un framework esplicito da applicare.
+The KAIZEN of the DLF does not end at level 2. The final objective is level 3: **"learn to fish, do not catch the biggest fish"**. The measure of the success of the DLF is not how many sprints it produces or how much the DLI goes up. It is whether the organization becomes able to improve by itself, with no more need for an external practitioner or for an explicit framework to apply.
 
-Operativamente, questo cambia il ruolo del practitioner DLF nel tempo. All'inizio, il practitioner *guida* l'assessment, *conduce* gli sprint, *misura* il DLI. Man mano che l'organizzazione assorbe il framework, il practitioner *forma* altre persone interne a condurlo e *si fa da parte*. Infine *misura solo se l'organizzazione continua a migliorarsi senza il suo intervento*. Quando questo accade, il DLF ha raggiunto il livello 3.
+Operationally, this changes the role of the DLF practitioner over time. At the start, the practitioner *guides* the assessment, *leads* the sprints, *measures* the DLI. As the organization absorbs the framework, the practitioner *trains* other internal people to lead it and *steps aside*. Finally, the practitioner *measures only if the organization continues to improve without their intervention*. When this happens, the DLF has reached level 3.
 
-*Il successo finale del framework è la propria obsolescenza. Non è un paradosso, è una conseguenza. Se il framework è vivo nell'organizzazione, l'organizzazione non ha più bisogno di applicarlo come framework esterno: lo ha incarnato. È l'unico modo in cui il lean thinking è veramente vivo.*
+*The final success of the framework is its own obsolescence. It is not a paradox, it is a consequence. If the framework is alive in the organization, the organization no longer needs to apply it as an external framework: it has embodied it. It is the only way in which lean thinking is really alive.*
 
 # 11. Digital Lean Index (DLI)
 
-Il Digital Lean Index è un indice composito che misura la "salute lean" di un processo o di un'organizzazione. Serve come baseline da cui partire e come KPI per misurare il progresso sprint su sprint.
+The Digital Lean Index is a composite index that measures the "lean health" of a process or of an organization. It is the baseline from which you start and the KPI that measures progress sprint after sprint.
 
-## 11.1 Le 4 dimensioni del DLI
+## 11.1 The 4 dimensions of the DLI
 
-| **Dimensione** | **Cosa misura** | **Come si calcola** | **Range** |
+| **Dimension** | **What it measures** | **How to calculate it** | **Range** |
 | --- | --- | --- | --- |
-| **Waste Score** | Quanti dei 9 muda sono presenti e con che intensità | Assessment su ciascun muda (0=assente, 1=lieve, 2=moderato, 3=grave). Somma dei 9 punteggi. | 0 (pulito) → 27 (critico) |
-| **Flow Ratio** | Quanto del throughput time è effettivamente lavoro vs. attesa | Tempo a valore / Tempo totale del processo end-to-end × 100 | 0% → 100% (ideale) |
-| **Complexity Score** | Numero di tool, handoff, approvazioni, dipendenze nel processo | Conteggio ponderato: tool ×1 + handoff ×2 + livelli approvazione ×3 + dipendenze esterne ×2 | 0 (semplice) → illimitato |
-| **Value Alignment** | Quanto ogni attività è collegata a un outcome misurabile per il cliente/utente | % di attività nel processo con collegamento diretto a un outcome di valore definito | 0% → 100% (ideale) |
+| **Waste Score** | How many of the 9 muda are present and with what intensity | Assessment of each muda (0=absent, 1=minor, 2=moderate, 3=severe). Sum of the 9 scores. | 0 (clean) → 27 (critical) |
+| **Flow Ratio** | How much of the throughput time is actual work vs. waiting | Actual work time / Total time of the end-to-end process × 100 | 0% → 100% (ideal) |
+| **Complexity Score** | Number of tools, handoffs, approvals, dependencies in the process | Weighted count: tools ×1 + handoffs ×2 + approval levels ×3 + external dependencies ×2 | 0 (simple) → unlimited |
+| **Value Alignment** | How much each activity is connected to a measurable outcome for the customer/user | % of activities in the process with a direct connection to a defined value outcome | 0% → 100% (ideal) |
 
-## 11.2 Calcolo del DLI composito
+## 11.2 Calculation of the composite DLI
 
-Il DLI composito sintetizza le 4 dimensioni in un unico punteggio su scala 0–100.
+The composite DLI summarizes the 4 dimensions in a single score on a 0–100 scale.
 
-**DLI = (Waste Score normalizzato × 0.30) + (Flow Ratio × 0.30) + (Complexity Score normalizzato inverso × 0.20) + (Value Alignment × 0.20)**
+**DLI = (Normalized Waste Score × 0.30) + (Flow Ratio × 0.30) + (Inverse normalized Complexity Score × 0.20) + (Value Alignment × 0.20)**
 
-Dove:
+Where:
 
-- **Waste Score normalizzato:** (1 – Waste Score / 27) × 100. Più basso il Waste Score, più alto il punteggio.
+- **Normalized Waste Score:** (1 – Waste Score / 27) × 100. The lower the Waste Score, the higher the score.
 
-- **Complexity Score normalizzato inverso:** definisci un benchmark di riferimento per il tipo di processo (es. max 50 punti per un processo IT standard), poi calcola: (1 – Score / Benchmark) × 100. Se lo Score supera il Benchmark, il risultato è 0. Usa lo stesso Benchmark in ogni ricalcolo, altrimenti i risultati non si confrontano.
+- **Inverse normalized Complexity Score:** define a reference benchmark for the type of process (e.g. max 50 points for a standard IT process), then calculate: (1 – Score / Benchmark) × 100. If the Score is higher than the Benchmark, the result is 0. Use the same Benchmark in every recalculation. Otherwise the results cannot be compared.
 
-## 11.3 Interpretazione
+## 11.3 Interpretation
 
-Le soglie orientano, non decidono. Due processi con lo stesso DLI possono richiedere azioni opposte: leggi le quattro dimensioni, la frontiera raggiungibile e il contesto. Vicino a una soglia, conta la direzione più del numero.
+The thresholds steer, they do not decide. Two processes with the same DLI can need opposite actions: read the four dimensions, the reachable frontier and the context. Near a threshold, the direction is more important than the number.
 
-| **DLI Range** | **Stato** | **Azione tipica** |
+| **DLI Range** | **Status** | **Typical action** |
 | --- | --- | --- |
-| **0–30** | Critico — muda sistemico, flow bloccato | Intervento urgente. Sprint Kaizen focalizzati su quick win. |
-| **31–55** | In difficoltà — muda significativo, flow parziale | Assessment completo dei 9 muda. Piano di remediation. |
-| **56–75** | In progresso — miglioramenti visibili, spazio di ottimizzazione | Kaizen continuo. Focus su FLOW e Value Alignment. |
-| **76–100** | Eccellente — processo lean, valore chiaro, spreco minimo | Mantenimento e innovazione. Condivisione come best practice. |
+| **0–30** | Critical — systemic muda, blocked flow | Urgent intervention. Sprint Kaizen focused on quick wins. |
+| **31–55** | Struggling — significant muda, partial flow | Complete assessment of the 9 muda. Remediation plan. |
+| **56–75** | In progress — visible improvements, room for optimization | Continuous kaizen. Focus on FLOW and Value Alignment. |
+| **76–100** | Excellent — lean process, clear value, minimum waste | Maintenance and innovation. Sharing as a best practice. |
 
-## 11.4 Valutazione quantitativa del DLI
+## 11.4 Quantitative assessment of the DLI
 
-Oltre alla valutazione qualitativa (0-3 per muda), il DLI prevede metriche quantitative concrete per ciascuna dimensione. Queste metriche rendono il DLI misurabile, confrontabile nel tempo e difendibile davanti agli stakeholder.
+In addition to the qualitative assessment (0-3 for each muda), the DLI includes concrete quantitative metrics for each dimension. These metrics make the DLI measurable, comparable over time and defensible in front of stakeholders.
 
-**Waste Score - Metriche quantitative per muda:** per ogni muda, affianca alla valutazione qualitativa (0-3) almeno una metrica misurabile. Esempi: Overprocessing = numero di step nel processo vs. step a valore; Waiting = % del throughput time in attesa vs. in lavorazione; Overproduction = % di report/dashboard con zero visualizzazioni in 30 giorni; Defects = tasso di rework (% task riaperti entro 7 giorni); Motion = ore/settimana in meeting vs. ore in lavoro produttivo; Inventory = % licenze software attive vs. pagate, età media del backlog; Transport = numero di handoff per processo end-to-end; Unused Talent = % tempo senior su task operativi vs. strategici; Perfection Trap = numero di rilasci negli ultimi 90 giorni, tempo medio dal primo commit al primo utente reale.
+**Waste Score - Quantitative metrics for each muda:** for each muda, add at least one measurable metric to the qualitative assessment (0-3). Examples: Overprocessing = number of steps in the process vs. value-adding steps; Waiting = % of throughput time in waiting vs. in processing; Overproduction = % of reports/dashboards with zero views in 30 days; Defects = rework rate (% of tasks reopened within 7 days); Motion = hours/week in meetings vs. hours in productive work; Inventory = % of active vs. paid software licenses, average age of the backlog; Transport = number of handoffs for each end-to-end process; Unused Talent = % of senior time on operational vs. strategic tasks; Perfection Trap = number of releases in the last 90 days, average time from the first commit to the first real user.
 
-**Flow Ratio - Calcolo operativo:** misura il throughput time end-to-end del processo (dal trigger, l'evento che lo avvia, alla conclusione). Scomponilo in tempo di lavoro effettivo (processing time) e tempo di attesa/coda (waiting time). Flow Ratio = processing time / throughput time × 100. Per convenzione conta tutto il lavoro effettivo, anche quello non a valore: il lavoro non a valore si legge nel Value Alignment e nel Waste Score. Esempio: un processo di incident response ha throughput time di 8 ore. Di queste, 2 ore sono lavoro effettivo e 6 ore sono attesa (escalation, approvazioni, handoff). Flow Ratio = 2/8 = 25%. Obiettivo: alzalo rispetto alla baseline eliminando le attese. Non c'è una soglia uguale per tutti: scegli il target in base al processo e alla frontiera raggiungibile.
+**Flow Ratio - Operational calculation:** measure the end-to-end throughput time of the process (from the trigger, the event that starts it, to the conclusion). Break it down into actual work time (processing time) and waiting/queue time (waiting time). Flow Ratio = processing time / throughput time × 100. By convention, count all the actual work, also the work that does not add value: you read the work that does not add value in the Value Alignment and in the Waste Score. Example: an incident response process has a throughput time of 8 hours. Of these, 2 hours are actual work and 6 hours are waiting (escalations, approvals, handoffs). Flow Ratio = 2/8 = 25%. Objective: increase it compared to the baseline by eliminating the waits. There is no threshold that is the same for all: choose the target based on the process and on the reachable frontier.
 
-**Complexity Score - Calcolo ponderato:** conta gli elementi di complessità: (numero di tool coinvolti × 1) + (numero di handoff × 2) + (livelli di approvazione × 3) + (dipendenze esterne × 2). Esempio: un processo con 6 tool, 4 handoff, 3 livelli di approvazione e 2 dipendenze esterne = 6 + 8 + 9 + 4 = 27. Benchmark suggeriti: processo semplice < 15, processo medio 15-30, processo complesso > 30. Normalizzazione: (1 – Score / Benchmark max) × 100, con minimo 0.
+**Complexity Score - Weighted calculation:** count the elements of complexity: (number of tools involved × 1) + (number of handoffs × 2) + (approval levels × 3) + (external dependencies × 2). Example: a process with 6 tools, 4 handoffs, 3 approval levels and 2 external dependencies = 6 + 8 + 9 + 4 = 27. Suggested benchmarks: simple process < 15, medium process 15-30, complex process > 30. Normalization: (1 – Score / Benchmark max) × 100, with a minimum of 0.
 
-**Value Alignment - Calcolo operativo:** classifica ogni attività del processo in uno di tre tipi. Tipo A: collegata direttamente a un outcome di valore per il cliente/utente. Tipo B: necessaria ma non a valore (compliance, governance). Tipo C: non a valore e non necessaria (muda puro). Value Alignment = (attività tipo A / totale attività) × 100. Esempio: processo con 20 attività di cui 8 tipo A, 7 tipo B, 5 tipo C. Value Alignment = 8/20 = 40%. Le attività tipo C sono candidate immediate per l'eliminazione.
+**Value Alignment - Operational calculation:** classify each activity of the process as one of three types. Type A: connected directly to a value outcome for the customer/user. Type B: necessary but not value-adding (compliance, governance). Type C: not value-adding and not necessary (pure muda). Value Alignment = (type A activities / total activities) × 100. Example: a process with 20 activities, of which 8 are type A, 7 type B, 5 type C. Value Alignment = 8/20 = 40%. Type C activities are immediate candidates for elimination.
 
-## 11.5 Le tre metriche di fisica del flusso
+## 11.5 The three flow physics metrics
 
-Oltre alle 4 dimensioni del DLI, il framework introduce tre metriche aggiuntive di fisica del flusso. Il practitioner le raccoglie nel Value Stream Map (Step 2 dell'assessment) e le usa per orientare il piano di intervento (Step 5):
+In addition to the 4 dimensions of the DLI, the framework introduces three more metrics of flow physics. The practitioner collects them in the Value Stream Map (Step 2 of the assessment) and uses them to guide the intervention plan (Step 5):
 
-| **Metrica** | **Cosa misura** | **Come si raccoglie** | **Natura** |
+| **Metric** | **What it measures** | **How to collect it** | **Nature** |
 | --- | --- | --- | --- |
-| **WIP per step** | Unità di flusso in coda o in lavorazione contemporaneamente per ciascuno step | Conteggio osservazionale al momento dell'assessment | Quantitativa |
-| **Bottleneck identificato** | Quale step è il bottleneck del processo | Osservazione di code in entrata + tempi morti in uscita | Qualitativa-osservazionale |
-| **Variabilità percepita** | Quanto i tempi di arrivo e di lavorazione variano | Domande strutturate ("i tempi sono stabili o variano?", "gli arrivi sono prevedibili o a picchi?") | Qualitativa dichiarata |
+| **WIP per step** | Flow units in the queue or in processing at the same time for each step | Count by observation at the time of the assessment | Quantitative |
+| **Bottleneck identified** | Which step is the bottleneck of the process | Observation of incoming queues + idle time after the step | Qualitative, by observation |
+| **Perceived variation** | How much the arrival times and the processing times vary | Structured questions ("are the times stable or do they vary?", "are the arrivals predictable or in peaks?") | Qualitative, declared |
 
-Queste tre metriche non entrano nel calcolo del DLI composito (la formula resta invariata), ma:
+These three metrics are not part of the calculation of the composite DLI (the formula does not change), but:
 
-- Orientano il piano di intervento (Step 5): di norma il primo intervento dello sprint successivo aggredisce bottleneck, WIP o variabilità, in quest'ordine di priorità. Se manca la dashboard di flow, introducila prima (vedi 11.7).
+- They guide the intervention plan (Step 5): normally the first intervention of the next sprint attacks bottleneck, WIP or variation, in this order of priority. If the flow dashboard is missing, introduce it first (see 11.7).
 
-- Diventano metriche di sprint Kaizen: ogni sprint dichiara su quale delle tre leve fisiche sta agendo e misura il delta a chiusura.
+- They become Sprint Kaizen metrics: each sprint declares on which of the three physical levers it acts and measures the delta at closure.
 
-- Spiegano i risultati del DLI: se il Flow Ratio è basso, le tre metriche spiegano perché: bottleneck stretto, WIP alto, alta variabilità.
+- They explain the DLI results: if the Flow Ratio is low, the three metrics explain why: tight bottleneck, high WIP, high variation.
 
-- Determinano la frontiera raggiungibile nella matrice di efficienza (vedi 7.5.2): la variabilità qualitativa rilevata è il parametro chiave che limita lo spazio strategico accessibile.
+- They determine the reachable frontier in the Efficiency Matrix (see 7.5.2): the qualitative variation observed is the key parameter that limits the accessible strategic space.
 
-## 11.6 Layer di posizionamento sulla Matrice di Efficienza
+## 11.6 Positioning layer on the Efficiency Matrix
 
-Il DLI composito misura la "salute lean" del processo su scala 0-100. La Matrice di Efficienza (Pillar 3, Sezione 7.5) posiziona il processo sui due assi indipendenti flow × resource. Sono strumenti complementari. Il DLI dice quanto sei lean nelle 4 dimensioni. La matrice dice dove sei oggi e dove vuoi arrivare.
+The composite DLI measures the "lean health" of the process on a 0-100 scale. The Efficiency Matrix (Pillar 3, Section 7.5) positions the process on the two independent axes flow × resource. They are complementary tools. The DLI says how lean you are in the 4 dimensions. The matrix says where you are today and where you want to go.
 
-### 11.6.1 Cosa contiene il Report DLI
+### 11.6.1 What the DLI Report contains
 
-Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer di posizionamento strategico e un layer di visibilità del flusso:
+In addition to the composite DLI and the metrics of the dimensions, the Report contains a strategic positioning layer and a flow visibility layer:
 
-| **Elemento** | **Cosa contiene** |
+| **Element** | **What it contains** |
 | --- | --- |
-| **Posizione attuale sulla matrice** | Quadrante (Deserto/Isole/Oceano/Stato Perfetto) + valutazione qualitativa alto/basso su entrambi gli assi. |
-| **Quadrante target** | Dichiarato dal management nello Step 0B dell'assessment (l'"ambizione" strategica: strategia operativa, non d'impresa, vedi Sez 7.5.4). Se è provvisorio, va confermato prima di scegliere le azioni. |
-| **Vettore di movimento** | Da quadrante attuale a quadrante target. Indica la natura del cambio richiesto. |
-| **Frontiera raggiungibile** | Dato il livello di variabilità qualitativa rilevato, qual è il tetto realisticamente raggiungibile nel quadrante target. Es: "Variabilità alta → Stato Perfetto inaccessibile; vertice realistico dell'Oceano è qualitativamente attorno a 65/100." |
-| **DLI interpretato** | DLI composito (numero 0-100) letto come % della frontiera raggiungibile, non % dell'ideale teorico. Es: "DLI 56 su frontiera 75 → 75% della frontiera realistica." |
-| **Azioni matrice-aware** (coerenti con la matrice) | Indicazioni concrete prodotte dalla coppia (attuale, target) — vedi tabella della Sezione 7.5.5 e 11.7. |
-| **Visibilità del flusso (Pillar 5)** | Valutazione qualitativa Jidoka digitale: presenza/assenza di dashboard di flow real-time, anomaly detection con soglie, potere di stop-the-line, quality gate built-in. Espressa come componente qualitativa del Report (non entra nella formula del DLI composito). |
-| **Tre fonti di inefficienza dominanti** | Quale delle tre fonti (lungo throughput time / WIP alto / molti riavvii) sta generando la maggior parte dei muda osservati. Lettura causale che orienta lo Step 5 verso la fonte, non solo verso i sintomi. |
+| **Current position on the matrix** | Quadrant (Desert/Islands/Ocean/Perfect State) + qualitative high/low assessment on both axes. |
+| **Target quadrant** | Declared by management in Step 0B of the assessment (the strategic "ambition": operational strategy, not business strategy, see Sec. 7.5.4). If it is provisional, it must be confirmed before you choose the actions. |
+| **Movement vector** | From the current quadrant to the target quadrant. It shows the nature of the change required. |
+| **Reachable frontier** | Given the level of qualitative variation observed, the ceiling that is realistically reachable in the target quadrant. E.g.: "High variation → Perfect State not accessible; the realistic top of the Ocean is qualitatively around 65/100." |
+| **Interpreted DLI** | Composite DLI (number 0-100) read as a % of the reachable frontier, not as a % of the theoretical ideal. E.g.: "DLI 56 on frontier 75 → 75% of the realistic frontier." |
+| **Matrix-aware actions** (consistent with the matrix) | Concrete guidance produced by the pair (current, target) — see the table in Section 7.5.5 and 11.7. |
+| **Flow visibility (Pillar 5)** | Qualitative Digital Jidoka assessment: presence/absence of real-time flow dashboards, anomaly detection with thresholds, power to stop the line, built-in quality gates. Expressed as a qualitative component of the Report (it is not part of the formula of the composite DLI). |
+| **Dominant source of inefficiency** | Which of the three sources (long throughput time / high WIP / many restarts) generates most of the muda observed. A causal reading that guides Step 5 toward the source, not only toward the symptoms. |
 
-*Il DLI è un termometro generale. La matrice è il quadrante strategico. Le tre metriche di fisica del flusso spiegano la causa meccanica. Il layer Jidoka dice se il processo è osservabile mentre funziona. Le tre fonti di inefficienza dicono dove intervenire. Insieme dicono dove sei, dove vuoi andare e cosa ti tiene fermo.*
+*The DLI is a general thermometer. The matrix is the strategic dial. The three flow physics metrics explain the mechanical cause. The Jidoka layer says if the process is observable while it operates. The three sources of inefficiency say where to intervene. Together they say where you are, where you want to go and what holds you back.*
 
-## 11.7 Le azioni nello Step 5
+## 11.7 The actions in Step 5
 
-**Lo Step 5 dell'Assessment DLI (piano di intervento) produce questi elementi:**
+**Step 5 of the DLI Assessment (intervention plan) produces these elements:**
 
-- Le 3 azioni prioritarie sui 9 muda, scelte con il Pareto (regola 80-20) tra le cause con l'effetto maggiore.
+- The 3 priority actions on the 9 muda, chosen with Pareto (80-20 rule) among the causes with the largest effect.
 
-- La leva fisica del flusso impattata dalla prima azione: bottleneck → WIP → variabilità.
+- The physical flow lever impacted by the first action: bottleneck → WIP → variation.
 
-- Le azioni matrice-aware in funzione della transizione di quadrante.
+- The matrix-aware actions, based on the quadrant transition.
 
-- Le azioni fonte-aware (sulla fonte di inefficienza). Identifica la fonte dominante (lungo throughput time / WIP alto / molti riavvii). Dai priorità agli interventi che agiscono sulla fonte, non solo sui sintomi.
+- The source-aware actions (on the source of inefficiency). Identify the dominant source (long throughput time / high WIP / many restarts). Give priority to the interventions that act on the source, not only on the symptoms.
 
-- Le azioni Jidoka-aware (sulla visibilità del flusso): ogni sprint ha una dashboard di flow e almeno una soglia di anomaly detection attiva. Se mancano, di norma la prima azione dello sprint è introdurle. In caso di urgenza basta la visibilità minima (Sez 9.3).
+- The Jidoka-aware actions (on flow visibility): each sprint has a flow dashboard and at least one active anomaly detection threshold. If they are missing, normally the first action of the sprint is to introduce them. If the case is urgent, minimum visibility is enough (Sec. 9.3).
 
-- Le azioni sui warning dello Step 2 (Metodo, Causa radice): se un warning è acceso, almeno uno dei tre interventi agisce sulla sua causa.
+- The actions on the warnings of Step 2 (Method, Root cause): if a warning is raised, at least one of the three interventions acts on its cause.
 
-- La dichiarazione della frontiera raggiungibile come tetto realistico del DLI nel quadrante target.
+- The declaration of the reachable frontier as the realistic ceiling of the DLI in the target quadrant.
 
-**Come si combinano questi criteri.** Non sono sette obblighi separati. Un solo intervento può rispondere a più criteri. Usali in quest'ordine:
+**How these criteria combine.** They are not seven separate obligations. A single intervention can meet more than one criterion. Use them in this order:
 
-1. **Vedere.** Controlla che la visibilità minima del flusso esista.
-2. **Scegliere.** Con il Pareto trova le poche cause che pesano di più. Aggiungi i rischi gravi, anche se sono rari.
-3. **Ordinare.** Parti dal bottleneck, poi WIP, poi variabilità.
-4. **Confrontare.** Tra due interventi simili, preferisci quello che agisce sulla fonte dominante, è coerente con il quadrante target ed elimina un muda con bisogno indiretto.
-5. **Ragionare.** Chiedi: "Cosa sappiamo di questo caso che i criteri non dicono?". La risposta può cambiare l'ordine: scrivi il motivo.
+1. **See.** Check that the minimum flow visibility exists.
+2. **Choose.** With Pareto, find the few causes that have the most weight. Add the serious risks, even if they are rare.
+3. **Order.** Start from the bottleneck, then WIP, then variation.
+4. **Compare.** Between two similar interventions, prefer the one that acts on the dominant source, is consistent with the target quadrant and eliminates a muda with an indirect need.
+5. **Reason.** Ask: "What do we know about this case that the criteria do not say?". The answer can change the order: write the reason.
 
-# 12. Applicazione per Dominio
+# 12. Application by Domain
 
-Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transversal layer di orchestrazione (12.5). I tracks sono cantieri specialistici day-to-day (di lavoro quotidiano). Il transversal layer si usa quando un'iniziativa end-to-end attraversa più tracks. La struttura (Legge Zero, Catena cliente-fornitore interno, Bisogni, VALUE/STREAM/CLEAN/FLOW/KAIZEN) è la stessa per tutti: cambia il contenuto applicato.
+The DLF applies to 4 specialist operational tracks (12.1-12.4) and to 1 transversal layer of orchestration (12.5). The tracks are day-to-day specialist work areas (daily work). Use the transversal layer when an end-to-end initiative crosses more than one track. The structure (Law Zero, Internal customer-supplier chain, Needs, VALUE/STREAM/CLEAN/FLOW/KAIZEN) is the same for all: the content applied changes.
 
-***Nota di scope: oggi il DLF è focalizzato su questi 4 + 1. Le prossime versioni si estenderanno ad altri operational tracks e transversal layers.***
+***Scope note: today the DLF focuses on these 4 + 1. The next versions will extend to other operational tracks and transversal layers.***
 
 ## 12.1 IT and Digital Service Delivery
 
-**Legge Zero:** parti dal bisogno dell'utente del servizio, non dalla feature del tool ITSM (IT Service Management, la gestione dei servizi IT). Una incident response che parte dal tool produce SLA tecnici irrilevanti. Una che parte dal bisogno produce gli SLA del cliente.
+**Law Zero:** start from the need of the service user, not from the feature of the ITSM (IT Service Management) tool. An incident response that starts from the tool produces irrelevant technical SLAs. One that starts from the need produces the SLAs of the customer.
 
-**Catena cliente-fornitore interno:** L1 triage (primo livello di supporto) → L2 verification → L3 specialist → vendor/HQ (sede centrale) → closure. Ogni step è cliente del precedente. Un ticket poco specificato in L1 carica L2 di rework. Un L2 saturo carica L3 di escalation che non dovrebbero accadere. Un L3 non autorizzato carica il vendor di chiamate evitabili. Per i dati: data ingestion → cleansing → modeling → BI (Business Intelligence) → consumo. Una ingestion scadente propaga muda lungo tutta la pipeline.
+**Internal customer-supplier chain:** L1 triage (first level of support) → L2 verification → L3 specialist → vendor/HQ (headquarters) → closure. Each step is the customer of the previous one. A ticket with too little detail in L1 loads L2 with rework. A saturated L2 loads L3 with escalations that should not occur. An L3 without authorization loads the vendor with avoidable calls. For data: data ingestion → cleansing → modeling → BI (Business Intelligence) → consumption. A poor ingestion spreads muda along the whole pipeline.
 
-**Bisogni:** il bisogno diretto è il servizio reso entro SLA, con qualità del dato adeguata. I bisogni indiretti generati da un Flow Ratio basso sono: solleciti degli utenti, riassegnazioni manuali, sync meeting per ticket complessi, escalation al management, comunicazioni di stato. Per i dati: validazioni manuali, riconciliazioni, "data quality report" generati a posteriori.
+**Needs:** the direct need is the service delivered within the SLA, with adequate data quality. The indirect needs generated by a low Flow Ratio are: user reminders, manual reassignments, sync meetings for complex tickets, escalations to management, status communications. For data: manual validations, reconciliations, "data quality reports" generated after the fact.
 
-**VALUE:** il servizio (o il dato) reso al momento giusto, nello stato giusto, all'utente giusto. Non "il ticket chiuso" ma "il problema risolto"; non "il dato disponibile" ma "il dato affidabile su cui si decide".
+**VALUE:** the service (or the data) delivered at the right time, in the right state, to the right user. Not "the ticket closed" but "the problem solved"; not "the data available" but "the reliable data on which people decide".
 
-**STREAM:** mappa il flusso dal momento in cui l'utente apre il ticket (o richiede il dato) al momento in cui ottiene il servizio. Identifica il bottleneck: di solito è un L2 saturo, un vendor con un fuso orario diverso o un'unica persona che valida il dato. Identifica i rimbalzi tra livelli: sono il segnale più chiaro di una catena cliente-fornitore rotta.
+**STREAM:** map the flow from the moment when the user opens the ticket (or requests the data) to the moment when they get the service. Identify the bottleneck: usually it is a saturated L2, a vendor in a different time zone or a single person who validates the data. Identify the bounces between levels: they are the clearest signal of a broken customer-supplier chain.
 
-**CLEAN:** elimina ticket duplicati, escalation automatiche fuori controllo, tool che si sovrappongono, "report di stato" che esistono solo perché lo SLA è lento. Per i dati: elimina pipeline morte, dataset duplicati, dashboard inutilizzate (Perfection Trap delle "dashboard perfette" che nessuno apre).
+**CLEAN:** eliminate duplicate tickets, automatic escalations out of control, tools that overlap, "status reports" that exist only because the service is slow. For data: eliminate dead pipelines, duplicate datasets, unused dashboards (the Perfection Trap of the "perfect dashboards" that nobody opens).
 
-**FLOW:** verifica il WIP nei livelli di supporto e automatizza le risposte ai pattern ricorrenti. Per i dati: usa data contracts (accordi su formato e qualità dei dati) che riducono la variabilità a monte. Integra l'observability nel data layer. È il Pillar 5 (Jidoka digitale) applicato ai dati: anomaly detection automatica e stop-the-line sulle pipeline che producono dati corrotti.
+**FLOW:** check the WIP in the support levels and automate the responses to recurring patterns. For data: use data contracts (agreements on the format and quality of data) that reduce variation upstream. Integrate observability into the data layer. This is Pillar 5 (Digital Jidoka) applied to data: automatic anomaly detection and stop-the-line on the pipelines that produce corrupted data.
 
-**KAIZEN:** fai retrospettive per classe di ticket (non per ticket singolo) e retrospettive sui dataset critici (cosa è cambiato, cosa va eliminato). Ogni sprint Kaizen affronta un muda dominante.
+**KAIZEN:** hold retrospectives by ticket class (not by single ticket) and retrospectives on the critical datasets (what changed, what must be eliminated). Each Sprint Kaizen addresses a dominant muda.
 
 ## 12.2 Cybersecurity
 
-**Legge Zero:** parti dal rischio di business, non dal catalogo del vendor.
+**Law Zero:** start from the business risk, not from the vendor catalog.
 
-**Catena cliente-fornitore interno:** detection → triage → analysis → containment → eradication → recovery. Ogni step ha un cliente interno (il successivo) che eredita le scelte del precedente. Un triage scadente carica l'analysis di rework. Un containment imperfetto costringe l'eradication a tornare indietro.
+**Internal customer-supplier chain:** detection → triage → analysis → containment → eradication → recovery. Each step has an internal customer (the next step) that inherits the choices of the previous one. A poor triage loads the analysis with rework. An imperfect containment forces the eradication to go back.
 
-**Bisogni:** il bisogno diretto è la protezione di un processo di business specifico. I bisogni indiretti generati da un MTTR (qui: Mean Time To Restore, il tempo medio di ripristino) lungo sono significativi: report di stato agli executive, meeting di crisis management, comunicazioni interne ed esterne, dashboard di stato degli incident. È tutto lavoro generato dal flow basso della incident response.
+**Needs:** the direct need is the protection of a specific business process. The indirect needs generated by a long MTTR (here: Mean Time To Restore, the average time to restore) are significant: status reports to executives, crisis management meetings, internal and external communications, incident status dashboards. All this is work generated by the low flow of the incident response.
 
-**VALUE:** proteggere il business, non comprare tool. La domanda è: "Quale rischio di business stiamo mitigando?", non "Quale prodotto dobbiamo comprare?"
+**VALUE:** protect the business, do not buy tools. The question is: "Which business risk are we mitigating?", not "Which product must we buy?"
 
-**STREAM:** mappa il flusso di sicurezza end-to-end. Dove si perde tempo? Dove ci sono handoff critici? Dove sta il bottleneck? Spesso è il livello di approvazione per le response actions, oppure un singolo SME (Subject Matter Expert, l'esperto di materia) necessario per ogni decisione.
+**STREAM:** map the end-to-end security flow. Where is time lost? Where are the critical handoffs? Where is the bottleneck? Often it is the approval level for the response actions, or a single SME (Subject Matter Expert) who is necessary for every decision.
 
-**CLEAN:** elimina tool ridondanti, alert noise (notifiche inutili), processi di compliance fini a sé stessi. Elimina la Perfection Trap nei piani BC/DR (Business Continuity / Disaster Recovery) che non arrivano mai alla versione finale.
+**CLEAN:** eliminate redundant tools, alert noise (useless notifications), compliance processes that are ends in themselves. Eliminate the Perfection Trap in the BC/DR (Business Continuity / Disaster Recovery) plans that never reach the final version.
 
-**FLOW:** automatizza detection e response dove il processo è maturo. Usa l'AI per triage e correlazione, ma solo su processi già puliti. Aggredisci il bottleneck (di solito: decision authority centralizzata) prima di tutto il resto. Applica il Jidoka digitale: operations è autorizzata allo stop-the-line sulle minacce con indicatori non ambigui, senza escalation a L3 per ogni azione. Esempi di indicatori: URL reputation, hash IOC (Indicator of Compromise, traccia di compromissione), sender domain in threat intel.
+**FLOW:** automate detection and response where the process is mature. Use AI for triage and correlation, but only on processes that are already clean. Attack the bottleneck (usually: centralized decision authority) before everything else. Apply Digital Jidoka: operations is authorized to stop the line on threats with unambiguous indicators, without an escalation to L3 for each action. Examples of indicators: URL reputation, hash IOC (Indicator of Compromise, a trace of a compromise), sender domain in threat intel.
 
-**KAIZEN:** usa l'incident review come motore di miglioramento continuo. Ogni incidente è un'opportunità di apprendimento, non solo un problema da chiudere.
+**KAIZEN:** use the incident review as the engine of continuous improvement. Each incident is a learning opportunity, not only a problem to close.
 
 ## 12.3 Leadership & People
 
-**Legge Zero:** parti dal bisogno organizzativo. Non partire dalla piattaforma di e-learning, dal catalogo formativo o dal modello organizzativo di moda. La tecnologia è sempre subordinata al processo umano.
+**Law Zero:** start from the organizational need. Do not start from the e-learning platform, from the training catalog or from the organizational model in fashion. Technology is always subordinate to the human process.
 
-**Catena cliente-fornitore interno:** bisogno organizzativo → progettazione → erogazione → applicazione sul campo → coaching → misurazione impatto. In decision-making: raccolta input → analisi → proposta → decisione → comunicazione → implementazione. Ogni step è cliente del precedente. Una progettazione scadente genera un'erogazione difficile, che genera un'applicazione bassa. Una raccolta input scadente genera proposte deboli, che generano decisioni rinviate.
+**Internal customer-supplier chain:** organizational need → design → delivery → application in the field → coaching → impact measurement. In decision-making: input collection → analysis → proposal → decision → communication → implementation. Each step is the customer of the previous one. A poor design generates a difficult delivery, which generates a low application. A poor input collection generates weak proposals, which generate postponed decisions.
 
-**Bisogni:** il bisogno diretto è la competenza applicabile o la decisione efficace. I bisogni indiretti da training inefficace sono: follow-up call, rinforzi, coaching individuale per chi non ha applicato. I bisogni indiretti da decision flow lento sono: riunioni di "allineamento", escalation, comitati ad hoc, task force su decisioni che dovrebbero essere routine.
+**Needs:** the direct need is the applicable competence or the effective decision. The indirect needs from ineffective training are: follow-up calls, reinforcement, individual coaching for those who did not apply it. The indirect needs from a slow decision flow are: "alignment" meetings, escalations, ad hoc committees, task forces on decisions that should be routine.
 
-**VALUE:** competenze applicate (non ore di aula) + decisioni prese in tempo utile (non meeting di allineamento). La metrica è il comportamento cambiato e la decisione che ha prodotto un outcome, non il certificato ottenuto o la slide presentata.
+**VALUE:** skills applied (not classroom hours) + decisions made in time (not alignment meetings). The metric is the behavior that changed and the decision that produced an outcome, not the certificate obtained or the slide presented.
 
-**STREAM:** mappa due flussi distinti. Per la formazione: dal bisogno operativo alla competenza applicata. Per la decisione: dalla raccolta dati alla decisione operativa. Identifica i bottleneck. Spesso sono: assenza di occasioni applicative immediate post-training; decision authority concentrata in un unico ruolo; un rito (board mensile) per decisioni che servono ogni settimana.
+**STREAM:** map two separate flows. For training: from the operational need to the applied competence. For the decision: from data collection to the operational decision. Identify the bottlenecks. Often they are: no immediate opportunities to apply the skill after the training; decision authority concentrated in a single role; a ritual (monthly board) for decisions that are needed every week.
 
-**CLEAN:** elimina formazione generica, contenuti non contestualizzati, assessment inutili. Elimina la Perfection Trap nel programma "perfetto" che non parte mai. Elimina rituali organizzativi senza scopo, riunioni senza decisioni, processi di approvazione ridondanti, strutture che creano silos. Libera il Talento Inutilizzato (muda #8).
+**CLEAN:** eliminate generic training, content without context, useless assessments. Eliminate the Perfection Trap in the "perfect" program that never starts. Eliminate organizational rituals without a purpose, meetings without decisions, redundant approval processes, structures that create silos. Free the Unused Talent (muda #8).
 
-**FLOW:** usa micro-learning, coaching in-context (durante il lavoro), feedback loop continui. Forma per processo, non per prodotto. Tieni il WIP basso: poche iniziative formative concorrenti, realmente assorbite. Per le decisioni: usa team cross-funzionali orientati al processo end-to-end e rituali leggeri ma efficaci. Distribuisci i decision rights (il potere di decidere) dove possibile.
+**FLOW:** use micro-learning, in-context coaching (during work), continuous feedback loops. Train by process, not by product. Keep the WIP low: few concurrent training initiatives, really absorbed. For decisions: use cross-functional teams oriented to the end-to-end process and light but effective rituals. Distribute the decision rights (the power to decide) where possible.
 
-**KAIZEN:** misura l'impatto sul comportamento e sui risultati, non la soddisfazione del corso. Fai sprint di cambiamento culturale da 2 settimane, un comportamento alla volta. Usa feedback strutturato, non survey.
+**KAIZEN:** measure the impact on behavior and on results, not the satisfaction with the course. Run culture change sprints of 2 weeks, one behavior at a time. Use structured feedback, not surveys.
 
 ## 12.4 AI Adoption
 
-**Legge Zero:** non partire dall'AI per cercare un problema da risolvere. Parti dal processo, identifica il muda, semplifica, e solo dopo valuta se l'AI accelera. Se l'obiettivo è una nuova opportunità, parti da ciò che vuoi rendere possibile e disegna il processo semplice da subito. Per l'AI la Legge Zero vale nella sua versione più severa. L'AI mal applicata produce infatti risultati che assomigliano a un successo (output prodotto, automazione visibile), mentre amplifica la complessità sottostante.
+**Law Zero:** do not start from AI to look for a problem to solve. Start from the process, identify the muda, simplify, and only then assess if AI accelerates. If the goal is a new opportunity, start from what you want to make possible and design the simple process from the beginning. For AI, Law Zero applies in its strictest version. In fact, AI that is applied badly produces results that look like a success (output produced, visible automation), while it amplifies the underlying complexity.
 
-**Eccezione: l'adozione in debito.** A volte un evento obbliga a muoversi prima di essere pronti: i concorrenti avanzano, una persona cruciale va via, un fornitore chiude. Si accettano debito e inefficienza iniziali, se costano meno di aspettare. Servono un evento provato, un what-if che giustifica il debito, un perimetro limitato, un budget, la firma della direzione e un piano di rientro con scadenze. Chi firma non è chi propone. Per le deroghe più rischiose serve un organo decisionale che accetta il rischio per iscritto e attiva un monitoraggio stringente su prestazioni e rientro. Leggi, contratti e diritti delle persone non si derogano. La Legge Zero non è cancellata: è rimandata, con una data, ed è il primo debito da sanare (AI Readiness Assessment, Step 9 e 10).
+**Exception: adoption in debt.** Sometimes an event forces you to move before you are ready: competitors advance, a key person leaves, a supplier closes. You accept initial debt and inefficiency, if they cost less than waiting. You need a proven event, a what-if that justifies the debt, a limited scope, a budget, the signature of top management and a payback plan with deadlines. The person who signs is not the person who proposes. For the riskiest waivers, you need a decision body that accepts the risk in writing and starts strict monitoring of performance and payback. Laws, contracts and the rights of people are never waived. Law Zero is not canceled: it is postponed, with a date, and it is the first debt to repay (AI Readiness Assessment, Steps 9 and 10).
 
-**Catena cliente-fornitore interno:** data → preprocessing → modello → output → validazione umana → uso operativo. Ogni step è cliente del precedente. Dati sporchi (step 1) generano bisogni indiretti a cascata lungo tutta la catena. Sono validazione manuale, gestione delle eccezioni, training continuo agli utenti che imparano a "non fidarsi dell'AI".
+**Internal customer-supplier chain:** data → preprocessing → model → output → human validation → operational use. Each step is the customer of the previous one. Dirty data (step 1) generates a cascade of indirect needs along the whole chain. They are manual validation, exception management, continuous training for users who learn "not to trust AI".
 
-**Bisogni:** il bisogno diretto è risparmio di tempo, qualità decisionale o una capacità che oggi manca. I bisogni indiretti generati da un'AI mal implementata sono: validazione manuale degli output, training continuo agli utenti, gestione delle eccezioni. Può essere più lavoro di prima. Nell'adozione in debito alcuni bisogni indiretti servono a sostenere la partenza: si accettano solo con un responsabile, un costo e una data di fine.
+**Needs:** the direct need is time saved, decision quality or a capacity that is missing today. The indirect needs generated by an AI that is implemented badly are: manual validation of the outputs, continuous training for users, exception management. It can be more work than before. In adoption in debt, some indirect needs help to sustain the start: accept them only with an owner, a cost and an end date.
 
-**VALUE:** l'AI accelera i processi e apre nuove opportunità. Il valore si legge su tre leve:
+**VALUE:** AI accelerates processes and opens new opportunities. You read the value on three levers:
 
-- **Efficienza:** stesso risultato con meno attese, errori e risorse.
-- **Profittabilità:** margine più alto, o processi che tornano a rendere.
-- **Produttività:** più risultati di valore con la stessa squadra.
+- **Efficiency:** same result with less waiting, fewer errors and fewer resources.
+- **Profitability:** higher margin, or processes that become profitable again.
+- **Productivity:** more value results with the same team.
 
-A queste si aggiunge l'ottimizzazione etica dei costi: il tempo liberato serve a riqualificare le persone, non a eliminarle (reskill, non kill). Non è un freno: è una parte del piano di adozione, con ruoli nuovi, budget e date. Se il lavoro è in outsourcing, si pianifica l'uscita dal fornitore. Restano valide le misure di ore risparmiate, qualità decisionale e carico cognitivo. Non "abbiamo l'AI" ma "l'AI produce questo risultato misurabile su questo processo specifico".
+Add to these the ethical optimization of costs: the time that is freed is used to reskill people, not to eliminate them (reskill, not kill). It is not a brake: it is a part of the adoption plan, with new roles, budget and dates. If the work is outsourced, plan the exit from the supplier. The measures of hours saved, decision quality and cognitive load stay valid. Not "we have AI" but "AI produces this measurable result on this specific process".
 
-**STREAM:** cerca le opportunità in quattro punti:
+**STREAM:** look for the opportunities in four points:
 
-- **Lavoro a basso valore cognitivo:** dove le persone spendono tempo in attività ripetitive.
-- **Cose che oggi non possiamo fare:** dove vorremmo offrire o fare qualcosa, ma mancano capacità, tempo o competenze.
-- **Potenziale non sfruttato:** dove la domanda c'è, ma problemi di scalabilità o di efficienza ci fermano.
-- **Processi non profittevoli:** dove gli sprechi interni consumano il margine. Qui togli prima lo spreco, poi valuta l'AI.
+- **Work with low cognitive value:** where people spend time on repetitive activities.
+- **Things that we cannot do today:** where we would like to offer or do something, but capacity, time or skills are missing.
+- **Untapped potential:** where the demand exists, but scalability or efficiency problems stop us.
+- **Unprofitable processes:** where internal waste consumes the margin. Here, remove the waste first, then assess AI.
 
-Per ogni punto chiediti quale limite ferma il risultato. Se il processo esiste, il limite è il bottleneck: se l'AI non agisce lì, non muove il throughput. Se il processo è nuovo, il limite è ciò che oggi lo rende impossibile.
+For each point, ask yourself which limit stops the result. If the process exists, the limit is the bottleneck: if AI does not act there, it does not move the throughput. If the process is new, the limit is what makes it impossible today.
 
-**CLEAN:** elimina dati sporchi e processi rotti prima di automatizzare. L'AI su dati sporchi o processi rotti produce risultati sporchi più velocemente. Attenzione all'AI washing (AI di facciata): progetti AI il cui valore reale è quello di poter dire "abbiamo l'AI", non quello di produrre outcome misurabili.
+**CLEAN:** eliminate dirty data and broken processes before you automate. AI on dirty data or broken processes produces dirty results faster. Be careful of AI washing (AI for show): AI projects whose real value is to be able to say "we have AI", not to produce measurable outcomes.
 
-**FLOW:** scegli il percorso in base allo scopo:
+**FLOW:** choose the path based on the purpose:
 
-- **Accelerare un processo:** semplifica, metti l'AI sul bottleneck, misura il flow. Vale anche per il delivery tech e digital: MVP, prototipi, requisiti, user stories, test case.
-- **Aprire un'opportunità:** disegna il processo nuovo già semplice, avvia un pilota esplorativo a tempo limitato, poi scala.
-- **Recuperare un processo non profittevole:** togli gli sprechi, ricalcola il margine, poi valuta l'AI su ciò che resta.
+- **Accelerate a process:** simplify, put AI on the bottleneck, measure the flow. This also applies to tech and digital delivery: MVPs, prototypes, requirements, user stories, test cases.
+- **Open an opportunity:** design the new process to be simple from the start, launch an exploratory pilot with a time limit, then scale.
+- **Recover an unprofitable process:** remove the waste, recalculate the margin, then assess AI on what remains.
 
-Tra più candidati, parti dai pochi con l'effetto maggiore (Pareto). La massima leva è l'AI sul bottleneck, se l'attività bottleneck è cognitiva e ripetibile. Applica il Pillar 5 (Jidoka digitale): monitoring real-time dell'output AI, anomaly detection sulla qualità delle risposte, stop-the-line automatico quando l'output devia dai pattern attesi. Dichiara i ruoli della persona nel giro e l'andon con cui l'AI la chiama (Sez 9.1). Tieni regole e memoria fuori dal modello e dallo strumento, in formati aperti: così puoi cambiare l'uno o l'altro.
+Among several candidates, start from the few with the largest effect (Pareto). The maximum lever is AI on the bottleneck, if the bottleneck activity is cognitive and repeatable. Apply Pillar 5 (Digital Jidoka): real-time monitoring of the AI output, anomaly detection on the quality of the answers, automatic stop-the-line when the output deviates from the expected patterns. Declare the roles of the human in the loop and the andon with which AI calls them (Sec. 9.1). Keep rules and memory outside the model and the tool, in open formats: in this way you can change one or the other.
 
-**KAIZEN:** misura l'impatto reale dell'AI su metriche concrete e il suo contributo al DLI: DLI dopo l'adozione meno DLI prima. La formula del DLI non cambia. Leggi sempre i componenti: vicino alla perfezione l'indice diventa asintotico e si muove poco. Itera ogni 2 settimane.
+**KAIZEN:** measure the real impact of AI on concrete metrics and its contribution to the DLI: DLI after the adoption minus DLI before. The DLI formula does not change. Always read the components: near perfection the index becomes asymptotic and moves little. Iterate every 2 weeks.
 
 ## 12.5 Digital Transformation Programs
 
-Questa sezione è strutturalmente diversa dalle 4 precedenti. Le 12.1-12.4 descrivono come applicare il DLF a un cantiere specialistico day-to-day. Questa descrive come applicarlo a un'iniziativa end-to-end che attraversa più cantieri contemporaneamente.
+This section is structurally different from the 4 previous ones. Sections 12.1-12.4 describe how to apply the DLF to a day-to-day specialist work area. This one describes how to apply it to an end-to-end initiative that crosses several work areas at the same time.
 
-**Legge Zero:** parti dal processo di business da trasformare, non dalla demo del software o dall'architettura target. Il valore è nel processo trasformato che produce un outcome di business migliore, non nella tecnologia messa in produzione.
+**Law Zero:** start from the business process to transform, not from the software demo or from the target architecture. The value is in the transformed process that produces a better business outcome, not in the technology put into production.
 
-**Catena cliente-fornitore interno:** business needs → product → engineering → QA (Quality Assurance, il controllo qualità) → operations → cliente. Ogni team è cliente del precedente. Il PO è cliente del business; engineering è cliente del PO; QA è cliente di engineering; operations è cliente di QA. Le specifiche imprecise propagano cattiva qualità lungo tutta la catena, sotto forma di bisogni indiretti (riconsegne, chiarimenti, escalation, sync meeting cross-team).
+**Internal customer-supplier chain:** business needs → product → engineering → QA (Quality Assurance) → operations → customer. Each team is the customer of the previous one. The PO is the customer of the business; engineering is the customer of the PO; QA is the customer of engineering; operations is the customer of QA. Imprecise specifications spread bad quality along the whole chain, in the form of indirect needs (redeliveries, clarifications, escalations, cross-team sync meetings).
 
-**Bisogni:** il bisogno diretto è l'outcome di business del processo trasformato (es. cycle time -50%, conversion rate +30%, adoption del nuovo processo a 90 giorni). I bisogni indiretti generati da un programma lento sono: status meeting, dashboard di programma, escalation a steering committee, comunicazioni di slittamento, "war room" su deliverable critici.
+**Needs:** the direct need is the business outcome of the transformed process (e.g. cycle time -50%, conversion rate +30%, adoption of the new process at 90 days). The indirect needs generated by a slow program are: status meetings, program dashboards, escalations to the steering committee, communications about delays, "war rooms" on critical deliverables.
 
-**VALUE:** il valore è l'outcome di business, non i deliverable IT (i prodotti consegnati). Misuralo nell'impatto sul cliente finale e sul business, non nelle funzionalità rilasciate o nei sistemi messi in produzione.
+**VALUE:** the value is the business outcome, not the IT deliverables (the products delivered). Measure it in the impact on the final customer and on the business, not in the features released or in the systems put into production.
 
-**STREAM:** mappa il flusso del valore digitale dalla strategia all'execution, attraverso i 4 operational tracks coinvolti. Il transversal layer è l'unico punto di vista con visione end-to-end e cross-track. Identifica il bottleneck del programma: può essere in qualsiasi track (code review, security approval, deployment window, change management, formazione team).
+**STREAM:** map the flow of digital value from strategy to execution, across the 4 operational tracks involved. The transversal layer is the only point of view with an end-to-end and cross-track vision. Identify the bottleneck of the program: it can be in any track (code review, security approval, deployment window, change management, team training).
 
-**CLEAN:** elimina tech debt, tool sovrapposti, progetti zombie, Perfection Trap nelle specifiche infinite, riunioni di "allineamento" che non producono decisione. Se hai già digitalizzato e il processo digitale è rotto: fai remediation (correzione) con il Percorso B della Legge Zero. Se stai lanciando un nuovo processo: applica la Legge Zero a monte, prima di scegliere la tecnologia.
+**CLEAN:** eliminate tech debt, overlapping tools, zombie projects, the Perfection Trap in endless specifications, "alignment" meetings that do not produce a decision. If you have already digitized and the digital process is broken: do remediation (correction) with Path B of Law Zero. If you are launching a new process: apply Law Zero upstream, before you choose the technology.
 
-**FLOW:** usa rilasci incrementali, MVP, feedback dal campo. Usa la matrice di prioritizzazione e la segmentazione del value stream. Il cap su WIP (numero di iniziative concorrenti nel programma) è una delle leve più potenti e meno usate. Orchestra in modo esplicito i 4 tracks coinvolti. Ogni track ha il suo sub-DLI. Il programma ha un DLI composito ponderato sul valore del business outcome.
+**FLOW:** use incremental releases, MVPs, feedback from the field. Use the prioritization matrix and the segmentation of the value stream. The WIP cap (number of concurrent initiatives in the program) is one of the most powerful and least used levers. Orchestrate the 4 tracks involved in an explicit way. Each track has its own sub-DLI. The program has a composite DLI weighted on the value of the business outcome.
 
-**KAIZEN:** fai la sprint review con gli stakeholder business, non solo IT. Fai la retrospettiva del programma intero, non solo dei singoli tracks. Ogni programma è un'occasione di apprendimento trasversale che alimenta i 4 tracks specialistici (lessons learned cross-track).
+**KAIZEN:** hold the sprint review with the business stakeholders, not only with IT. Hold the retrospective of the whole program, not only of the single tracks. Each program is an opportunity for transversal learning that feeds the 4 specialist tracks (cross-track lessons learned).
 
-**Quando usare il transversal layer:** forse ti stai chiedendo "applico il DLF a IT and Digital Service Delivery o a Digital Transformation Programs?". Poniti questa domanda: il mio cantiere è la gestione del servizio in esercizio, oppure è una trasformazione end-to-end con un business outcome target? Se è il primo → operational track. Se è il secondo → transversal layer. Spesso un programma di trasformazione, una volta concluso, lascia in eredità un servizio operativo. Da quel momento il servizio vive nel suo operational track.
+**When to use the transversal layer:** maybe you are asking yourself "do I apply the DLF to IT and Digital Service Delivery or to Digital Transformation Programs?". Ask yourself this question: is my work area the management of the service in operation, or is it an end-to-end transformation with a target business outcome? If it is the first → operational track. If it is the second → transversal layer. Often a transformation program, once completed, leaves behind an operational service. From that moment, the service lives in its operational track.
 
-# 13. Il DNA del Framework: I 5 Superpoteri del Digital Lean Practitioner
+# 13. The DNA of the Framework: The 5 Superpowers of the Digital Lean Practitioner
 
-Il Digital Lean Framework non è solo un insieme di strumenti: è un modo di pensare. Ogni modo di pensare ha le sue capacità fondanti. Queste cinque capacità distinguono un practitioner Digital Lean da un consulente tradizionale.
+The Digital Lean Framework is not only a set of tools: it is a way of thinking. Each way of thinking has its founding capacities. These five capacities distinguish a Digital Lean practitioner from a traditional consultant.
 
-I superpoteri sono distinti dai 4 Valori Culturali (Sezione 4). I 4 valori sono ciò che il framework richiede all'organizzazione. I 5 superpoteri sono ciò che il practitioner porta come persona. I valori sono strutturali, i superpoteri sono individuali.
+The superpowers are distinct from the 4 Cultural Values (Section 4). The 4 values are what the framework requires from the organization. The 5 superpowers are what the practitioner brings as a person. The values are structural, the superpowers are individual.
 
-## 13.1 L'Ascolto Passivo — Percezione Aumentata
+## 13.1 Passive Listening — Augmented Perception
 
-Non ascoltare: assorbi. Il radar è sempre acceso. Capta segnali, micro-espressioni, cambiamenti. A volte sai cose che nessuno ti ha mai detto direttamente: le hai semplicemente respirate.
+Do not listen: absorb. The radar is always on. It picks up signals, micro-expressions, changes. Sometimes you know things that nobody has ever told you directly: you have simply breathed them in.
 
-**Alimenta il principio VALUE**: capire cosa conta davvero prima che te lo dicano. È anche la capacità di intercettare i bisogni indiretti che nessuno chiama così e di applicare la prossimità in modo naturale.
+**It feeds the VALUE principle**: understand what really matters before people tell you. It is also the capacity to detect the indirect needs that nobody calls by that name and to apply proximity in a natural way.
 
-*L'ombra: l'ascolto profondo logora. Il superpotere maturo è imparare a filtrare.*
+*The shadow: deep listening wears you out. The mature superpower is to learn to filter.*
 
-## 13.2 Il Trasferimento di Esperienze — Cross-Pollination
+## 13.2 Experience Transfer — Cross-Pollination
 
-Ogni esperienza, sportiva, personale, professionale, diventa una metafora operativa. La salita insegna la pazienza. Il vento insegna l'adattamento. La fatica insegna a sfidare i limiti.
+Each experience, in sport, in personal life or at work, becomes an operational metaphor. The climb teaches patience. The wind teaches adaptation. Fatigue teaches you to challenge limits.
 
-**Alimenta il principio CLEAN**: l'arma contro il "business as usual" (il "si è sempre fatto così"). Porta pattern da un dominio all'altro.
+**It feeds the CLEAN principle**: the weapon against "business as usual" (the "we have always done it this way"). It brings patterns from one domain to another.
 
-*L'ombra: quando ogni esperienza diventa una lezione, il rischio è di leggere troppo. A volte serve solo pedalare.*
+*The shadow: when each experience becomes a lesson, the risk is to read too much into it. Sometimes you only need to pedal.*
 
-## 13.3 Le Connessioni Istantanee — Problem Solving Trasversale
+## 13.3 Instant Connections — Transversal Problem Solving
 
-Quando qualcuno pone un problema nuovo, le connessioni si formano: esperienze, idee, intuizioni apparentemente sconnesse che all'improvviso si legano.
+When someone brings a new problem, the connections form: experiences, ideas, intuitions that seem disconnected and that suddenly link together.
 
-**Alimenta il principio STREAM**: vedere il flusso, le dipendenze, i bottleneck. Il practitioner non è esperto di tutto, ma collega le cose tra loro.
+**It feeds the STREAM principle**: see the flow, the dependencies, the bottlenecks. The practitioner is not an expert in everything, but connects things to each other.
 
-*L'ombra: quando la mente corre troppo veloce, il rischio è di saltare l'ascolto.*
+*The shadow: when the mind runs too fast, the risk is to skip listening.*
 
-## 13.4 Il Pensiero Sistemico — Visione d'Insieme
+## 13.4 Systems Thinking — The Whole Picture
 
-Vedere l'organizzazione come un sistema di sistemi interconnessi, non come silos separati. Capire che un intervento in un punto ha effetti a cascata su altri punti. Leggere le dinamiche tra team, processi, tecnologie e persone come un unico flusso.
+See the organization as a system of interconnected systems, not as separate silos. Understand that an intervention at one point has cascade effects on other points. Read the dynamics between teams, processes, technologies and people as a single flow.
 
-**Alimenta il principio STREAM a livello macro e il Pillar 2 (catena cliente-fornitore interno)**: il team digital è l'unico attore con visione cross-funzionale ed end-to-end. Questo è il suo valore unico. È anche il superpotere necessario per riconoscere che eliminare un bottleneck lo sposta, non lo elimina.
+**It feeds the STREAM principle at macro level and Pillar 2 (internal customer-supplier chain)**: the digital team is the only actor with a cross-functional and end-to-end vision. This is its unique value. It is also the superpower necessary to recognize that when you solve a bottleneck, the constraint moves to another point.
 
-*L'ombra: il rischio di paralisi da complessità, cioè voler capire tutto prima di agire.*
+*The shadow: the risk of paralysis from complexity, that is, to want to understand everything before you act.*
 
-## 13.5 La Semplificazione Radicale — Il Coraggio di Sottrarre
+## 13.5 Radical Simplification — The Courage to Subtract
 
-Il coraggio di togliere, di dire "questo non serve", di sfidare lo status quo. Il superpotere più controtendenza: in un mondo che aggiunge, sottrarre. In un mondo che complica, pulire.
+The courage to remove, to say "this is not needed", to challenge the status quo. The superpower that goes most against the trend: in a world that adds, subtract. In a world that complicates, clean.
 
-**Alimenta il principio CLEAN**: è il motore operativo dell'eliminazione degli sprechi.
+**It feeds the CLEAN principle**: it is the operational engine of waste elimination.
 
-*L'ombra: il rischio di oversemplificare, di tagliare ciò che non si capisce ancora.*
+*The shadow: the risk of oversimplifying, of cutting what you do not understand yet.*
 
-### Superpoteri e Antifragilità
+### Superpowers and Antifragility
 
-Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra che proietta. Ma è proprio imparando a riconoscere queste sfumature che i superpoteri diventano maturi. Il punto non è scegliere tra la forza e l'ombra, ma farli convivere. Quando accetti che la tua forza include le tue imperfezioni, scopri che la vera potenza non è il controllo, ma l'equilibrio.
+Each superpower has its shadow. The greater the strength, the greater the shadow that it casts. But it is precisely when you learn to recognize these nuances that the superpowers become mature. The point is not to choose between the strength and the shadow, but to let them live together. When you accept that your strength includes your imperfections, you discover that true power is not control, but balance.
 
 ***If we can't accept limitations, then we're no better than the bad guys. — Iron Man***
 
-# 14. Le frasi del Digital Lean
+# 14. The Digital Lean phrases
 
-*Se automatizzi un disordine, ottieni solo un disordine più veloce.*
+*If you automate disorder, you only get faster disorder.*
 
-*Non ti vendo un altro tool. Ti tolgo quelli che non servono e faccio funzionare quelli giusti.*
+*I do not sell you another tool. I remove the ones that you do not need and I make the right ones work.*
 
-*Il miglior piano di disaster recovery è non averne bisogno. Semplifico prima, proteggo dopo.*
+*The best disaster recovery plan is not to need one. I simplify first, I protect later.*
 
-*Non partire dalla tecnologia per plasmare il processo. Parti dal processo per scegliere la tecnologia.*
+*Do not start from technology to shape the process. Start from the process to choose the technology.*
 
-*Non serve l'idea perfetta. Serve l'idea giusta, eseguita bene, misurata onestamente, migliorata continuamente.*
+*You do not need the perfect idea. You need the right idea, executed well, measured honestly, improved continuously.*
 
-*Il vero superpotere è rallentare, anche quando sai già dove stai andando.*
+*The true superpower is to slow down, even when you already know where you are going.*
 
-*Più cose hai in lavorazione contemporaneamente, più lentamente esce ogni singola cosa.*
+*The more things you have in progress at the same time, the more slowly each single thing comes out.*
 
-*Il bottleneck governa il sistema. Tutto il resto è subottimizzazione.*
+*The bottleneck governs the system. Everything else is suboptimization.*
 
-*Quando il flusso è veloce, i bisogni indiretti spariscono.*
+*When the flow is fast, the indirect needs disappear.*
 
-*Il lean è metodologia, non strumentario. È mezzo, non fine.*
+*Lean is methodology, not a set of tools. It is a means, not an end.*
 
-*Ogni step è cliente del precedente e fornitore del successivo. L'esigenza viaggia all'indietro lungo la catena.*
+*Each step is the customer of the previous one and the supplier of the next one. The need travels backward along the chain.*
 
-*Il Deserto è l'unico quadrante che nessuno sceglie deliberatamente.*
+*The Desert is the only quadrant that nobody chooses deliberately.*
 
-*La frontiera dell'efficienza è curva, e la variabilità la schiaccia. Lo Stato Perfetto è benchmark, non destinazione.*
+*The efficiency frontier is curved, and variation flattens it. The Perfect State is a benchmark, not a destination.*
 
-*Meno complessità, più risultati.*
+*Less complexity, more results.*
 
 *— Digital Lean Framework, v2.5*
 
-# Glossario completo
+# Full glossary
 
-*Indice ragionato dei termini operativi del Digital Lean Framework. Per ogni voce è indicata la sezione in cui il concetto è trattato in profondità.*
+*Annotated index of the operational terms of the Digital Lean Framework. For each entry, the table shows the section that covers the concept in depth.*
 
-| **Termine** | **Definizione** | **Sezione** |
+| **Term** | **Definition** | **Section** |
 | --- | --- | --- |
-| **Andon (digitale)** | Segnale visivo, sonoro o notifica quando un'anomalia emerge dalle metriche di flow. Anomaly detection automatico con soglie esplicite. | 9.1 |
-| **Bisogno diretto** | Il valore "hard" che il cliente/utente vuole davvero: diagnosi, accesso ripristinato, competenza applicabile, feature funzionante. | 8 |
-| **Bisogno indiretto** | Valore "soft" generato dall'attesa o dal flow basso: status, reassurance, escalation, follow-up. Non è valore, è sintomo. | 8 |
-| **Bottleneck (Collo di bottiglia)** | Lo step del processo con la capacità minima. Il throughput dell'intero processo è governato da lui. | 7.2 |
-| **Capacità evolutiva** | Terzo livello del miglioramento: l'organizzazione costruisce la propria capacità di migliorarsi, senza practitioner esterno. | 10.5.2 |
-| **Catena cliente-fornitore interno** | Ogni sotto-fase del processo è cliente della precedente e fornitore della successiva. L'esigenza viaggia all'indietro lungo la catena. | 6 (Pillar 2) |
-| **Comunicazione di servizio** | Risposta a un bisogno reale del cliente. Valore solo se non sostituisce la correzione del processo. | 4.2 |
-| **Comunicazione di trazione** | Comunicazione generata da flow basso (status, escalation, dashboard di stato). È muda. | 4.2 |
-| **Comunicazione rituale** | Comunicazione cadenzata, prevedibile, scopo dichiarato (sprint planning, retrospettiva). Valore. | 4.2 |
-| **Comunicazione strutturata** | Comunicazione formalizzata e tracciata (Decision Record, VSM, Report DLI). Valore. | 4.2 |
-| **Complexity Score** | Una delle quattro dimensioni del DLI: numero ponderato di tool, handoff, approvazioni, dipendenze. | 11.1 |
-| **Cycle Time** | Intervallo medio tra due unità completate, in uno step o nel processo. Non è il tempo di lavorazione di una singola unità. Componente della Legge di Little. | 7.1 |
-| **Deserto** | Quadrante della matrice: basso flow + basso resource. L'unico mai scelto deliberatamente. | 7.5 |
-| **DLI — Digital Lean Index** | Indice composito 0-100 della "salute lean" del processo. Baseline e KPI di progresso. | 11 |
-| **DNA del practitioner** | I 5 superpoteri che distinguono un Digital Lean practitioner: ascolto passivo, trasferimento esperienze, connessioni istantanee, pensiero sistemico, semplificazione radicale. | 13 |
-| **Flow efficiency** | Quanto velocemente il valore attraversa il processo dal punto di vista dell'unità di flusso. | 7.5 |
-| **Flow Ratio** | Una delle quattro dimensioni del DLI: tempo di lavoro effettivo / tempo totale del processo end-to-end. | 11.1 |
-| **Frontiera dell'efficienza** | La curva che limita lo spazio strategico accessibile sulla matrice. Schiacciata dalla variabilità. | 7.5 |
-| **Indicazione** | Regola che orienta: soglia, priorità, livello, verdetto. Si può scegliere altro, scrivendo fatto, motivo, rischio accettato e segnale di revisione. | 3.3 |
-| **Isole** | Quadrante della matrice: basso flow + alto resource. Modelli low-cost dove la coda è prodotto. | 7.5 |
-| **Jidoka digitale** | Pillar 5: rendere visibile lo stato del flusso, identificare le deviazioni, attivare l'intervento. Visual management, andon, stop-the-line, built-in quality. | 9 (Pillar 5) |
-| **Kaizen** | Miglioramento continuo a piccoli passi. Nel DLF, sprint da 2 settimane con rituali fissi. Ogni sprint dichiara la leva fisica che muove. | 10.5 |
-| **Lean Test** | Tre domande anti-teatro lean da porre periodicamente: strumento orfano, metodo cosmetico, strategia in fuga. | 3.6 |
-| **Legge dei Colli di Bottiglia** | Seconda legge del flusso: il throughput dell'intero processo coincide con quello del sub-processo più lento. | 7.2 |
-| **Legge dell'Effetto della Variabilità** | Terza legge del flusso: la variabilità abbassa la frontiera dell'efficienza. Più variabilità, più la curva flow×resource si schiaccia. | 7.3 |
-| **Legge di Little** | Prima legge del flusso: Throughput Time = WIP × Cycle Time. Per accorciare il Throughput Time, riduci il WIP. | 7.1 |
-| **Legge Zero** | Il processo prima della tecnologia. Workflow con tre percorsi: A (non digitalizzato), B (remediation), C (processi umani). | 5 (Pillar 1) |
-| **Lente bisogni diretti/indiretti** | Strumento diagnostico fondamentale (Pillar 4): cosa il flusso deve davvero trasportare e cosa è lavoro di trazione. | 8 |
-| **Matrice di Efficienza** | I quattro quadranti dati dagli assi flow × resource: Deserto, Isole, Oceano, Stato Perfetto. | 7.5 |
-| **Metodo comune** | Formula, definizioni, scale e prove. Resta uguale in ogni caso, così i risultati si confrontano. | 3.3 |
-| **MTTR** | Sigla con più significati: tempo medio di risposta (Respond) o di ripristino (Restore). Il significato dipende dal processo: dichiaralo sempre. | 10.1, 12.2 |
-| **Muda** | Spreco. Attività che consuma risorse senza produrre valore. Il DLF codifica 9 muda digitali. | 10.3 |
-| **9 Muda Digitali** | Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap. | 10.3 |
-| **Oceano** | Quadrante della matrice: alto flow + basso resource. Modelli flow lean dove il cliente paga la velocità. | 7.5 |
-| **Pareto (80-20)** | Poche cause generano di solito la maggior parte dell'effetto. Serve a scegliere le cause da affrontare. È un orientamento, non una soglia fissa. | 11.7 |
-| **Percorso A / B / C** | I tre percorsi operativi della Legge Zero: A processo non digitalizzato; B remediation di processo già digitalizzato; C processi umani e organizzativi. | 5.1 |
-| **Perfection Trap** | 9° muda digitale, originale del DLF: ricerca della perfezione che blocca i rilasci e impedisce il feedback dal campo. | 10.3 |
-| **Pillar** | Uno dei cinque fondamenti concettuali del framework. I pillar dicono come è fatto e come si comporta il processo. | 2.1, 5-9 |
-| **Practitioner** | Chi applica il DLF: conduce assessment, facilita sprint, applica la Legge Zero, fa il Lean Test. | 2.3, 13 |
-| **Prossimità al cliente** | Sotto-principio di VALUE: stare vicino fisicamente o esperienzialmente a chi riceve valore, perché il valore reale si capisce osservando dal vivo, non con una ricerca a distanza. | 10.1.1 |
-| **Pull system** | Antidoto all'overproduction: il cliente tira il valore, il fornitore non spinge. Lavora su richiesta, lotti piccoli, cap su WIP, feedback corti. | 10.4.1 |
-| **Resource efficiency** | Quanto le risorse del processo sono utilizzate. Il paradosso lean: massimizzarla peggiora il flow. | 7.5 |
-| **Sprint Kaizen** | Il ciclo base del KAIZEN nel DLF: dura 2 settimane, con planning, stand-up settimanale, review + retrospettiva. | 10.5.1 |
-| **Standardizzazione** | Sotto-principio di FLOW: definire la baseline esplicita del processo come punto di partenza per il miglioramento, non come gabbia. | 10.4.2 |
-| **Stato Perfetto** | Quadrante alto-alto della matrice. Asintoto teorico, mai raggiunto pienamente perché la variabilità non si annulla. | 7.5 |
-| **Stop-the-line digitale** | Potere esplicito di bloccare il delivery quando una soglia critica è superata. Dispositivo Jidoka. | 9.1 |
-| **Strumento / Metodo / Strategia / Valore** | I quattro livelli del lean. Coerenza verticale: valori → strategia → metodo → strumento. Confonderli è la fonte del teatro lean. | 3.2, 3.4 |
-| **Tassonomia della comunicazione** | Le quattro categorie di comunicazione lean: rituale e strutturata (valore), di servizio (valore solo se non sostituisce la correzione del processo), di trazione (muda). | 4.2 |
-| **Teatro lean** | Applicazione dei rituali e degli strumenti senza i principi e i valori che li giustificano. I tre tipi: strumento orfano, metodo cosmetico, strategia in fuga. | 3.6 |
-| **Throughput Time** | Tempo che un'unità di flusso impiega ad attraversare il processo end-to-end. = WIP × Cycle Time (Little). | 7.1 |
-| **Tre fonti di inefficienza** | Lettura causale del paradosso: lungo throughput time, troppe unità di flusso in processo, troppi riavvii/handoff. | 8.1 |
-| **Tre Leggi del Flusso** | Little, Colli di Bottiglia, Effetto della Variabilità. La fisica del processo, indipendente dalla tecnologia. | 7 (Pillar 3) |
-| **Unità di flusso** | Chi o cosa attraversa il processo e ne riceve valore: paziente, ticket, richiesta, decisione. Mai lo strumento o l'output. | 2.1, Step 0A |
-| **VALUE / STREAM / CLEAN / FLOW / KAIZEN** | I cinque principi operativi del DLF. In quest'ordine: definisci valore, mappa il flusso, elimina muda, ottimizza il flusso, migliora in continuo. | 10 |
-| **Value Alignment** | Una delle quattro dimensioni del DLI: % di attività del processo collegate a un outcome di valore definito. | 11.1 |
-| **Value Stream Mapping (VSM)** | Mappa del flusso end-to-end con tempi, handoff, muda. Nel DLF include la catena cliente-fornitore interno per ogni step. | 10.2 |
-| **Variabilità** | Oscillazione del processo. Schiaccia la frontiera dell'efficienza (Legge dell'Effetto della Variabilità). Si riduce con standardizzazione e smoothing (livellamento) degli arrivi. | 7.3 |
-| **Vincolo** | Regola che non si deroga: leggi, contratti, diritti delle persone. | 3.3 |
-| **Waste Score** | Una delle quattro dimensioni del DLI: somma dei punteggi dei 9 muda, da 0 a 27. | 11.1 |
-| **WIP — Work In Progress** | Numero di unità di flusso simultaneamente in lavorazione. Componente della Legge di Little. Limitarlo (cap su WIP) è la leva operativa più rapida sul throughput time. | 7.1 |
+| **Andon (digital)** | Visual signal, sound signal or notification when an anomaly emerges from the flow metrics. Automatic anomaly detection with explicit thresholds. | 9.1 |
+| **Direct need** | The "hard" value that the customer/user really wants: diagnosis, restored access, applicable competence, working feature. | 8 |
+| **Indirect need** | "Soft" value generated by waiting or by low flow: status, reassurance, escalation, follow-up. It is not value, it is a symptom. | 8 |
+| **Bottleneck** | The process step with the minimum capacity. It governs the throughput of the whole process. | 7.2 |
+| **Evolutionary capacity** | Third level of improvement: the organization builds its own capacity to improve itself, without an external practitioner. | 10.5.2 |
+| **Internal customer-supplier chain** | Each sub-phase of the process is the customer of the previous one and the supplier of the next one. The need travels backward along the chain. | 6 (Pillar 2) |
+| **Service communication** | Response to a real need of the customer. Value only if it does not replace the correction of the process. | 4.2 |
+| **Chase communication** | Communication generated by low flow (status, escalation, status dashboards). It is muda. | 4.2 |
+| **Ritual communication** | Communication at a regular cadence, predictable, with a declared purpose (sprint planning, retrospective). Value. | 4.2 |
+| **Structured communication** | Formalized and tracked communication (Decision Record, VSM, DLI Report). Value. | 4.2 |
+| **Complexity Score** | One of the four dimensions of the DLI: weighted number of tools, handoffs, approvals, dependencies. | 11.1 |
+| **Cycle Time** | Average interval between two completed units, in a step or in the process. It is not the processing time of a single unit. Component of Little's Law. | 7.1 |
+| **Desert** | Quadrant of the matrix: low flow + low resource. The only one that is never chosen deliberately. | 7.5 |
+| **DLI — Digital Lean Index** | Composite 0-100 index of the "lean health" of the process. Baseline and KPI of progress. | 11 |
+| **DNA of the practitioner** | The 5 superpowers that distinguish a Digital Lean practitioner: passive listening, experience transfer, instant connections, systems thinking, radical simplification. | 13 |
+| **Flow efficiency** | How fast the value goes through the process from the point of view of the flow unit. | 7.5 |
+| **Flow Ratio** | One of the four dimensions of the DLI: actual work time / total time of the end-to-end process. | 11.1 |
+| **Efficiency frontier** | The curve that limits the accessible strategic space on the matrix. Flattened by variation. | 7.5 |
+| **Guidance** | Rule that guides: threshold, priority, level, verdict. You can choose differently, if you write the fact, the reason, the accepted risk and the review signal. | 3.3 |
+| **Islands** | Quadrant of the matrix: low flow + high resource. Low-cost models where the queue is part of the product. | 7.5 |
+| **Digital Jidoka** | Pillar 5: make the state of the flow visible, identify the deviations, trigger the intervention. Visual management, andon, stop-the-line, built-in quality. | 9 (Pillar 5) |
+| **Kaizen** | Continuous improvement in small steps. In the DLF, 2-week sprints with fixed rituals. Each sprint declares the physical lever that it moves. | 10.5 |
+| **Lean Test** | Three questions against lean theater to ask periodically: orphan tool, cosmetic method, strategy adrift. | 3.6 |
+| **Law of Bottlenecks** | Second law of flow: the throughput of the whole process is the same as the throughput of the slowest sub-process. | 7.2 |
+| **Law of the Effects of Variation** | Third law of flow: variation lowers the efficiency frontier. The more variation, the more the flow×resource curve flattens. | 7.3 |
+| **Little's Law** | First law of flow: Throughput Time = WIP × Cycle Time. To shorten the Throughput Time, reduce the WIP. | 7.1 |
+| **Law Zero** | Process before technology. Workflow with three paths: A (not digitized), B (remediation), C (human processes). | 5 (Pillar 1) |
+| **Direct/indirect needs lens** | Fundamental diagnostic tool (Pillar 4): what the flow must really carry and what is chase work. | 8 |
+| **Efficiency Matrix** | The four quadrants given by the flow × resource axes: Desert, Islands, Ocean, Perfect State. | 7.5 |
+| **Shared method** | Formula, definitions, scales and evidence. It stays the same in every case, so that the results can be compared. | 3.3 |
+| **MTTR** | Acronym with more than one meaning: mean time to respond (Respond) or to restore (Restore). The meaning depends on the process: always declare it. | 10.1, 12.2 |
+| **Muda** | Waste. Activity that consumes resources without producing value. The DLF codifies 9 digital muda. | 10.3 |
+| **9 Digital Muda** | Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap. | 10.3 |
+| **Ocean** | Quadrant of the matrix: high flow + medium/low resource. Lean flow models where the customer pays for speed. | 7.5 |
+| **Pareto (80-20)** | A few causes usually generate most of the effect. It helps you to choose the causes to address. It is guidance, not a fixed threshold. | 11.7 |
+| **Path A / B / C** | The three operational paths of Law Zero: A process not digitized; B remediation of a process already digitized; C human and organizational processes. | 5.1 |
+| **Perfection Trap** | 9th digital muda, original to the DLF: search for perfection that blocks the releases and prevents feedback from the field. | 10.3 |
+| **Pillar** | One of the five conceptual foundations of the framework. The pillars say how the process is made and how it behaves. | 2.1, 5-9 |
+| **Practitioner** | The person who applies the DLF: conducts assessments, facilitates sprints, applies Law Zero, does the Lean Test. | 2.3, 13 |
+| **Customer proximity** | Sub-principle of VALUE: stay close, physically or through experience, to those who receive value, because you understand the real value by live observation, not by remote research. | 10.1.1 |
+| **Pull system** | Antidote to overproduction: the customer pulls the value, the supplier does not push. Work on request, small batches, WIP cap, short feedback. | 10.4.1 |
+| **Resource efficiency** | How much the resources of the process are used. The lean paradox: to maximize it makes the flow worse. | 7.5 |
+| **Sprint Kaizen** | The basic cycle of KAIZEN in the DLF: it lasts 2 weeks, with planning, weekly stand-up, review + retrospective. | 10.5.1 |
+| **Standardization** | Sub-principle of FLOW: define the explicit baseline of the process as a starting point for improvement, not as a cage. | 10.4.2 |
+| **Perfect State** | High-high quadrant of the matrix. Theoretical asymptote, never fully reached because variation does not go to zero. | 7.5 |
+| **Digital stop-the-line** | Explicit power to block the delivery when a critical threshold is exceeded. Jidoka device. | 9.1 |
+| **Tool / Method / Strategy / Value** | The four levels of lean. Vertical consistency: values → strategy → method → tool. To confuse them is the source of lean theater. | 3.2, 3.4 |
+| **Communication taxonomy** | The four categories of lean communication: ritual and structured (value), service (value only if it does not replace the correction of the process), chase (muda). | 4.2 |
+| **Lean theater** | Application of the rituals and tools without the principles and values that justify them. The three types: orphan tool, cosmetic method, strategy adrift. | 3.6 |
+| **Throughput Time** | Time that a flow unit takes to go through the process end-to-end. = WIP × Cycle Time (Little). | 7.1 |
+| **Three sources of inefficiency** | Causal reading of the paradox: long throughput time, too many flow units in process, too many restarts/handoffs. | 8.1 |
+| **Three Laws of Flow** | Little, Bottlenecks, Effects of Variation. The physics of the process, independent of technology. | 7 (Pillar 3) |
+| **Flow unit** | Who or what goes through the process and receives value from it: patient, ticket, request, decision. Never the tool or the output. | 2.1, Step 0A |
+| **VALUE / STREAM / CLEAN / FLOW / KAIZEN** | The five operating principles of the DLF. In this order: define value, map the flow, eliminate muda, optimize the flow, improve continuously. | 10 |
+| **Value Alignment** | One of the four dimensions of the DLI: % of activities of the process connected to a defined value outcome. | 11.1 |
+| **Value Stream Mapping (VSM)** | Map of the end-to-end flow with times, handoffs, muda. In the DLF it includes the internal customer-supplier chain for each step. | 10.2 |
+| **Variation** | Oscillation of the process. It flattens the efficiency frontier (Law of the Effects of Variation). You reduce it with standardization and smoothing (leveling) of the arrivals. | 7.3 |
+| **Constraint** | Rule that is never waived: laws, contracts, rights of people. | 3.3 |
+| **Waste Score** | One of the four dimensions of the DLI: sum of the scores of the 9 muda, from 0 to 27. | 11.1 |
+| **WIP — Work In Progress** | Number of flow units in processing at the same time. Component of Little's Law. To limit it (WIP cap) is the fastest operational lever on throughput time. | 7.1 |
