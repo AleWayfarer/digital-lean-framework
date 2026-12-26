@@ -136,7 +136,7 @@ Esegui i 4 step in sequenza. Se uno step non serve, scrivi il motivo.
 
 ### Step A4 — ADATTA la tecnologia
 
-**Obiettivo:** adatta la tecnologia al processo, mai il processo alla tecnologia.
+**Obiettivo:** adatta la tecnologia al processo, mai il processo alla tecnologia. Se parti in deroga e il processo si adatta allo strumento, è il primo debito da sanare: scrivi chi lo sana ed entro quando.
 
 - Quale customizzazione minima serve per allineare la tecnologia al processo ottimizzato?
 
@@ -1027,8 +1027,8 @@ L'80-20 è un orientamento, non una soglia fissa. I rischi gravi su persone, dat
 
 | | **Bassa complessità** | **Alta complessità** |
 | --- | --- | --- |
-| **Alto impatto** | Quick win lean (risultato rapido) (priorità 1) | Investimento strategico (priorità 3) |
-| **Basso impatto** | Riempitivo: solo se c'è tempo (priorità 2) | Da evitare (priorità 4) |
+| **Alto impatto** | Quick win lean (risultato rapido) (priorità 1) | Investimento strategico (priorità 2) |
+| **Basso impatto** | Riempitivo: solo se c'è tempo (priorità 3) | Da evitare (priorità 4) |
 
 ## 5.2 Regola di prioritizzazione
 

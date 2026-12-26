@@ -434,6 +434,8 @@ Il framework può dichiarare valori, ma se la metodologia non li attua, restano 
 
 Questa è la legge fondamentale del Digital Lean Framework. Viene prima di tutto il resto perché, se violata, rende inutile qualsiasi altro principio. È il peccato originale della trasformazione digitale: comprare il tool e poi adattargli il processo. Scegliere la piattaforma e poi costringere le persone a lavorare come il software ha deciso.
 
+**La Legge Zero non ha eccezioni.** Se un'urgenza obbliga a partire in deroga, il processo non semplificato o adattato allo strumento è un debito. È il primo debito da sanare, con un responsabile e una data.
+
 Il peccato originale ha due facce: partire dalla tecnologia per plasmare il processo, e trasformare digitalmente un processo senza prima ripensarlo. Sistemi nuovi, logiche vecchie. Interfacce moderne che nascondono flussi obsoleti. La complessità è la stessa di prima: cambia solo l'aspetto.
 
 ## 5.1 Legge Zero come workflow operativo
@@ -1195,7 +1197,7 @@ Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transve
 
 **Legge Zero:** non partire dall'AI per cercare un problema da risolvere. Parti dal processo, identifica il muda, semplifica, e solo dopo valuta se l'AI accelera. Se l'obiettivo è una nuova opportunità, parti da ciò che vuoi rendere possibile e disegna il processo semplice da subito. Per l'AI la Legge Zero vale nella sua versione più severa. L'AI mal applicata produce infatti risultati che assomigliano a un successo (output prodotto, automazione visibile), mentre amplifica la complessità sottostante.
 
-**Eccezione: l'adozione in debito.** A volte un evento obbliga a muoversi prima di essere pronti: i concorrenti avanzano, una persona cruciale va via, un fornitore chiude. Si accettano debito e inefficienza iniziali, se costano meno di aspettare. Servono un evento provato, un what-if che giustifica il debito, un perimetro limitato, un budget, la firma della direzione e un piano di rientro con scadenze. Chi firma non è chi propone. Per le deroghe più rischiose serve un organo decisionale che accetta il rischio per iscritto e attiva un monitoraggio stringente su prestazioni e rientro. Leggi, contratti e diritti delle persone non si derogano. La Legge Zero non è cancellata: è rimandata, con una data (AI Readiness Assessment, Step 9 e 10).
+**Eccezione: l'adozione in debito.** A volte un evento obbliga a muoversi prima di essere pronti: i concorrenti avanzano, una persona cruciale va via, un fornitore chiude. Si accettano debito e inefficienza iniziali, se costano meno di aspettare. Servono un evento provato, un what-if che giustifica il debito, un perimetro limitato, un budget, la firma della direzione e un piano di rientro con scadenze. Chi firma non è chi propone. Per le deroghe più rischiose serve un organo decisionale che accetta il rischio per iscritto e attiva un monitoraggio stringente su prestazioni e rientro. Leggi, contratti e diritti delle persone non si derogano. La Legge Zero non è cancellata: è rimandata, con una data, ed è il primo debito da sanare (AI Readiness Assessment, Step 9 e 10).
 
 **Catena cliente-fornitore interno:** data → preprocessing → modello → output → validazione umana → uso operativo. Ogni step è cliente del precedente. Dati sporchi (step 1) generano bisogni indiretti a cascata lungo tutta la catena. Sono validazione manuale, gestione delle eccezioni, training continuo agli utenti che imparano a "non fidarsi dell'AI".
 

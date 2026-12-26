@@ -111,7 +111,8 @@ Domande operative:
 - "Chi forma il team? Il team capisce il processo prima del tool?"
 
 **Principio**: la tecnologia è al servizio del processo. Se il processo deve cambiare per adattarsi al tool, stai
-violando la Legge Zero.
+violando la Legge Zero. Se parti lo stesso, in deroga, questo è il primo debito da sanare: scrivi chi lo sana ed entro
+quando.
 
 **Output**: piano di implementazione allineato al processo.
 

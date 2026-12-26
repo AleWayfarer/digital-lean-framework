@@ -84,8 +84,9 @@ sempre il fattore che lo limita, la prova e i valori di tutti i fattori.
 protegge quel dato:
 
 - **Persone, dati, leggi, contratti, autonomia dell'AI o chi la ferma:** il dato si raccoglie prima del pilota.
-- **Tutto il resto, per esempio costo o ritorno:** diventa un'ipotesi con una fascia (Step 7). Il pilota può partire in
-  piccolo, con un limite di spesa e di tempo, e la verifica per prima.
+- **Tutto il resto, per esempio costo o ritorno:** diventa un'ipotesi con una fascia (Step 7). Si può partire con un
+  **MVP** (Minimum Viable Product, la prima versione minima utilizzabile): pochi casi reali, un limite di spesa e di
+  tempo, e quell'ipotesi verificata per prima. Alla fine dell'MVP si decide se estendere, cambiare o fermare.
 
 ---
 
@@ -701,7 +702,8 @@ Se due verdetti sono plausibili, scrivili entrambi con il dato che decide fra i 
 il tuo caso, distingui due situazioni:
 
 - **Il blocco qui non pesa.** Chi possiede il processo cambia il verdetto e scrive fatto, motivo, rischio accettato e
-  segnale di revisione. Se il nuovo verdetto è meno prudente, lo conferma una persona diversa da chi lo propone. Vale solo
+  segnale di revisione. Se il nuovo verdetto è meno prudente, lo conferma un organo
+  decisionale diverso da chi lo propone, per esempio la direzione o un comitato. La conferma non è una deroga. Vale solo
   per le indicazioni. Non vale per le protezioni, né per una `sconsigliata` dovuta a un rischio non accettabile.
 - **Il blocco è reale, ma non puoi aspettare.** È adozione in debito: servono le condizioni e la deroga qui sotto.
 
@@ -770,7 +772,8 @@ Restano fuori da ogni deroga leggi, contratti e diritti delle persone: nessun or
 4. **Rapporto all'organo decisionale.** Almeno una volta al mese. L'organo conferma, riduce o ritira la deroga.
 5. **Fine automatica.** Alla data di fine la deroga scade. Per prolungarla serve un nuovo atto.
 
-La Legge Zero non è cancellata: è rimandata, con una data.
+La Legge Zero non è cancellata: è rimandata, con una data. **Se la deroga la riguarda, è il primo debito da sanare.** Vale
+anche quando il processo si adatta allo strumento: si può partire così, ma è debito, non un'eccezione alla regola.
 
 **Bisogni secondari di sostegno.** All'inizio possono servire attività che di norma sono spreco: più validazione,
 supporto dedicato, formazione, doppio canale. Si accettano solo se rendono sostenibile la partenza. Ognuna ha un
@@ -811,7 +814,7 @@ resto.
 | Il bottleneck è l'attesa dell'approvazione (Step 0) | Delegare al Tier 1 le approvazioni sotto soglia | IT Service Manager | Ticket che passano dal manager dall'80% al 20% | Fine del terzo sprint |
 | Nessuno stop-the-line (Step 3) | Dichiarare chi può fermare la lavorazione e quando | IT Service Manager | Almeno un fermo reale, gestito e registrato | Fine del terzo sprint |
 | Maturità `non valutato` (Step 4) | Raccogliere i dati mancanti | Chi conduce l'assessment | Esito compilato, con la fonte | Prima del pilota |
-| Costi `non valutato` (Step 5) | Scrivere una fascia di costo e un limite di spesa | Chi possiede il processo | Costo misurato su casi reali | Durante il pilota |
+| Costi `non valutato` (Step 5) | Scrivere una fascia di costo e un limite di spesa | Chi possiede il processo | Costo misurato su casi reali | Durante l'MVP |
 
 ### Piano anti lock-in
 
@@ -850,7 +853,8 @@ Una riga per ogni regola derogata e per ogni bisogno secondario di sostegno:
 
 **Regole del rientro:**
 
-1. A ogni Sprint Kaizen, almeno un intervento riduce il debito.
+1. A ogni Sprint Kaizen, almeno un intervento riduce il debito. Se la Legge Zero è in deroga, è la prima voce del piano
+   e il primo intervento agisce su quella.
 2. A ogni Review si controllano interessi, scadenze e DLI rispetto alla traiettoria attesa.
 3. Il perimetro non si estende finché il debito non cala.
 4. Con la deroga massima il controllo è settimanale, non solo alla Review.

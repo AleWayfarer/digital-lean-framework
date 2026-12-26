@@ -71,6 +71,12 @@ Approved by the author on 2026-12-26. The previous version is DLF v2.4 (release 
 - **Reachable frontier with high variability:** the examples now say about 65, inside the 60-70 range of the rule (they said 75).
 - **Wording:** the Waste Score is a sum, not a weighted average. Wrong counts removed in Master Sez 11.7 and 12. The Sprint Kaizen stand-up has 3 questions per person and 2 team checks. A repeated paragraph removed from the DLI Assessment, Step 5.
 
+- **Decisions of the author (2026-12-26):**
+  - Law Zero has no exceptions. If a waiver touches it, or if the process adapts to the tool, it is the first debt to repay. Master Sez 5 and 12.4, Operating Guide Step A4, Law Zero Workflow Step A4, AI Readiness Steps 9 and 10.
+  - AI Readiness: when cost or return is missing, the small start is an MVP with a limit on cost and time.
+  - AI Readiness: a decision body different from the proposer confirms a verdict less cautious than the proposed one.
+  - Operating Guide Sez 5.1: strategic investment is now priority 2, before fillers (priority 3).
+
 **Not updated yet**
 
 - The PDF editions in `pdf/it/` still hold the v2.4 texts.

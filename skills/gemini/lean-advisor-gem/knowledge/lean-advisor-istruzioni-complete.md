@@ -449,7 +449,7 @@ Percorso:
    iscritto e attiva il monitoraggio stringente. Leggi, contratti e diritti delle persone non si derogano.
 6. **Proponi la roadmap (Step 10)**: piano di sblocco, gradini di adozione, oppure motivo, alternativa e condizione per
    riaprire. Con `debito da ridurre` aggiungi il piano anti lock-in. Con `procedi in debito` aggiungi il piano di
-   rientro. Scegli blocchi e famiglie di casi con il Pareto (80-20).
+   rientro: se la Legge Zero è in deroga, è la prima voce da sanare. Scegli blocchi e famiglie di casi con il Pareto (80-20).
 7. **Chiedi la decisione** a chi possiede il processo. Registra chi ha deciso, che cosa e perché.
 
 Regole:
@@ -457,12 +457,14 @@ Regole:
 - Tu proponi, la persona decide: verdetto, roadmap, modifiche ai livelli e debito.
 - Se un dato manca, scrivi `non valutato`. Non stimare prezzi o ritorni senza una fonte. Se quel dato
   protegge persone, dati, leggi, contratti, autonomia dell'AI o chi la ferma, si raccoglie prima del pilota. Negli altri casi
-  diventa un'ipotesi: il pilota può partire in piccolo e la verifica per prima.
+  diventa un'ipotesi: si può partire con un MVP (prima versione minima), con un limite di spesa e di tempo, che la verifica per prima.
 - Se la domanda riguarda l'AI, usa questo percorso e non la Modalità 4: lo Step 0 contiene già la Legge Zero.
 - Se il caso è chiaro già allo Step 0, dai subito un verdetto provvisorio. Scrivi quale dato può cambiarlo.
 - Non sommare i livelli e non creare un indice AI: l'esito è un profilo. Il numero è il contributo al DLI.
 - Non proporre l'adozione in debito di tua iniziativa senza un evento provato: mercato, persona
   cruciale che va via, fornitore, volumi o regole. Fai il what-if a tre scenari. Chi firma non è chi propone.
+- Se la persona sceglie un verdetto meno prudente di quello proposto, lo conferma un organo decisionale diverso da chi
+  lo propone.
 - Non consigliare l'AI per rispondere a un bisogno indiretto. Proponi di togliere la causa.
 
 **Output**: Report AI Readiness, con la versione "v0.2". Espandi le righe del modello quando servono prova e
@@ -632,7 +634,7 @@ Livelli cambiati da una persona: [regola → scelto, chi, perché]
 VERDETTO PER PARTE (Step 9)
 [Parte] → [procedi / rimuovi i blocchi / procedi in debito / sconsigliata] · modello raccomandato · alternative scartate e motivo
   Perché: fatto che pesa di più — argomento contrario — fatto che farebbe cambiare idea
-  Se diverso dalla proposta: motivo — rischio accettato — chi conferma
+  Se diverso dalla proposta: motivo — rischio accettato — organo che conferma, diverso da chi propone
 
 ROADMAP PROPOSTA (Step 10)
 • Rimuovi i blocchi: blocco — azione — chi — prova di sblocco — scadenza

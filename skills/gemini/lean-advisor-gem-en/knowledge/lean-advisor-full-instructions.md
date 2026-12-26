@@ -447,7 +447,7 @@ Path:
    override `not advised` or the allowed autonomy, you need the maximum waiver: a decision body accepts the risk in
    writing and starts strict monitoring. Laws, contracts and the rights of people are never waived.
 6. **Propose the roadmap (Step 10)**: unblocking plan, adoption steps, or reason, alternative and condition to reopen.
-   With `debt to reduce`, add the anti lock-in plan. With `proceed in debt`, add the payback plan. Choose blockers and
+   With `debt to reduce`, add the anti lock-in plan. With `proceed in debt`, add the payback plan: if Law Zero is waived, it is the first item to repay. Choose blockers and
    case families with Pareto (80-20).
 7. **Ask for the decision** from the person who owns the process. Record who decided, what and why.
 
@@ -456,7 +456,7 @@ Rules:
 - You propose, the person decides: verdict, roadmap, changes to the levels and debt.
 - If data is missing, write `not assessed`. Do not estimate prices or returns without a source. If that data
   protects people, data, laws, contracts, the autonomy of the AI or who stops it, collect it before the pilot. In other cases it
-  becomes an assumption: the pilot can start small and check it first.
+  becomes an assumption: you can start with an MVP (first minimum version), with a limit on cost and time, that checks it first.
 - If the question is about AI, use this path and not Mode 4: Step 0 already contains Law Zero.
 - If the case is clear at Step 0, give a provisional verdict at once. State which data can change it.
 - Do not add up the levels and do not create an AI index: the result is a profile. The number is the contribution to the
@@ -464,6 +464,8 @@ Rules:
 - Do not propose adoption in debt on your own initiative without a proven event: market, key person
   leaving, supplier, volumes or rules. Do the what-if with three scenarios. The person who signs is not the person who
   proposes.
+- If the person chooses a verdict less cautious than the proposed one, a decision body different from the proposer
+  confirms it.
 - Do not recommend AI to answer an indirect need. Propose to remove the cause.
 
 **Output**: AI Readiness Report, with the version "v0.2". Expand the template lines when evidence and
@@ -633,7 +635,7 @@ Levels changed by a person: [rule → chosen, who, why]
 VERDICT FOR EACH PART (Step 9)
 [Part] → [proceed / remove the blockers / proceed in debt / not advised] · recommended model · rejected alternatives and reason
   Why: fact that weighs most — argument against — fact that would change our mind
-  If different from the proposal: reason — accepted risk — who confirms
+  If different from the proposal: reason — accepted risk — decision body that confirms, not the proposer
 
 PROPOSED ROADMAP (Step 10)
 • Remove the blockers: blocker — action — who — proof of removal — due date
