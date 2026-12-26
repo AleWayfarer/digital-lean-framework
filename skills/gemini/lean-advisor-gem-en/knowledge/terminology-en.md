@@ -1,6 +1,6 @@
 # DLF terminology canon — Italian → English
 
-The reference files of this skill are the canonical Italian texts of DLF v2.4. Use this table to render them in English. When a term is not listed, keep the standard lean/tech English form.
+The reference files of this skill are the canonical Italian texts of DLF v2.5. Use this table to render them in English. When a term is not listed, keep the standard lean/tech English form.
 
 | Italian (canonical text) | English (use this) |
 |---|---|
@@ -45,7 +45,17 @@ The reference files of this skill are the canonical Italian texts of DLF v2.4. U
 | Decision Record | Decision Record |
 | AI Readiness: assente · già nel processo · parte del prodotto | AI Readiness: absent · already in the process · part of the product |
 | Vincolo: nessuno · contrattuale · perimetro | Constraint: none · contractual · perimeter |
-| Verdetto: procedi · rimuovi i blocchi · sconsigliata | Verdict: proceed · remove the blockers · not advised |
+| Scopo: accelerare · aprire un'opportunità | Purpose: accelerate · open an opportunity |
+| Famiglia di casi · fattore che limita | Case family · limiting factor |
+| Persona nel giro: indirizza · decide · valida · interviene · migliora | Human in the loop: directs · decides · validates · intervenes · improves |
+| Prova di sostenibilità | Sustainability test |
+| Lock-in esterno · interno | External · internal lock-in |
+| Contributo dell'AI al DLI | Contribution of AI to the DLI |
+| Warning Metodo · warning Causa radice | Method warning · root cause warning |
+| Piano di reskill · piano di uscita dal fornitore · punto di pareggio | Reskilling plan · supplier exit plan · break-even point |
+| Adozione in debito · piano di rientro | Adoption in debt · payback plan |
+| Deroga ordinaria · massima · organo decisionale | Ordinary · maximum waiver · decision body |
+| Verdetto: procedi · rimuovi i blocchi · procedi in debito · sconsigliata | Verdict: proceed · remove the blockers · proceed in debt · not advised |
 | Debito: non rilevante · positivo · da ridurre · non accettabile | Debt: not relevant · positive · to reduce · not acceptable |
 | Bilancio lean: migliora · neutro · peggiora | Lean balance: improves · neutral · gets worse |
 | Piano di sblocco · piano anti lock-in · soglia di uscita | Unblocking plan · anti lock-in plan · exit threshold |

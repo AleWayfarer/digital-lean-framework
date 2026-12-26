@@ -1,6 +1,6 @@
 # DLF terminology canon — Italian → English
 
-The reference files of this skill are the canonical Italian texts of DLF v2.4. Use this table to render them in English. When a term is not listed, keep the standard lean/tech English form.
+The reference files of this skill are the canonical Italian texts of DLF v2.5. Use this table to render them in English. When a term is not listed, keep the standard lean/tech English form.
 
 | Italian (canonical text) | English (use this) |
 |---|---|
