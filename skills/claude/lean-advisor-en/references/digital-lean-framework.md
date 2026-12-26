@@ -221,6 +221,32 @@ Gli strumenti non sono il framework. Sono le soluzioni che oggi funzionano megli
 
 Non c'è devozione a nessuno strumento del framework. C'è solo devozione al valore che il framework deve servire.
 
+### Un framework per ragionare, non un albero delle decisioni
+
+Un albero delle decisioni dà la risposta al posto della persona. Il DLF fa il contrario: rende visibili fatti, ipotesi e conseguenze, poi la persona decide. Nei testi del DLF ci sono tre tipi di regola:
+
+| **Tipo** | **Esempi** | **Come si usa** |
+| --- | --- | --- |
+| **Vincolo** | Leggi, contratti, diritti delle persone | Non si deroga |
+| **Metodo comune** | Formula del DLI, definizioni, scale, prove richieste | Non cambia da un caso all'altro: senza un metodo comune i risultati non si confrontano. Il risultato però si interpreta |
+| **Indicazione** | Soglie, ordine di priorità, livelli, verdetti, azioni suggerite | È il punto di partenza. Si può scegliere altro, con un motivo |
+
+**Quando scegli diversamente da un'indicazione, scrivi quattro cose:**
+
+- il fatto o la sfumatura che l'indicazione non considera;
+
+- la scelta e il suo motivo;
+
+- il rischio che accetti e chi lo accetta;
+
+- il segnale o la data che ti fa rivedere la scelta.
+
+Più alto è il rischio, più alto è il livello di chi decide. Per l'AI, i livelli di deroga sono nell'AI Readiness, Step 9.
+
+**Un dato incerto non ferma il ragionamento.** Scrivilo come ipotesi, con una fascia di valori. Guarda se la scelta cambia dentro quella fascia. Se cambia, è il primo dato da misurare.
+
+**Domanda di chiusura, per ogni assessment, sprint o decisione:** "Cosa sappiamo di questo caso che i criteri non dicono?".
+
 ## 3.4 La confusione dei livelli — l'errore più diffuso
 
 L'errore più frequente non è applicare male il lean. È applicarlo al livello sbagliato di astrazione. Tre antipattern (errori ricorrenti) classici:
@@ -314,7 +340,7 @@ Cadenza consigliata:
 
 Chi conduce il test: idealmente il practitioner *con* l'Owner (il responsabile) del processo, *senza* chi ha un interesse a mantenere lo status quo. Le risposte oneste richiedono un setting onesto. Se fai il test in plenaria con il management, le risposte saranno cosmetiche. Il test stesso diventa teatro lean.
 
-*Tre risposte sì = il framework sta funzionando come pensato. Una risposta no = correggi subito. Due risposte no = fermati e rifletti prima del prossimo sprint. Tre risposte no = il framework è in teatro lean: torna alla Legge Zero e ricomincia.*
+*Tre risposte sì = il framework sta funzionando come pensato. Una risposta no = correggi subito. Due risposte no = fermati e rifletti prima del prossimo sprint. Tre risposte no = il framework è in teatro lean: torna alla Legge Zero. Il numero di no è un segnale: conta il motivo. Cercalo prima di scegliere cosa fare.*
 
 # 4. I 4 Valori Culturali del Digital Lean
 
@@ -562,7 +588,7 @@ Questi due segnali sono sufficienti a identificare il bottleneck senza calcoli: 
 
 **Implicazione operativa.** Ottimizzare uno step che NON è il bottleneck non muove il throughput del processo intero. Esempio: accorci del 50% un sotto-processo che produce 1000 unità/ora, ma il bottleneck produce 100 unità/ora. Il sistema fa comunque 100 unità/ora: hai solo aumentato lo spreco di capacità altrove.
 
-**Implicazione strategica.** Applica SEMPRE al bottleneck il primo intervento di miglioramento su un processo. Tutto il resto è subottimizzazione.
+**Implicazione strategica.** Applica al bottleneck il primo intervento di miglioramento su un processo. Un intervento altrove non aumenta il throughput. Può avere altri motivi, per esempio la sicurezza o il carico delle persone: in quel caso scrivili.
 
 **Dove si vede nel digitale.** Il deploy "week-end only" (solo nel fine settimana) mentre lo sviluppo è continuo. L'approvazione di security che blocca i rilasci di 10 team. Un solo subject matter expert (esperto della materia) necessario per ogni decisione architetturale. Una persona che fa la code review per tutti. Il responsabile compliance che firma manualmente ogni richiesta.
 
@@ -890,9 +916,9 @@ Solo dopo aver pulito (principio CLEAN) e rispettando la Legge Zero, intervieni 
 
 **Sequenza:** Semplifica → Standardizza → Automatizza → Migliora
 
-**Legge applicabile:** Tutte e tre le Leggi del Flusso (7.1, 7.2, 7.3) diventano criteri di prioritizzazione. Il primo intervento di FLOW deve aggredire, in ordine di leva: il bottleneck (alza il throughput dell'intero processo); il WIP (accorcia il throughput time per Little); la variabilità (rende il throughput prevedibile e abbassa la sensibilità all'utilizzo).
+**Legge applicabile:** Tutte e tre le Leggi del Flusso (7.1, 7.2, 7.3) diventano criteri di prioritizzazione. Il primo intervento di FLOW aggredisce, in ordine di leva: il bottleneck (alza il throughput dell'intero processo); il WIP (accorcia il throughput time per Little); la variabilità (rende il throughput prevedibile e abbassa la sensibilità all'utilizzo).
 
-La matrice impatto/complessità ha quindi un criterio in più: tra due interventi a pari impatto/complessità, vince quello che muove una di queste tre leve fisiche.
+La matrice impatto/complessità ha quindi un criterio in più: tra due interventi a pari impatto/complessità, parti da quello che muove una di queste tre leve fisiche. È un'indicazione: se il contesto suggerisce altro, scrivi il motivo (Sez 3.3).
 
 ### 10.4.1 Pull system
 
@@ -944,7 +970,7 @@ Uno standard per definire standard. La standardizzazione è uno dei dispositivi 
 
 La complessità di applicare il FLOW può crescere in modo esponenziale rispetto alla complessità del processo. Per questo il DLF propone un approccio strutturato:
 
-**1. Matrice di prioritizzazione bottleneck-aware (che tiene conto del bottleneck).** Classifica ogni intervento sul flow su due assi: impatto sul valore (basso→alto) e complessità di intervento (bassa→alta). Parti sempre dal quadrante alto impatto + bassa complessità (quick win lean). Per scegliere i candidati usa prima il Pareto (regola 80-20): poche cause generano di solito la maggior parte dell'effetto. Regola aggiuntiva: a parità di quadrante, vince l'intervento che muove bottleneck, WIP o variabilità.
+**1. Matrice di prioritizzazione bottleneck-aware (che tiene conto del bottleneck).** Classifica ogni intervento sul flow su due assi: impatto sul valore (basso→alto) e complessità di intervento (bassa→alta). Parti dal quadrante alto impatto + bassa complessità (quick win lean). Per scegliere i candidati usa prima il Pareto (regola 80-20): poche cause generano di solito la maggior parte dell'effetto. Regola aggiuntiva: a parità di quadrante, preferisci l'intervento che muove bottleneck, WIP o variabilità.
 
 **2. Segmentazione del value stream.** Non ottimizzare mai il flow di un processo intero in un colpo. Dividi il value stream in segmenti. Ottimizza un segmento alla volta, misura, poi passa al successivo. Parti dal bottleneck: è il segmento dove l'intervento avrà più leva.
 
@@ -1009,7 +1035,9 @@ Dove:
 
 ## 11.3 Interpretazione
 
-| **DLI Range** | **Stato** | **Azione** |
+Le soglie orientano, non decidono. Due processi con lo stesso DLI possono richiedere azioni opposte: leggi le quattro dimensioni, la frontiera raggiungibile e il contesto. Vicino a una soglia, conta la direzione più del numero.
+
+| **DLI Range** | **Stato** | **Azione tipica** |
 | --- | --- | --- |
 | **0–30** | Critico — muda sistemico, flow bloccato | Intervento urgente. Sprint Kaizen focalizzati su quick win. |
 | **31–55** | In difficoltà — muda significativo, flow parziale | Assessment completo dei 9 muda. Piano di remediation. |
@@ -1040,7 +1068,7 @@ Oltre alle 4 dimensioni del DLI, il framework introduce tre metriche aggiuntive 
 
 Queste tre metriche non entrano nel calcolo del DLI composito (la formula resta invariata), ma:
 
-- Orientano il piano di intervento (Step 5): il primo intervento dello sprint successivo deve aggredire bottleneck, WIP o variabilità, in quest'ordine di priorità. Se manca la dashboard di flow, introducila prima (vedi 11.7).
+- Orientano il piano di intervento (Step 5): di norma il primo intervento dello sprint successivo aggredisce bottleneck, WIP o variabilità, in quest'ordine di priorità. Se manca la dashboard di flow, introducila prima (vedi 11.7).
 
 - Diventano metriche di sprint Kaizen: ogni sprint dichiara su quale delle tre leve fisiche sta agendo e misura il delta a chiusura.
 

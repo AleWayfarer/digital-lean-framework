@@ -47,6 +47,9 @@ Fai all'utente questa prima domanda:
 | "È un processo umano / organizzativo" | **Percorso C** | Il processo riguarda leadership, formazione, decision-making, cultura, organizzazione. La "tecnologia" è un framework, una metodologia, un tool di assessment. |
 | "Un mix" | **Domanda di follow-up** | "Qual è la parte che ti dà più problemi? Partiamo da lì." Poi classifica quella parte. |
 
+Il percorso è un punto di partenza, non un binario. Se durante il lavoro emerge che ne serve un altro, cambia o combina i
+percorsi e scrivi il motivo nel Decision Record.
+
 ---
 
 ## <a name="percorso-a"></a>Percorso A — Non hai ancora digitalizzato
@@ -254,6 +257,12 @@ STEP PERCORSI:
 
 DECISIONE:
 [Cosa si è deciso e perché]
+
+IPOTESI E SFUMATURE:
+[Dati incerti e come verificarli. Cosa sappiamo di questo caso che le domande non dicono]
+
+SEGNALE DI REVISIONE:
+[Il fatto o la data che ci fa riaprire la decisione]
 
 RED FLAG IDENTIFICATI:
 [Eventuali violazioni della Legge Zero intercettate durante il percorso]

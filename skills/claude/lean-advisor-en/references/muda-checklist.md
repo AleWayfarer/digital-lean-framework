@@ -65,6 +65,9 @@ Procedi un muda alla volta, in ordine. Per ciascuno:
 - 2 = Moderato: presente e visibile, impatto significativo
 - 3 = Grave: sistemico, impatto pesante su flow e valore
 
+Il punteggio riassume, non spiega. Accanto al numero scrivi sempre evidenza e contesto. Se sei fra due punteggi, scrivi
+entrambi e il dato che li distingue. Per il calcolo usa quello meglio sostenuto dalle evidenze.
+
 ---
 
 ## Muda 1 — OVERPROCESSING (Sovra-elaborazione)
@@ -364,8 +367,11 @@ TOP 3 MUDA PER IMPATTO:
 2. [Muda Y] (score [N]) — impatto su: [quale dimensione DLI] — bisogno indiretto: [sì/no]
 3. [Muda Z] (score [N]) — impatto su: [quale dimensione DLI] — bisogno indiretto: [sì/no]
 
+SFUMATURE DEL CASO: [cosa i punteggi non dicono — come cambia la scelta]
+
 NOTA DI LETTURA:
-I muda con bisogno indiretto "Sì" hanno PRIORITÀ DI INTERVENTO.
+Di norma i muda con bisogno indiretto "Sì" vengono prima.
+Se scegli un altro ordine, scrivi il motivo.
 Se li elimini, elimini anche il lavoro di trazione (status update,
 escalation, dashboard di tracking, ecc.). È il doppio dividendo.
 ```

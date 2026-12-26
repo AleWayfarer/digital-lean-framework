@@ -59,20 +59,34 @@ Se manca la mappa del processo, si parte da lì: senza mappa questo assessment p
 
 Ogni step ha il suo esito: un cancello (Step 0), un livello 0-3, un livello di autonomia A0-A3 oppure
 basso/medio/alto. Ogni esito porta una motivazione di una riga e la sua fonte: dato misurato, documento, intervista o
-stima. Le scale servono a ragionare, non a sommare: lo Step 9 le legge come vincoli.
+stima. Le scale servono a ragionare, non a sommare.
+
+**È un percorso di ragionamento, non un albero delle decisioni.** Nessuna combinazione di livelli produce da sola il
+verdetto. Le regole hanno tre pesi diversi:
+
+| Tipo | Quali | Come si usa |
+|---|---|---|
+| **Vincolo** | Leggi, contratti, diritti delle persone | Non si deroga |
+| **Protezione** | Autonomia e andon, dati, lock-in non accettabile, partenza da A0 con impatto alto | Si supera solo con la deroga massima (Step 9) |
+| **Indicazione** | Tutto il resto: idoneità, livello di lock-in, ritorno, bilancio lean, ordine di lettura, soglie, 80-20 | Punto di partenza. La persona può scegliere altro e scrive il motivo |
+
+**Ogni step ha la sua sfumatura.** Prima di chiudere uno step chiedi: "Cosa sappiamo di questo caso che la scala non
+dice?". La risposta va nel Report accanto all'esito, e lo Step 9 la legge insieme ai livelli.
 
 **Decide la persona.** Per l'idoneità del processo (Step 1) e il lock-in (Step 6) la regola propone un livello a partire
 dal fattore peggiore. Chi conduce l'assessment può cambiarlo, in più o in meno, scrivendo il motivo. Il report riporta
 il livello della regola, quello scelto, chi ha deciso e perché. Una skill o un agente può proporre la modifica, non
-deciderla. Le regole dello Step 9 si applicano al livello scelto. Si possono
-derogare solo con l'adozione in debito (Step 9).
+deciderla. Per gli altri livelli non si cambia il valore: si scrive la sfumatura, che può cambiare il verdetto.
 
 **Un livello non viaggia mai da solo.** Una scala 0-3 può nascondere i dettagli. Accanto a ogni livello si scrivono
 sempre il fattore che lo limita, la prova e i valori di tutti i fattori.
 
-**Se manca un dato, si scrive `non valutato`.** Non si riempie il vuoto con una stima ottimista. Se manca un esito che
-serve allo Step 9, la raccomandazione resta condizionata e il pilota non parte: raccogliere quel dato diventa un blocco
-da rimuovere (Step 10).
+**Se manca un dato, si scrive `non valutato`.** Non si riempie il vuoto con una stima ottimista. Poi si guarda che cosa
+protegge quel dato:
+
+- **Persone, dati, leggi, contratti, autonomia dell'AI o chi la ferma:** il dato si raccoglie prima del pilota.
+- **Tutto il resto, per esempio costo o ritorno:** diventa un'ipotesi con una fascia (Step 7). Il pilota può partire in
+  piccolo, con un limite di spesa e di tempo, e la verifica per prima.
 
 ---
 
@@ -101,7 +115,10 @@ e somiglia a un successo (DLF Sez 12.4).
 | Il processo è stato mappato e i muda gravi sono stati aggrediti? | Assessment DLI e Sprint Kaizen prima di tutto |
 | Il bottleneck del processo è un'attività cognitiva e ripetibile? | L'AI non muove il throughput: si interviene sul vero bottleneck |
 | Il bisogno diretto è chiaro (tempo, qualità decisionale, carico cognitivo, nuova capacità)? | Torna a VALUE: senza bisogno chiaro è AI washing |
-| Il problema resterebbe anche senza AI, cioè c'è un problema prima della tecnologia? | Se l'AI è la soluzione in cerca di un problema, fermati |
+| Il problema resterebbe anche senza AI, cioè c'è un problema prima della tecnologia? | Forse l'AI è una soluzione in cerca di un problema: cerca il problema prima di continuare |
+
+**Un "no" apre una domanda, non chiude il percorso.** Chiedi quanto pesa in questo caso e se riguarda tutto il processo o
+una sola famiglia di casi. Una parte può passare e un'altra no.
 
 **Esito:** la situazione di partenza, lo scopo, e `passa` oppure `non passa` (con l'azione lean da fare prima). Un
 processo che non passa può comunque ottenere una roadmap (Step 10), il cui primo gradino non è AI. Unica eccezione:
@@ -621,8 +638,8 @@ solo quando ruolo nuovo, budget e date sono definiti.
 
 ## Step 9 — Modello di applicazione
 
-Si incrociano gli step precedenti. Prima i **vincoli**, che escludono opzioni; poi le **preferenze**, che scelgono fra
-quelle rimaste.
+Si leggono insieme gli step precedenti: livelli, ipotesi e sfumature. Prima i **vincoli** e le **protezioni**, che escludono
+opzioni. Poi le **indicazioni**, che aiutano a scegliere fra quelle rimaste. Il verdetto lo ragiona e lo decide la persona.
 
 **Il modello di interazione:**
 
@@ -635,7 +652,8 @@ quelle rimaste.
 
 **Il modello e dove gira:** frontiera esterno, aperto in ambiente dedicato, locale, ibrido (Step 2 e Step 6).
 
-**Regole di decisione (v0.2):**
+**Regole per ragionare (v0.2).** Le regole 2, 3 e 7 e il lock-in `debito non accettabile` sono protezioni. Le altre sono
+indicazioni.
 
 1. **Cancello.** Se lo Step 0 non passa, nessuna AI nuova: la raccomandazione è lean. L'AI già in uso si tiene solo se
    rispetta le regole 2, 3, 6 e 8; altrimenti si corregge, si riduce o si spegne.
@@ -671,8 +689,23 @@ autonomia. Ogni parte riceve uno di questi verdetti; se uno step dà esiti diver
 | `procedi in debito` | Il verdetto sarebbe `rimuovi i blocchi` (o `sconsigliata`, solo con deroga massima), ma aspettare mette a rischio il mercato o la continuità del processo e valgono tutte le condizioni qui sotto | Piano di rientro insieme alla roadmap (Step 10) |
 | `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
 
-I verdetti si leggono in quest'ordine: prima `sconsigliata`, poi `rimuovi i blocchi`, poi `procedi`. Vale il primo che
-corrisponde. `procedi in debito` può sostituire `rimuovi i blocchi`. Può sostituire `sconsigliata` solo con la deroga
+**Come si arriva al verdetto.** Parti dall'ordine `sconsigliata`, `rimuovi i blocchi`, `procedi`: serve a non saltare un
+problema grave. Il primo che corrisponde è una **proposta**, non la risposta. Poi rispondi a quattro domande:
+
+1. Quale fatto pesa di più in questo caso, e perché?
+2. Quali sfumature e ipotesi possono cambiare il verdetto?
+3. Qual è il migliore argomento contro il verdetto proposto?
+4. Quale fatto ci farebbe cambiare idea, e quando lo sapremo?
+
+Se due verdetti sono plausibili, scrivili entrambi con il dato che decide fra i due. Se il verdetto proposto non descrive
+il tuo caso, distingui due situazioni:
+
+- **Il blocco qui non pesa.** Chi possiede il processo cambia il verdetto e scrive fatto, motivo, rischio accettato e
+  segnale di revisione. Se il nuovo verdetto è meno prudente, lo conferma una persona diversa da chi lo propone. Vale solo
+  per le indicazioni. Non vale per le protezioni, né per una `sconsigliata` dovuta a un rischio non accettabile.
+- **Il blocco è reale, ma non puoi aspettare.** È adozione in debito: servono le condizioni e la deroga qui sotto.
+
+`procedi in debito` può sostituire `rimuovi i blocchi`. Può sostituire `sconsigliata` solo con la deroga
 massima. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto e confermato da chi possiede il
 processo, con un responsabile e una scadenza; se manca, è un blocco.
 
@@ -711,7 +744,8 @@ stessi mesi:
 | **Adottare in debito** | Avvio + interessi di ogni mese + costo del rientro |
 | **Alternativa senza AI** | Costo della soluzione + perdita che resta |
 
-**Regola:** il debito è giustificato se costa meno di aspettare e meno dell'alternativa. Ripeti il conto con un'ipotesi
+**Indicazione:** il debito si giustifica quando costa meno di aspettare e meno dell'alternativa. Se conta anche un motivo
+non economico, come la sicurezza o la continuità di un servizio essenziale, scrivilo e fallo valutare a chi firma. Ripeti il conto con un'ipotesi
 prudente: metà del beneficio e un rientro più lungo del 50%. Se con questa ipotesi il debito non regge, riduci il
 perimetro o rinuncia.
 
@@ -776,7 +810,8 @@ resto.
 |---|---|---|---|---|
 | Il bottleneck è l'attesa dell'approvazione (Step 0) | Delegare al Tier 1 le approvazioni sotto soglia | IT Service Manager | Ticket che passano dal manager dall'80% al 20% | Fine del terzo sprint |
 | Nessuno stop-the-line (Step 3) | Dichiarare chi può fermare la lavorazione e quando | IT Service Manager | Almeno un fermo reale, gestito e registrato | Fine del terzo sprint |
-| Costi e maturità `non valutato` (Step 4-5) | Raccogliere i dati mancanti | Chi conduce l'assessment | Esiti compilati, con la fonte | Prima del pilota |
+| Maturità `non valutato` (Step 4) | Raccogliere i dati mancanti | Chi conduce l'assessment | Esito compilato, con la fonte | Prima del pilota |
+| Costi `non valutato` (Step 5) | Scrivere una fascia di costo e un limite di spesa | Chi possiede il processo | Costo misurato su casi reali | Durante il pilota |
 
 ### Piano anti lock-in
 
@@ -842,7 +877,7 @@ riaprire la valutazione.
 
 La roadmap è una scala di gradini, ognuno con un'iniziativa piccola, una metrica e una condizione per salire.
 
-| Gradino | Iniziativa | Metrica principale | Condizione per salire |
+| Gradino | Iniziativa | Metrica principale | Segnale per salire |
 |---|---|---|---|
 | 0 | Semplificazione pre-AI (Sprint Kaizen), se lo Step 0 non è passato | DLI, Flow Ratio | Step 0 passato |
 | 1 | Pilota sul modello raccomandato, su 1-2 casi d'uso (da A0 se l'impatto è alto, regola 7) | Metrica dello Step 7 | Soglia di successo raggiunta per due sprint e bilancio lean misurato che migliora |
@@ -850,7 +885,8 @@ La roadmap è una scala di gradini, ognuno con un'iniziativa piccola, una metric
 | 3 | Gradino di autonomia successivo, se rischio e maturità lo ammettono | Metrica dello Step 7 e tasso di intervento umano | Nuova valutazione degli Step 3-4 |
 
 Ogni gradino è un ciclo di Sprint Kaizen con il Lean Test (DLF Sez 3.6): l'iniziativa deve risalire a un principio e a
-un valore, altrimenti è teatro.
+un valore, altrimenti è teatro. Il segnale per salire è un'indicazione: chi possiede il processo può salire prima o dopo, e
+scrive il motivo. Le protezioni dello Step 9 restano valide.
 
 **Roadmap suggerita da una skill o da un agente.** La roadmap può essere proposta da una skill (per esempio il Lean
 Advisor) o da un agente, a partire dal Report qui sotto. La proposta resta una bozza: la decidono il practitioner e chi
@@ -899,7 +935,8 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 | Step 6 — Lock-in | Esterno e interno, ciascuno basso · medio · alto, con il fattore che limita · scelta sui due assi · rischio e scenario peggiore · `non rilevante` / `debito positivo` / `debito da ridurre` / `debito non accettabile`, con data di revisione e soglia di uscita; se cambiato: livello della regola, chi ha deciso, motivo |
 | Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato · what-if: scenari, scelta, punto di pareggio, ipotesi da verificare e sfumature |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone · lavoro esterno: piano di uscita · lavoro interno: piano di reskill |
-| Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `procedi in debito` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
+| Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `procedi in debito` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate · fatto che pesa di più, argomento contrario, fatto che farebbe cambiare idea · se il verdetto è diverso da quello proposto: motivo, rischio accettato, chi conferma |
+| Sfumature | Per ogni step in cui servono: cosa la scala non dice, chi lo dice, come cambia la scelta |
 | Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito, con evento, what-if, traiettoria attesa del DLI, livello di deroga, chi ha proposto, chi ha firmato, data di fine e soglia di stop |
 
 ---
@@ -928,7 +965,7 @@ peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque
 | **Memoria prigioniera** | Regole e memoria vivono solo dentro lo strumento | Ruleset e memoria fuori dal modello e dallo strumento (Step 10) |
 | **Chi propone si approva da solo** | La stessa persona propone e firma il debito | Chi firma non è chi propone (Step 9) |
 | **Reskill a parole** | Il principio è dichiarato, ma mancano ruolo nuovo, budget e date | Piano di reskill (Step 8) nella roadmap |
-| **Albero delle decisioni** | Si compilano i campi e si segue la regola senza ragionare sul caso | Ipotesi, fasce e sfumature nel what-if (Step 7); la persona decide e motiva |
+| **Albero delle decisioni** | Si compilano i campi e si segue la regola senza ragionare sul caso | Sfumatura in ogni step, ipotesi nel what-if (Step 7), quattro domande sul verdetto (Step 9) |
 | **Urgenza senza prova** | "Lo fanno tutti" basta per partire | Condizioni dell'adozione in debito (Step 9) |
 | **Debito senza rientro** | L'adozione in debito non ha scadenze o budget | Piano di rientro (Step 10); senza, non si parte |
 | **Media che nasconde** | Un solo livello per tutto il processo | Famiglie di casi e profilo dei fattori (Step 1) |
@@ -945,4 +982,4 @@ peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque
 - Serve una durata massima uguale per tutte le deroghe, o la decide ogni volta chi firma?
 - Il costo umano va misurato con le persone (un breve questionario) o stimato dal practitioner?
 - Il bilancio lean deve bloccare anche quando un solo muda sale di poco, o serve una tolleranza?
-- Le regole dello Step 9 vanno tradotte in una tabella di decisione completa?
+- Le quattro domande dello Step 9 bastano a far emergere le sfumature, o ne servono altre?

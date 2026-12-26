@@ -41,13 +41,16 @@ cambiano. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayf
    come.
 5. **Ritmo, non eroismo**: la forza del Kaizen è la cadenza, non il singolo sprint brillante. 26 sprint/anno battono 2
    progetti da 6 mesi.
-6. **Sprint senza dashboard di flow = JIT cieco — non parte** (JIT: Just in Time). In ogni sprint, dichiara dove sta
+6. **Sprint senza visibilità di flow = JIT cieco** (JIT: Just in Time). In ogni sprint, dichiara dove sta
    la dashboard di flow: throughput time (il tempo totale di attraversamento), WIP (Work in Progress, il lavoro in
    corso), throughput. Dichiara anche almeno una soglia di anomaly detection (rilevamento delle anomalie). Se
-   modifichi il flow senza sapere dove guardarlo, lo sprint è teatro lean.
+   modifichi il flow senza sapere dove guardarlo, lo sprint è teatro lean. Per partire bastano tre numeri aggiornati a
+   mano. In caso di urgenza, l'intervento parte insieme a questa visibilità minima.
 7. **La retrospettiva produce uno standard**: il miglioramento si propaga solo se diventa uno standard aggiornato. Se
    la retrospettiva non aggiorna un runbook, un template o una checklist, il miglioramento resta personale (capacità
    evolutiva, DLF v2.5 Sez 10.5.2).
+8. **Le regole sono indicazioni**: se il caso richiede un altro ordine o un'altra scelta, scrivi fatto, motivo, rischio
+   accettato e segnale di revisione (DLF v2.5 Sez 3.3).
 
 ---
 
@@ -196,6 +199,8 @@ FOCUS SETTIMANA:
 
 ### Parte 2 — Retrospettiva (30 min): apprendimento
 
+**Prima di tutto:** cosa è successo in questo sprint che le metriche non dicono?
+
 **4 domande:**
 1. **Cosa ha funzionato?** (da ripetere)
 2. **Cosa non ha funzionato?** (da cambiare)
@@ -232,6 +237,7 @@ JIDOKA:
 • Soglie scattate durante lo sprint: [quali — cosa hanno attivato]
 
 RETROSPETTIVA:
+🔎 Cosa le metriche non dicono: [...]
 ✅ Cosa ha funzionato: [...]
 ❌ Cosa non ha funzionato: [...]
 💡 Cosa abbiamo imparato: [...]

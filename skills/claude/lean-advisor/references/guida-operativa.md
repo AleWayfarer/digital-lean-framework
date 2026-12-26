@@ -74,6 +74,8 @@ Le Sezioni 6 e 7 sono di riferimento. La Sezione 6 contiene le guide rapide per 
 
 *Non partire mai dalla tecnologia per plasmare il processo. Parti dal processo per scegliere la tecnologia.*
 
+**Come leggere le regole di questa Guida.** Servono a ragionare, non a decidere al posto tuo. Leggi, contratti e diritti delle persone sono vincoli. Formule, definizioni e prove sono il metodo comune. Tutto il resto (soglie, priorità, percorsi) è un'indicazione: puoi scegliere altro, se scrivi fatto, motivo, rischio accettato e segnale di revisione (DLF Sez 3.3).
+
 **COSA FARE:** Classifica il processo in uno dei 3 percorsi (A, B, C). Segui i 4 step del percorso scelto. In ogni step, rispondi alle domande indicate. Alla fine compila un Decision Record strutturato, cioè la scheda della decisione.
 
 | **Elemento** | **Dettaglio** |
@@ -555,7 +557,7 @@ Dettagli di calcolo per ciascuna dimensione: vedi DLF v2.5 Sezioni 11.1, 11.2, 1
 
 ## 2.6 Step 5 — Piano di Intervento
 
-Il piano di intervento applica la regola di priorità bottleneck → WIP → variabilità. Aggiunge poi un livello strategico: le azioni matrice-aware, scelte in funzione della transizione di quadrante. Include infine le azioni fonte-aware (sulla fonte di inefficienza) e Jidoka-aware (sulla visibilità del flusso).
+Il piano di intervento parte dall'indicazione di priorità bottleneck → WIP → variabilità. Se il caso richiede un altro ordine, scrivi il motivo. Aggiunge poi un livello strategico: le azioni matrice-aware, scelte in funzione della transizione di quadrante. Include infine le azioni fonte-aware (sulla fonte di inefficienza) e Jidoka-aware (sulla visibilità del flusso).
 
 **Struttura del piano di intervento**
 
@@ -569,7 +571,7 @@ Il piano produce sette output strutturati:
 
 - **4. Le azioni fonte-aware.** Identifica la fonte di inefficienza dominante: lungo throughput time, WIP alto o molti riavvii. Dai priorità agli interventi che agiscono sulla fonte, non solo sui sintomi.
 
-- **5. Le azioni Jidoka-aware.** Ogni sprint deve avere una dashboard di flow e almeno una soglia di anomaly detection attiva. Se manca un dispositivo, introdurlo è la prima azione dello sprint.
+- **5. Le azioni Jidoka-aware.** Ogni sprint ha una dashboard di flow e almeno una soglia di anomaly detection attiva. Se manca un dispositivo, introdurlo è la prima azione dello sprint. Per partire bastano tre numeri aggiornati a mano: throughput time, WIP, throughput. In caso di urgenza, l'intervento parte insieme a questa visibilità minima.
 
 - **6. Le azioni sui warning dello Step 2.** Se il warning Metodo o il warning Causa radice è acceso, almeno uno dei tre interventi agisce sulla sua causa.
 
@@ -983,7 +985,9 @@ A fine retrospettiva, prima di chiudere, il practitioner conduce il **Lean Test*
 
 - Due no → fermati e rifletti prima del prossimo sprint.
 
-- Tre no → torna alla Legge Zero e ricomincia.
+- Tre no → torna alla Legge Zero.
+
+Il numero di no è un segnale. Conta il motivo: cercalo prima di scegliere cosa fare.
 
 **Setting:** il practitioner conduce il Lean Test *con* l'Owner del processo e *senza* chi ha interesse a mantenere lo status quo. Le risposte oneste richiedono un setting onesto.
 
@@ -1010,15 +1014,17 @@ L'80-20 è un orientamento, non una soglia fissa. I rischi gravi su persone, dat
 
 ## 5.2 Regola di prioritizzazione
 
-Applica queste regole nell'ordine:
+Usa queste indicazioni nell'ordine. Aiutano a confrontare gli interventi, non scelgono al posto tuo:
 
-- Tra due interventi a pari quadrante, vince quello che muove una delle tre leve fisiche del flusso (bottleneck → WIP → variabilità).
+- Tra due interventi a pari quadrante, preferisci quello che muove una delle tre leve fisiche del flusso (bottleneck → WIP → variabilità).
 
-- Tra due interventi che muovono leve fisiche diverse, vince quello che aggredisce il bottleneck.
+- Tra due interventi che muovono leve fisiche diverse, preferisci quello che aggredisce il bottleneck.
 
-- Tra due interventi a pari leva fisica, vince quello coerente con la transizione di quadrante dichiarata nello Step 0B. Esempio: nella transizione da Isole a Oceano, vince l'intervento che riduce l'utilizzo e libera il flow.
+- Tra due interventi a pari leva fisica, preferisci quello coerente con la transizione di quadrante dichiarata nello Step 0B. Esempio: nella transizione da Isole a Oceano, preferisci l'intervento che riduce l'utilizzo e libera il flow.
 
-**Domanda guida:** se questo intervento riesce, di quanto si muove il throughput del sistema? Se la risposta è zero, l'intervento agisce su uno step che non è il bottleneck: rivedi la priorità.
+**Domanda guida:** se questo intervento riesce, di quanto si muove il throughput del sistema? Se la risposta è zero, l'intervento agisce su uno step che non è il bottleneck: rivedi la priorità o scrivi per quale altro motivo lo scegli.
+
+**Seconda domanda:** cosa sappiamo di questo caso che i criteri non dicono? Un rischio sulle persone, un cliente in difficoltà o un team che ha bisogno di un primo risultato possono cambiare l'ordine. Scrivi il motivo e quando torni al bottleneck.
 
 # 6. Applicazione per Dominio
 

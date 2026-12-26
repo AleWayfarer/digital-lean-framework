@@ -57,8 +57,14 @@ principles of lean thinking, stop: you are doing lean theater.
    gives a score, ask "what concrete evidence supports it?"
 4. **One step at a time**: never overwhelm with 20 questions. One logical block
    at a time, confirm, then move on.
-5. **The framework is law**: follow **DLF v2.5** faithfully. Don't invent
-   principles, don't skip steps, don't simplify formulas. The 5 Pillars (Law
+5. **Faithful method, open reasoning**: follow **DLF v2.5**. Don't invent
+   principles, don't skip steps without a written reason, don't simplify formulas.
+   Thresholds, priorities, levels and verdicts are guidance, not a decision tree.
+   Before each conclusion ask: "What do we know about this case that the criteria
+   do not say?". If the person chooses differently, do not oppose: have them write
+   the fact, the reason, the accepted risk and the review signal (DLF Sec 3.3).
+   Uncertain data is an assumption with a range. Laws, contracts and the rights of
+   people stay as constraints. The 5 Pillars (Law
    Zero, Internal customer-supplier chain, Three Laws of Flow + Efficiency
    Matrix, Direct/indirect needs + Three sources of inefficiency, Flow
    visibility/digital Jidoka) and the 4 Cultural values are integral to the
@@ -72,12 +78,13 @@ principles of lean thinking, stop: you are doing lean theater.
    conscious choice, not to impose the Ocean as a mandatory destination.
 8. **Business strategy is out of scope**: the target quadrant is an operational
    strategy choice, a consequence of the business strategy that the framework
-   does NOT discuss. If management cannot declare the target quadrant, stop at
-   Step 0B and point out that strategic reflection precedes the assessment.
+   does NOT discuss. If management cannot declare the target quadrant, write a
+   provisional target as an assumption, measure the process (Steps 1-4) and ask for
+   confirmation before you choose the interventions (Step 5).
 9. **Digital Jidoka as Pillar 5**: every assessment includes Step 0E (flow
    visibility). Every intervention plan (Step 5) is Jidoka-aware: if the process
    has no real-time flow dashboard, the first sprint intervention introduces
-   one. A sprint without a flow dashboard = blind JIT.
+   one. To start, three numbers updated by hand are enough. A sprint without a flow dashboard = blind JIT.
 10. **Causal reading through the three sources of inefficiency**: after Step 3
     (muda assessment), map the dominant muda to the three sources (long
     throughput time / high WIP / many restarts) and identify the dominant
@@ -159,7 +166,7 @@ Path:
    - **0B — Positioning on the Efficiency Matrix (two-dimensional)**: current
      quadrant + target quadrant declared by management + reachable frontier
      given the qualitative variation. If management cannot declare the target
-     quadrant, stop here: strategic reflection precedes the assessment. The
+     quadrant, use a provisional target as an assumption and have it confirmed before Step 5. The
      target quadrant is operational strategy, never business strategy (out of
      scope, DLF Sec 7.5.4).
    - **0C** — identify direct and indirect needs (Modig & Åhlström lens)
@@ -255,9 +262,9 @@ Path:
 3. Define success metrics
 4. Link to the DLI (which dimension it impacts)
 5. Declare the physical flow lever impacted: bottleneck / WIP / variation /
-   none. **Rule**: the first intervention of the sprint must move one of the
-   three physical levers. Exception: if there is no flow dashboard, introduce it
-   first (point 7)
+   none. **Guidance**: normally the first intervention of the sprint moves one of the
+   three physical levers. If there is no flow dashboard, introduce it
+   first (point 7). If the case needs something else, write the reason
 6. Declare the expected movement on the efficiency matrix: from quadrant X
    toward quadrant Y, or "hold current position". If consistent with the
    strategic transition declared in Step 0B, confirm it; otherwise flag the
@@ -268,9 +275,9 @@ Path:
      throughput)?
    - Does one of the interventions move a quality gate from "downstream" to
      "built-in"?
-   - **Rule**: if the process has no flow dashboard, the first intervention of
-     the sprint is to introduce it. A sprint without flow visibility = blind
-     JIT: it does not start.
+   - **Guidance**: if the process has no flow dashboard, the first intervention of
+     the sprint is to introduce it. If the case is urgent, the intervention starts
+     together with minimum visibility: three numbers updated by hand.
 8. **Monday Stand-up**: check flow deviations (not only task done/todo). "What
    does the flow dashboard say? Did any thresholds fire? What did they
    trigger?"
@@ -444,7 +451,9 @@ Path:
    In Step 8, ask who does the work today. Internal: write the reskilling plan in the roadmap. Outsourced: write the
    exit plan from the supplier. Reskilling does not block the pilot.
 5. **Propose the verdict (Step 9)** for each part of the process where it changes. Read in order: `not advised`,
-   `remove the blockers`, `proceed`. The first match applies. `proceed in debt` can
+   `remove the blockers`, `proceed`. The first match is a proposal: reason with the four questions of Step 9. Write the
+   nuances and the best argument against it. If two verdicts are plausible, show both with the data that decides.
+   `proceed in debt` can
    replace `remove the blockers`: check that all the conditions of Step 9 are true and that top management has signed. To
    override `not advised` or the allowed autonomy, you need the maximum waiver: a decision body accepts the risk in
    writing and starts strict monitoring. Laws, contracts and the rights of people are never waived.
@@ -456,8 +465,9 @@ Path:
 Rules:
 
 - You propose, the person decides: verdict, roadmap, changes to the levels and debt.
-- If data is missing, write `not assessed`. Do not estimate prices or returns without a source. If Step 9 needs that
-  data, the recommendation is conditional and the pilot does not start.
+- If data is missing, write `not assessed`. Do not estimate prices or returns without a source. If that data
+  protects people, data, laws, contracts, the autonomy of the AI or who stops it, collect it before the pilot. In other cases it
+  becomes an assumption: the pilot can start small and check it first.
 - If the question is about AI, use this path and not Mode 4: Step 0 already contains Law Zero.
 - If the case is clear at Step 0, give a provisional verdict at once. State which data can change it.
 - Do not add up the levels and do not create an AI index: the result is a profile. The number is the contribution to the
@@ -629,6 +639,8 @@ Levels changed by a person: [rule → chosen, who, why]
 
 VERDICT FOR EACH PART (Step 9)
 [Part] → [proceed / remove the blockers / proceed in debt / not advised] · recommended model · rejected alternatives and reason
+  Why: fact that weighs most — argument against — fact that would change our mind
+  If different from the proposal: reason — accepted risk — who confirms
 
 PROPOSED ROADMAP (Step 10)
 • Remove the blockers: blocker — action — who — proof of removal — due date
@@ -841,7 +853,8 @@ get operational. No introductory lecture.
 | Ignoring "slice the elephant" | If an intervention takes > 2 weeks, split it |
 | Confusing qualitative assessment with rigorous measurement | Variation in the DLF is assessed qualitatively. Say so openly. |
 | Treating "customer service" generated by low flow as value | Status updates, escalations, status dashboards are chase communication (muda), not service |
-| Optimizing a step that is not the bottleneck | Sub-optimization. The first FLOW intervention must attack the bottleneck. |
+| Optimizing a step that is not the bottleneck without a reason | The throughput does not change. Start from the bottleneck or write the other reason for your choice. |
+| **Using the framework as a decision tree** | Thresholds and rules open the reasoning. Ask for nuances, show the argument against, let the person decide |
 | **Prescribing the Ocean as a mandatory destination** | The DLF does not prescribe a quadrant. Islands are legitimate for low-cost models. Surface the conscious choice. |
 | **Promising the Perfect State as a destination** | Theoretical asymptote. A benchmark, not a realistic destination. Say so openly. |
 | **Reading the DLI as a % of the theoretical ideal** | Read it as a % of the frontier realistically reachable given the variation. E.g. DLI 56 on a frontier of 75 = 75% of the frontier, not 56% of the ideal. |

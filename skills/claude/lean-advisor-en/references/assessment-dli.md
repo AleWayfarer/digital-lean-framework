@@ -10,10 +10,14 @@ license: CC BY-NC-ND 4.0
 # Assessment DLI — Guida Operativa Completa (v2.5)
 
 Questo file guida il Lean Advisor nell'intero assessment del Digital Lean Index (DLI), dallo Step 0 allo Step 6. Segui
-gli step in ordine. Non saltarne nessuno.
+gli step in ordine. Non saltarne nessuno in silenzio: se uno step non serve, scrivi il motivo.
+
+**Come leggere le regole.** L'assessment serve a ragionare, non a decidere al posto della persona. Formula, definizioni e
+prove restano uguali per tutti. Soglie, priorità e azioni sono indicazioni: puoi scegliere altro, se scrivi fatto, motivo,
+rischio accettato e segnale di revisione (DLF Sez 3.3). Un dato incerto è un'ipotesi con una fascia, non un blocco.
 
 **Cosa cambia in v2.5** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretti i numeri di quattro muda
-nella mappa muda → fonte dello Step 3. Step 0-6, formula del DLI e soglie non cambiano. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayfarer/digital-lean-framework/blob/main/CHANGELOG.md).
+nella mappa muda → fonte dello Step 3. Step 0-6, formula del DLI e soglie non cambiano. Soglie e priorità sono dichiarate come indicazioni. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayfarer/digital-lean-framework/blob/main/CHANGELOG.md).
 
 ---
 
@@ -140,6 +144,10 @@ L'output formale è: posizione attuale + target sulla matrice + frontiera raggiu
 
 **Non c'è una scelta giusta a priori. C'è una scelta coerente con il modello di business.** Il framework non prescrive
 il quadrante: aiuta a far emergere la scelta consapevole.
+
+**Se il management non sa ancora dichiarare il target**, non fermare l'assessment. Scrivi un target provvisorio come
+ipotesi, con chi lo conferma e quando. Gli Step 1-4 misurano il processo di oggi e restano validi. Prima di scegliere gli
+interventi (Step 5), conferma il target o scegli azioni utili con qualunque target.
 
 **Frontiera raggiungibile (preliminare):** la frontiera raggiungibile è il tetto realistico del processo. Osserva la
 variabilità del processo e valuta questo tetto in modo qualitativo. Più alta è la variabilità, più bassa è la
@@ -574,7 +582,10 @@ Range: 0-100.
 
 ### <a name="interpretazione"></a>Tabella di Interpretazione
 
-| DLI | Stato | Azione |
+Le soglie orientano, non decidono. Leggi sempre le quattro dimensioni, la frontiera e il contesto. Vicino a una soglia
+conta la direzione più del numero.
+
+| DLI | Stato | Azione tipica |
 |---|---|---|
 | 0-30 | **CRITICO** — waste sistemico, flow bloccato | Intervento urgente. Sprint Kaizen su quick win. |
 | 31-55 | **IN DIFFICOLTÀ** — waste significativo, flow parziale | Assessment completo dei 9 muda. Piano di remediation. |
@@ -591,7 +602,7 @@ STEP 4 — DLI SCORECARD
 
 DLI COMPOSITO: ([W]×0.30) + ([F]×0.30) + ([C]×0.20) + ([V]×0.20) = [TOTALE]/100
 STATO: [Critico/In difficoltà/In progresso/Eccellente]
-AZIONE RACCOMANDATA: [dalla tabella]
+AZIONE PROPOSTA: [dalla tabella, adattata al caso — motivo]
 ```
 
 ---
@@ -639,7 +650,7 @@ Tre Leggi del Flusso:
 
 **1. PRIMO — Aggredisci il bottleneck.** È la leva con il rapporto impatto/effort (sforzo) più alto. Se ottimizzi uno
 step che NON è il bottleneck, il throughput del processo non cambia. Un intervento può eliminare il bottleneck,
-allargarlo o spostarlo dove pesa meno. In questi casi ha priorità su tutti gli altri.
+allargarlo o spostarlo dove pesa meno. In questi casi, di norma, viene prima degli altri.
 
 **2. SECONDO — Riduci il WIP.** Per la Legge di Little, ridurre il WIP accorcia direttamente il throughput time. Metti
 un cap (limite massimo) a quanto può essere "in corso" nello stesso momento. Usa un sistema pull invece di push: il
@@ -650,9 +661,11 @@ Elimina le interruzioni esterne. L'effetto è a medio termine: il sistema divent
 all'utilizzo.
 
 Gli interventi che non muovono nessuna delle tre leve sono validi, ma vanno dopo. Esempio: eliminare un report inutile
-riduce il muda di Overproduction e migliora il Value Alignment. **Il primo intervento dello sprint deve muovere una
-delle tre leve fisiche.** Eccezione: se manca la dashboard di flow, il primo
-intervento è introdurla (vedi "Azioni Jidoka-aware"). La leva fisica viene subito dopo.
+riduce il muda di Overproduction e migliora il Value Alignment. **Di norma il primo intervento dello sprint muove una
+delle tre leve fisiche.** Se manca la visibilità del flusso, si crea prima quella (vedi "Azioni Jidoka-aware").
+
+**L'ordine è un'indicazione.** Un altro intervento può venire prima, per esempio per un rischio sulle persone, un cliente in
+difficoltà o un team che ha bisogno di un primo risultato. Scrivi il motivo e quando torni al bottleneck.
 
 ### Matrice di prioritizzazione
 
@@ -660,7 +673,7 @@ Classifica ogni intervento candidato su 2 assi:
 - Impatto sul valore: basso / medio / alto
 - Complessità di intervento: bassa / media / alta
 
-Parti SEMPRE dal quadrante alto impatto + bassa complessità (quick win lean, cioè risultati rapidi). **Se più
+Parti dal quadrante alto impatto + bassa complessità (quick win lean, cioè risultati rapidi). **Se più
 interventi stanno nello stesso quadrante**, scegli quello che muove la leva fisica più alta nell'ordine bottleneck →
 WIP → variabilità.
 
@@ -677,8 +690,8 @@ azioni concrete, che dipendono dalla transizione di quadrante dichiarata nello S
 | **Verso Stato Perfetto** | Asintoto. La variabilità abbassa la frontiera e impedisce di arrivarci pienamente. | Riduzione drastica della variabilità di domanda (smoothing, cioè distribuzione uniforme degli arrivi; pull) e di lavorazione (standardizzazione, automazione delle parti deterministiche). Dichiara apertamente che è un benchmark, non una destinazione. |
 | **Mantenimento** | Posizione raggiunta in coerenza con la strategia. | Sprint Kaizen di mantenimento, monitoraggio delle metriche di fisica del flusso, codifica come best practice. Attenzione al ritorno alle vecchie abitudini sotto pressione di breve termine. |
 
-**Regola di compatibilità**: ogni intervento dello sprint deve essere coerente con la transizione verso il quadrante
-target. Esempi:
+**Verifica di compatibilità**: controlla se ogni intervento è coerente con la transizione verso il quadrante target. Se non
+lo è, cambialo oppure scrivi perché serve e per quanto tempo. Esempi:
 - Transizione Isole → Oceano + intervento "saturare ulteriormente il team" = INCOERENTE (peggiora il flow)
 - Transizione Isole → Oceano + intervento "cap WIP" = COERENTE (libera flow)
 - Transizione Deserto → Isole + intervento "spingere utilizzo" = COERENTE (modello low-cost)
@@ -696,19 +709,22 @@ target post-sprint 56 → 80% della frontiera realistica."
 
 ### Azioni Jidoka-aware
 
-Il terzo livello dello Step 5 è il Pillar 5 (Jidoka digitale): ogni intervento dello sprint deve essere coerente con
-esso. Applica tre regole:
+Il terzo livello dello Step 5 è il Pillar 5 (Jidoka digitale): controlla che gli interventi dello sprint siano coerenti con
+esso. Usa tre indicazioni:
 
-**Regola 1 — Visibilità del flusso minima**: ogni sprint deve avere una dashboard di flow (non di stato) accessibile al
+**Indicazione 1 — Visibilità del flusso minima**: ogni sprint ha una dashboard di flow (non di stato) accessibile al
 team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, **il primo intervento
 dello sprint è l'introduzione della dashboard di flow**. Viene prima degli interventi sulle leve fisiche e sui muda. Non puoi accelerare il
 flow se non lo vedi mentre funziona.
 
-**Regola 2 — Anomaly detection con soglie**: in ogni sprint, dichiara almeno una soglia di anomaly detection attiva
+Per partire basta poco: tre numeri aggiornati a mano su un foglio visibile (throughput time, WIP, throughput). Se c'è
+un'urgenza, l'intervento può partire insieme a questa visibilità minima.
+
+**Indicazione 2 — Anomaly detection con soglie**: in ogni sprint, dichiara almeno una soglia di anomaly detection attiva
 sulle metriche di flow (WIP, throughput time, throughput). Tara le soglie sulla baseline, non sui default del tool.
 
-**Regola 3 — Quality gate built-in**: controlla i quality gate rilevati nello Step 0E. Se sono solo a valle, almeno
-uno dei 3 interventi dello sprint deve spostarne uno da "a valle" a "built-in". Esempio: controllo pre-merge invece di
+**Indicazione 3 — Quality gate built-in**: controlla i quality gate rilevati nello Step 0E. Se sono solo a valle, almeno
+uno dei 3 interventi dello sprint ne sposta uno da "a valle" a "built-in". Esempio: controllo pre-merge invece di
 UAT finale.
 
 ### Azioni fonte-aware
@@ -733,10 +749,13 @@ Se un warning è acceso, almeno uno dei tre interventi deve agire sulla sua caus
 
 ### Criterio di scelta finale
 
-Dai priorità assoluta a un intervento che soddisfa insieme queste tre condizioni:
+Preferisci un intervento che soddisfa insieme queste tre condizioni:
 - attacca la fonte dominante;
 - muove una leva fisica (bottleneck/WIP/variabilità);
 - è coerente con la transizione sulla matrice.
+
+Prima di chiudere il piano chiedi: "Cosa sappiamo di questo caso che i criteri non dicono?". Se la risposta cambia
+l'ordine o la scelta, scrivilo nell'output.
 
 **Output Step 5:**
 ```
@@ -760,11 +779,14 @@ INTERVENTO 1 (priorità massima):
 INTERVENTO 2: [...stessi campi...]
 INTERVENTO 3: [...stessi campi...]
 
-REGOLA APPLICATA: il primo intervento [introduce la dashboard di flow, se manca / muove bottleneck, WIP o variabilità].
+ORDINE SCELTO: il primo intervento [crea la visibilità di flusso, se manca / muove bottleneck, WIP o variabilità / altro].
+SFUMATURE DEL CASO: [cosa i criteri non dicono — chi lo dice — come cambia la scelta].
+SCELTA DIVERSA DALL'INDICAZIONE: [nessuna / fatto, motivo, rischio accettato e da chi, segnale o data di revisione].
+IPOTESI DA VERIFICARE: [numero, fascia, la scelta cambia?, come e quando si misura].
 FONTE DOMINANTE AGGREDITA: [quale fonte, da quali interventi].
 WARNING AGGREDITI: [Metodo / Causa radice / nessuno acceso — da quali interventi].
 COERENZA JIDOKA: dashboard di flow attiva? Soglie attive? Quality gate built-in attivi? [sì/parziale/no]
-COERENZA MATRICE: tutti gli interventi sono coerenti con la transizione [X]→[Y].
+COERENZA MATRICE: interventi coerenti con la transizione [X]→[Y]? [sì / no: quale e perché].
 
 FRONTIERA RAGGIUNGIBILE:
 • Variabilità attuale: [stabile/variabile/molto variabile]
