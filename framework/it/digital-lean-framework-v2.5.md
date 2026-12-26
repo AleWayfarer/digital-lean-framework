@@ -154,7 +154,7 @@ Il DLI non è uno strumento tra gli altri: è il **dispositivo di posizionamento
 
 Non è un consulente esterno calato dall'alto e non è un mero esecutore di rituali. È una persona, interna o esterna all'organizzazione. Porta i **5 superpoteri del DNA** (Sezione 13) e la disciplina dei pillar nella vita operativa del processo. Il successo del practitioner è la propria progressiva obsolescenza: quando l'organizzazione migliora da sola (capacità evolutiva, Sezione 10.5.2), il framework ha attecchito.
 
-**Kaizen.** Parola giapponese per **miglioramento continuo a piccoli passi**. Nel DLF, il kaizen non è un'iniziativa straordinaria: è il **battito cardiaco operativo** del framework. È organizzato in **Sprint Kaizen** da 2 settimane (Sezione 10.5.1) con rituali fissi (planning, stand-up, review + retrospettiva). Ogni sprint aggredisce una leva fisica del flusso: bottleneck (collo di bottiglia), WIP (Work in Progress, il lavoro in corso) o variabilità. Lo sprint senza una leva fisica esplicita è teatro lean (Sezione 3.6, Test 2).
+**Kaizen.** Parola giapponese per **miglioramento continuo a piccoli passi**. Nel DLF, il kaizen non è un'iniziativa straordinaria: è il **battito cardiaco operativo** del framework. È organizzato in **Sprint Kaizen** da 2 settimane (Sezione 10.5.1) con rituali fissi (planning, stand-up, review + retrospettiva). Ogni sprint aggredisce una leva fisica del flusso: bottleneck (collo di bottiglia), WIP (Work in Progress, il lavoro in corso) o variabilità. Se uno sprint non muove nessuna leva fisica, dichiara il motivo. Senza motivo, è teatro lean (Sezione 3.6, Test 2).
 
 ## 2.4 Documenti operativi e skill digitale a supporto del framework
 
@@ -174,7 +174,7 @@ La **Guida Operativa DLF** è il "come fare": traduce i pillar e i principi del 
 
 **Documenti satellite:** *muda-checklist*, *assessment-dli*, *sprint-kaizen*, *legge-zero-workflow*. Completano il toolkit operativo. In bozza: *ai-readiness-assessment*, per il track AI Adoption.
 
-**Skill digitale.** La **skill Lean Advisor** è l'advisor digitale del framework. In dialogo guidato con il practitioner, conduce assessment DLI, muda scan (ricerca dei muda), sprint planning e percorsi della Legge Zero. È il framework reso interattivo: si usa in tempo reale durante un assessment o uno sprint.
+**Skill digitale.** La **skill Lean Advisor** è l'advisor digitale del framework. In dialogo guidato con il practitioner, conduce assessment DLI, muda scan (ricerca dei muda), sprint planning e percorsi della Legge Zero. Guida anche il percorso AI Readiness, ancora in bozza. È il framework reso interattivo: si usa in tempo reale durante un assessment o uno sprint.
 
 **Separazione di ruoli: il framework definisce i principi, la guida operativa li applica.** Il DLF (questo documento) stabilisce cosa il framework *è*: valori, pillar, principi, metriche, lente diagnostica. La Guida Operativa stabilisce come si *applica*: workflow, step, template, checklist.
 
@@ -241,7 +241,9 @@ Un albero delle decisioni dà la risposta al posto della persona. Il DLF fa il c
 
 - il segnale o la data che ti fa rivedere la scelta.
 
-Più alto è il rischio, più alto è il livello di chi decide. Per l'AI, i livelli di deroga sono nell'AI Readiness, Step 9.
+Più alto è il rischio, più alto è il livello di chi decide.
+
+**Solo per l'AI esiste un quarto tipo, la protezione.** Riguarda autonomia e andon, dati, lock-in non accettabile e partenza graduale con impatto alto. Si supera solo con una deroga firmata da un organo decisionale. I livelli di deroga sono nell'AI Readiness, Step 9.
 
 **Un dato incerto non ferma il ragionamento.** Scrivilo come ipotesi, con una fascia di valori. Guarda se la scelta cambia dentro quella fascia. Se cambia, è il primo dato da misurare.
 
@@ -285,7 +287,7 @@ Il Lean Test non è una checklist di compliance. È un check di onestà intellet
 
 ### Test 1 — Lo strumento orfano (livello strumento → metodo)
 
-| *Prendi ogni strumento del DLF che hai applicato questa settimana: VSM, DLI, kanban, sprint planning, retrospettiva, dashboard, soglie, matrice. Riesci a nominare in 30 secondi: (a) il principio del framework che lo strumento serve; (b) il valore concreto che il cliente del processo riceve grazie a quel principio?* |
+| *Prendi ogni strumento del DLF che hai applicato in questo sprint: VSM, DLI, kanban, sprint planning, retrospettiva, dashboard, soglie, matrice. Riesci a nominare in 30 secondi: (a) il principio del framework che lo strumento serve; (b) il valore concreto che il cliente del processo riceve grazie a quel principio?* |
 | --- |
 
 Se non riesci, lo strumento è **orfano**: è una procedura che fai perché si fa, scollegata dai principi e dai valori. È la forma più diffusa di teatro lean: gli strumenti restano, il significato evapora.
@@ -306,6 +308,8 @@ Hai fatto 3 sprint con i rituali completi (planning, stand-up, review, retrospet
 **Esempio di metodo cosmetico**: "Abbiamo completato gli sprint, le retrospettive sono state ricche, gli interventi sono stati eseguiti. Ma il DLI è fermo a 45 da 6 settimane e il Flow Ratio non è cambiato." (Metodo senza effetto.)
 
 **Esempio di metodo che produce strategia**: "Dopo 3 sprint, il DLI è passato da 32 a 48 e il throughput time si è ridotto del 30%. Il quadrante è passato da Deserto alla parte bassa di Isole." (Metodo che muove la strategia operativa.)
+
+Se hai fatto meno di 3 sprint, scrivi "troppo presto" e guarda la direzione delle metriche.
 
 Se il test 2 fallisce, ferma gli sprint e fai una **diagnosi dura**. La causa è probabilmente una di queste tre:
 
@@ -695,7 +699,7 @@ Questo non è un limite del framework: è una scelta dichiarata, per tre ragioni
 
 *L'ambizione del framework non è imporre la strategia operativa dall'alto. È fornire al management evidenze pulite per discutere la strategia operativa in modo informato. Attraverso quella discussione, il framework può influenzare (non sostituire) la strategia d'impresa. Il DLI e la Matrice di Efficienza non sono KPI di business strategy. Sono termometri operativi che possono diventare input per le scelte strategiche.*
 
-Implicazione operativa: nel Report DLI, la dichiarazione del quadrante target è sempre del management (Step 0B). Il practitioner non la decide. Se il management non sa dichiarare il quadrante target, il practitioner non procede oltre lo Step 0. Chiede una riflessione preliminare di strategia operativa, che a sua volta può richiedere una discussione di strategia d'impresa. Anche fermarsi è valore.
+Implicazione operativa: nel Report DLI, la dichiarazione del quadrante target è sempre del management (Step 0B). Il practitioner non la decide. Se il management non sa dichiarare il quadrante target, il practitioner chiede una riflessione di strategia operativa. Questa può richiedere anche una discussione di strategia d'impresa. Intanto l'assessment continua con un target provvisorio, scritto come ipotesi: gli Step 1-4 misurano il processo di oggi e restano validi. Il management conferma il target prima dello Step 5. Se non lo conferma, si scelgono solo azioni utili con qualunque target.
 
 ### 7.5.5 La matrice nelle azioni concrete
 
@@ -732,8 +736,10 @@ I bisogni indiretti non nascono per caso. Li producono, in modo sistematico, tre
 | **Fonte di inefficienza** | **Cosa è** | **Bisogni indiretti che genera (digitale)** | **Muda primario associato** |
 | --- | --- | --- | --- |
 | **1. Lungo throughput time** | L'unità di flusso resta nel sistema più del necessario. Le persone non gestiscono bene attese lunghe. | Status update, dashboard di tracking, reassurance, escalation di sollecito, riapertura di richieste credute perse, secondi ticket per chiedere a che punto è il primo. | Waiting, Inventory |
-| **2. Troppe unità di flusso in processo (WIP)** | Il sistema gestisce molte cose contemporaneamente. Le persone perdono il quadro d'insieme, gli errori aumentano, lo stress sale. | Riunioni di review backlog, prioritizzazione continua, dashboard "cosa è aperto", scope creep e dimenticanze, comunicazioni di "aggiornamento progetto". | Overprocessing, Inventory, Unused Talent |
-| **3. Troppi riavvii/handoff per unità di flusso** | Ogni unità passa per molte mani; ogni passaggio è un riavvio mentale. Distorsione informativa ("gioco del telegramma"), perdita di contesto, atteggiamento "non è mio". | Richieste di chiarimento a ogni handoff, riconsegne tra team, double-check ridondante, escalation per "capire chi ha la palla", riunioni di sincronizzazione cross-team. | Transport, Defects, Motion |
+| **2. Troppe unità di flusso in processo (WIP)** | Il sistema gestisce molte cose contemporaneamente. Le persone perdono il quadro d'insieme, gli errori aumentano, lo stress sale. | Riunioni di review backlog, prioritizzazione continua, dashboard "cosa è aperto", scope creep e dimenticanze, comunicazioni di "aggiornamento progetto". | Overprocessing, Inventory, Unused Talent, Perfection Trap |
+| **3. Troppi riavvii/handoff per unità di flusso** | Ogni unità passa per molte mani; ogni passaggio è un riavvio mentale. Distorsione informativa ("gioco del telegramma"), perdita di contesto, atteggiamento "non è mio". | Richieste di chiarimento a ogni handoff, riconsegne tra team, double-check ridondante, escalation per "capire chi ha la palla", riunioni di sincronizzazione cross-team. | Transport, Defects, Motion, Overproduction |
+
+**Le associazioni della tabella sono tipiche, non automatiche.** Lo stesso muda può nascere da un'altra fonte: verifica con le evidenze del caso.
 
 **Le tre fonti sono interconnesse.** Modig insiste su questo: un sistema iperfocalizzato sulla resource efficiency tende ad averle tutte e tre insieme. Spingere l'utilizzo al 100% fa aumentare il WIP, perché serve una riserva di unità di flusso per non avere mai risorse ferme. Il WIP alto fa allungare il throughput time (Legge di Little). Il throughput time lungo richiede coordinamento, riavvii e gestione di interruzioni, cioè più handoff. Ogni fonte alimenta le altre.
 
@@ -780,7 +786,7 @@ Jidoka si declina in quattro dispositivi concreti: visual management, andon, "st
 | **Dispositivo Toyota Lean** | **Declinazione digitale DLF** | **Esempi concreti** |
 | --- | --- | --- |
 | **Visual management** — rendere visibile lo stato del flusso a chiunque, in qualunque momento | **Dashboard di flow real-time** — non di stato. Mostrano il throughput time corrente vs baseline, WIP per step, throughput dei bottleneck, % unità in coda vs in lavorazione. Non "quanti ticket sono aperti" (status), ma "quanto velocemente si muovono" (flow). | Cycle time chart in tempo reale; cumulative flow diagram aggiornato live; indicatori di WIP per ogni step del value stream; flow efficiency dashboard. |
-| **Andon** — segnale visivo/sonoro quando un'anomalia emerge | **Anomaly detection automatico con soglie esplicite** — il sistema notifica quando una metrica esce dal range atteso, non quando qualcuno se ne accorge. | Alert quando WIP supera cap; alert quando throughput time devia >X% dalla baseline; alert quando un ticket supera lo SLA (Service Level Agreement, il livello di servizio concordato) dell'80%; alert su pattern anomali (es. tre handoff consecutivi sullo stesso item). |
+| **Andon** — segnale visivo/sonoro quando un'anomalia emerge | **Anomaly detection automatico con soglie esplicite** — il sistema notifica quando una metrica esce dal range atteso, non quando qualcuno se ne accorge. | Alert quando WIP supera cap; alert quando throughput time devia >X% dalla baseline; alert quando un ticket consuma l'80% del tempo previsto dallo SLA (Service Level Agreement, il livello di servizio concordato); alert su pattern anomali (es. tre handoff consecutivi sullo stesso item). |
 | **Stop the line** — potere di fermare il processo se la qualità non regge | **Digital stop-the-line — potere esplicito di bloccare il delivery** quando una soglia critica è superata, anche se "il business spinge". Non è un automatismo cieco, ma un diritto/dovere dichiarato dei team operativi. | Diritto del team di security di bloccare un rilascio; "no-go" di delivery se la code coverage (quota di codice coperta dai test) < soglia; blocco del backlog quando il WIP cresce fuori controllo; potere del PO (Product Owner) di rifiutare uno sprint review se le metriche non sono pulite. |
 | **Built-in quality** — la qualità si fa al passo, non a valle | **Quality gate built-in — controlli integrati nel processo, non a fine processo** | Code review pre-merge; security shift-left (controlli di sicurezza durante lo sviluppo, non a fine progetto); test automatici in pipeline; validazione output AI prima di propagarlo; controllo a vista pre-deploy. |
 
@@ -822,7 +828,9 @@ La valutazione complessiva del Pillar 5 entra come **componente qualitativa nel 
 
 Se uno sprint non sa rispondere a queste tre domande, sta operando in modalità "just-in-time cieco". Cerca di accelerare il flow senza vedere che cosa fa il flow mentre accelera.
 
-*Lo sprint senza dashboard di flow è teatro lean. È come correre più veloce senza guardare la strada: prima o poi esci di carreggiata, e quando succede non hai abbastanza tempo per reagire.*
+**Visibilità minima.** Per partire bastano tre numeri aggiornati a mano su un foglio visibile: throughput time, WIP, throughput. In caso di urgenza, l'intervento parte insieme a questa visibilità minima.
+
+*Lo sprint senza visibilità del flow è teatro lean. È come correre più veloce senza guardare la strada: prima o poi esci di carreggiata, e quando succede non hai abbastanza tempo per reagire.*
 
 ## 9.4 Anti-pattern del Jidoka digitale
 
@@ -1031,7 +1039,7 @@ Dove:
 
 - **Waste Score normalizzato:** (1 – Waste Score / 27) × 100. Più basso il Waste Score, più alto il punteggio.
 
-- **Complexity Score normalizzato inverso:** definisci un benchmark di riferimento per il tipo di processo (es. max 50 punti per un processo IT standard), poi calcola: (1 – Score / Benchmark) × 100.
+- **Complexity Score normalizzato inverso:** definisci un benchmark di riferimento per il tipo di processo (es. max 50 punti per un processo IT standard), poi calcola: (1 – Score / Benchmark) × 100. Se lo Score supera il Benchmark, il risultato è 0. Usa lo stesso Benchmark in ogni ricalcolo, altrimenti i risultati non si confrontano.
 
 ## 11.3 Interpretazione
 
@@ -1050,9 +1058,9 @@ Oltre alla valutazione qualitativa (0-3 per muda), il DLI prevede metriche quant
 
 **Waste Score - Metriche quantitative per muda:** per ogni muda, affianca alla valutazione qualitativa (0-3) almeno una metrica misurabile. Esempi: Overprocessing = numero di step nel processo vs. step a valore; Waiting = % del throughput time in attesa vs. in lavorazione; Overproduction = % di report/dashboard con zero visualizzazioni in 30 giorni; Defects = tasso di rework (% task riaperti entro 7 giorni); Motion = ore/settimana in meeting vs. ore in lavoro produttivo; Inventory = % licenze software attive vs. pagate, età media del backlog; Transport = numero di handoff per processo end-to-end; Unused Talent = % tempo senior su task operativi vs. strategici; Perfection Trap = numero di rilasci negli ultimi 90 giorni, tempo medio dal primo commit al primo utente reale.
 
-**Flow Ratio - Calcolo operativo:** misura il throughput time end-to-end del processo (dal trigger, l'evento che lo avvia, alla conclusione). Scomponilo in tempo di lavoro effettivo (value-adding time) e tempo di attesa/coda (non-value-adding time). Flow Ratio = value-adding time / throughput time × 100. Esempio: un processo di incident response ha throughput time di 8 ore. Di queste, 2 ore sono lavoro effettivo e 6 ore sono attesa (escalation, approvazioni, handoff). Flow Ratio = 2/8 = 25%. Obiettivo: portalo sopra il 50% eliminando le attese.
+**Flow Ratio - Calcolo operativo:** misura il throughput time end-to-end del processo (dal trigger, l'evento che lo avvia, alla conclusione). Scomponilo in tempo di lavoro effettivo (processing time) e tempo di attesa/coda (waiting time). Flow Ratio = processing time / throughput time × 100. Per convenzione conta tutto il lavoro effettivo, anche quello non a valore: il lavoro non a valore si legge nel Value Alignment e nel Waste Score. Esempio: un processo di incident response ha throughput time di 8 ore. Di queste, 2 ore sono lavoro effettivo e 6 ore sono attesa (escalation, approvazioni, handoff). Flow Ratio = 2/8 = 25%. Obiettivo: alzalo rispetto alla baseline eliminando le attese. Non c'è una soglia uguale per tutti: scegli il target in base al processo e alla frontiera raggiungibile.
 
-**Complexity Score - Calcolo ponderato:** conta gli elementi di complessità: (numero di tool coinvolti × 1) + (numero di handoff × 2) + (livelli di approvazione × 3) + (dipendenze esterne × 2). Esempio: un processo con 6 tool, 4 handoff, 3 livelli di approvazione e 2 dipendenze esterne = 6 + 8 + 9 + 4 = 27. Benchmark suggeriti: processo semplice < 15, processo medio 15-30, processo complesso > 30. Normalizzazione: (1 – Score / Benchmark max) × 100.
+**Complexity Score - Calcolo ponderato:** conta gli elementi di complessità: (numero di tool coinvolti × 1) + (numero di handoff × 2) + (livelli di approvazione × 3) + (dipendenze esterne × 2). Esempio: un processo con 6 tool, 4 handoff, 3 livelli di approvazione e 2 dipendenze esterne = 6 + 8 + 9 + 4 = 27. Benchmark suggeriti: processo semplice < 15, processo medio 15-30, processo complesso > 30. Normalizzazione: (1 – Score / Benchmark max) × 100, con minimo 0.
 
 **Value Alignment - Calcolo operativo:** classifica ogni attività del processo in uno di tre tipi. Tipo A: collegata direttamente a un outcome di valore per il cliente/utente. Tipo B: necessaria ma non a valore (compliance, governance). Tipo C: non a valore e non necessaria (muda puro). Value Alignment = (attività tipo A / totale attività) × 100. Esempio: processo con 20 attività di cui 8 tipo A, 7 tipo B, 5 tipo C. Value Alignment = 8/20 = 40%. Le attività tipo C sono candidate immediate per l'eliminazione.
 
@@ -1087,7 +1095,7 @@ Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer
 | **Elemento** | **Cosa contiene** |
 | --- | --- |
 | **Posizione attuale sulla matrice** | Quadrante (Deserto/Isole/Oceano/Stato Perfetto) + valutazione qualitativa alto/basso su entrambi gli assi. |
-| **Quadrante target** | Dichiarato dal management nello Step 0B esteso dell'assessment (l'"ambizione" strategica — strategia operativa, non d'impresa, vedi Sez 7.5.4). Va dichiarato prima di iniziare l'analisi delle azioni. |
+| **Quadrante target** | Dichiarato dal management nello Step 0B dell'assessment (l'"ambizione" strategica: strategia operativa, non d'impresa, vedi Sez 7.5.4). Se è provvisorio, va confermato prima di scegliere le azioni. |
 | **Vettore di movimento** | Da quadrante attuale a quadrante target. Indica la natura del cambio richiesto. |
 | **Frontiera raggiungibile** | Dato il livello di variabilità qualitativa rilevato, qual è il tetto realisticamente raggiungibile nel quadrante target. Es: "Variabilità alta → Stato Perfetto inaccessibile; vertice realistico dell'Oceano è qualitativamente attorno a 65/100." |
 | **DLI interpretato** | DLI composito (numero 0-100) letto come % della frontiera raggiungibile, non % dell'ideale teorico. Es: "DLI 56 su frontiera 75 → 75% della frontiera realistica." |
@@ -1109,11 +1117,19 @@ Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer
 
 - Le azioni fonte-aware (sulla fonte di inefficienza). Identifica la fonte dominante (lungo throughput time / WIP alto / molti riavvii). Dai priorità agli interventi che agiscono sulla fonte, non solo sui sintomi.
 
-- Le azioni Jidoka-aware (sulla visibilità del flusso): ogni sprint deve avere una dashboard di flow e almeno una soglia di anomaly detection attiva. Se non è così, la prima azione dello sprint è introdurre il dispositivo Jidoka mancante.
+- Le azioni Jidoka-aware (sulla visibilità del flusso): ogni sprint ha una dashboard di flow e almeno una soglia di anomaly detection attiva. Se mancano, di norma la prima azione dello sprint è introdurle. In caso di urgenza basta la visibilità minima (Sez 9.3).
 
 - Le azioni sui warning dello Step 2 (Metodo, Causa radice): se un warning è acceso, almeno uno dei tre interventi agisce sulla sua causa.
 
 - La dichiarazione della frontiera raggiungibile come tetto realistico del DLI nel quadrante target.
+
+**Come si combinano questi criteri.** Non sono sette obblighi separati. Un solo intervento può rispondere a più criteri. Usali in quest'ordine:
+
+1. **Vedere.** Controlla che la visibilità minima del flusso esista.
+2. **Scegliere.** Con il Pareto trova le poche cause che pesano di più. Aggiungi i rischi gravi, anche se sono rari.
+3. **Ordinare.** Parti dal bottleneck, poi WIP, poi variabilità.
+4. **Confrontare.** Tra due interventi simili, preferisci quello che agisce sulla fonte dominante, è coerente con il quadrante target ed elimina un muda con bisogno indiretto.
+5. **Ragionare.** Chiedi: "Cosa sappiamo di questo caso che i criteri non dicono?". La risposta può cambiare l'ordine: scrivi il motivo.
 
 # 12. Applicazione per Dominio
 
@@ -1141,7 +1157,7 @@ Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transve
 
 ## 12.2 Cybersecurity
 
-## Legge Zero: parti dal rischio di business, non dal catalogo del vendor.
+**Legge Zero:** parti dal rischio di business, non dal catalogo del vendor.
 
 **Catena cliente-fornitore interno:** detection → triage → analysis → containment → eradication → recovery. Ogni step ha un cliente interno (il successivo) che eredita le scelte del precedente. Un triage scadente carica l'analysis di rework. Un containment imperfetto costringe l'eradication a tornare indietro.
 
@@ -1342,11 +1358,12 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **DLI — Digital Lean Index** | Indice composito 0-100 della "salute lean" del processo. Baseline e KPI di progresso. | 11 |
 | **DNA del practitioner** | I 5 superpoteri che distinguono un Digital Lean practitioner: ascolto passivo, trasferimento esperienze, connessioni istantanee, pensiero sistemico, semplificazione radicale. | 13 |
 | **Flow efficiency** | Quanto velocemente il valore attraversa il processo dal punto di vista dell'unità di flusso. | 7.5 |
-| **Flow Ratio** | Una delle quattro dimensioni del DLI: tempo a valore / tempo totale del processo end-to-end. | 11.1 |
+| **Flow Ratio** | Una delle quattro dimensioni del DLI: tempo di lavoro effettivo / tempo totale del processo end-to-end. | 11.1 |
 | **Frontiera dell'efficienza** | La curva che limita lo spazio strategico accessibile sulla matrice. Schiacciata dalla variabilità. | 7.5 |
+| **Indicazione** | Regola che orienta: soglia, priorità, livello, verdetto. Si può scegliere altro, scrivendo fatto, motivo, rischio accettato e segnale di revisione. | 3.3 |
 | **Isole** | Quadrante della matrice: basso flow + alto resource. Modelli low-cost dove la coda è prodotto. | 7.5 |
 | **Jidoka digitale** | Pillar 5: rendere visibile lo stato del flusso, identificare le deviazioni, attivare l'intervento. Visual management, andon, stop-the-line, built-in quality. | 9 (Pillar 5) |
-| **Kaizen** | Miglioramento continuo a piccoli passi. Nel DLF, sprint da 2 settimane con rituali fissi e una leva fisica del flusso aggredita. | 10.5 |
+| **Kaizen** | Miglioramento continuo a piccoli passi. Nel DLF, sprint da 2 settimane con rituali fissi. Ogni sprint dichiara la leva fisica che muove. | 10.5 |
 | **Lean Test** | Tre domande anti-teatro lean da porre periodicamente: strumento orfano, metodo cosmetico, strategia in fuga. | 3.6 |
 | **Legge dei Colli di Bottiglia** | Seconda legge del flusso: il throughput dell'intero processo coincide con quello del sub-processo più lento. | 7.2 |
 | **Legge dell'Effetto della Variabilità** | Terza legge del flusso: la variabilità abbassa la frontiera dell'efficienza. Più variabilità, più la curva flow×resource si schiaccia. | 7.3 |
@@ -1354,10 +1371,12 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **Legge Zero** | Il processo prima della tecnologia. Workflow con tre percorsi: A (non digitalizzato), B (remediation), C (processi umani). | 5 (Pillar 1) |
 | **Lente bisogni diretti/indiretti** | Strumento diagnostico fondamentale (Pillar 4): cosa il flusso deve davvero trasportare e cosa è lavoro di trazione. | 8 |
 | **Matrice di Efficienza** | I quattro quadranti dati dagli assi flow × resource: Deserto, Isole, Oceano, Stato Perfetto. | 7.5 |
+| **Metodo comune** | Formula, definizioni, scale e prove. Resta uguale in ogni caso, così i risultati si confrontano. | 3.3 |
 | **MTTR** | Sigla con più significati: tempo medio di risposta (Respond) o di ripristino (Restore). Il significato dipende dal processo: dichiaralo sempre. | 10.1, 12.2 |
 | **Muda** | Spreco. Attività che consuma risorse senza produrre valore. Il DLF codifica 9 muda digitali. | 10.3 |
 | **9 Muda Digitali** | Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap. | 10.3 |
 | **Oceano** | Quadrante della matrice: alto flow + basso resource. Modelli flow lean dove il cliente paga la velocità. | 7.5 |
+| **Pareto (80-20)** | Poche cause generano di solito la maggior parte dell'effetto. Serve a scegliere le cause da affrontare. È un orientamento, non una soglia fissa. | 11.7 |
 | **Percorso A / B / C** | I tre percorsi operativi della Legge Zero: A processo non digitalizzato; B remediation di processo già digitalizzato; C processi umani e organizzativi. | 5.1 |
 | **Perfection Trap** | 9° muda digitale, originale del DLF: ricerca della perfezione che blocca i rilasci e impedisce il feedback dal campo. | 10.3 |
 | **Pillar** | Uno dei cinque fondamenti concettuali del framework. I pillar dicono come è fatto e come si comporta il processo. | 2.1, 5-9 |
@@ -1380,5 +1399,6 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **Value Alignment** | Una delle quattro dimensioni del DLI: % di attività del processo collegate a un outcome di valore definito. | 11.1 |
 | **Value Stream Mapping (VSM)** | Mappa del flusso end-to-end con tempi, handoff, muda. Nel DLF include la catena cliente-fornitore interno per ogni step. | 10.2 |
 | **Variabilità** | Oscillazione del processo. Schiaccia la frontiera dell'efficienza (Legge dell'Effetto della Variabilità). Si riduce con standardizzazione e smoothing (livellamento) degli arrivi. | 7.3 |
+| **Vincolo** | Regola che non si deroga: leggi, contratti, diritti delle persone. | 3.3 |
 | **Waste Score** | Una delle quattro dimensioni del DLI: somma dei punteggi dei 9 muda, da 0 a 27. | 11.1 |
 | **WIP — Work In Progress** | Numero di unità di flusso simultaneamente in lavorazione. Componente della Legge di Little. Limitarlo (cap su WIP) è la leva operativa più rapida sul throughput time. | 7.1 |

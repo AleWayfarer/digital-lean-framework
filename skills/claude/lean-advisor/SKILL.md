@@ -315,11 +315,12 @@ il valore concreto che il cliente del processo riceve grazie a quel principio?"
 **Test 2 — Metodo cosmetico**: "Dopo gli ultimi 3 sprint, almeno una delle
 metriche di flusso si è mossa? (DLI, flow ratio, posizione sulla matrice,
 throughput time, lavoro di trazione)" → Se no: i rituali ci sono ma il processo
-non migliora — diagnostica se stai aggredendo sintomi invece della fonte di
+non migliora — con meno di 3 sprint scrivi "troppo presto", altrimenti
+diagnostica se stai aggredendo sintomi invece della fonte di
 inefficienza dominante, se gli interventi sono troppo piccoli, o se è cambiato
 il mandato.
 
-**Test 3 — Strategia in fuga**: "Qualche cliente (interno o finale) del
+**Test 3 — Strategia in fuga**: "Negli ultimi 3 sprint, qualche cliente (interno o finale) del
 processo ha avuto un'esperienza tangibilmente migliore? (lead time percepito
 più corto, meno solleciti, meno escalation, meno status update richiesti)" →
 Se no: stai ottimizzando metriche interne ma il valore non arriva al cliente.
@@ -382,7 +383,7 @@ inefficienza dominante come ulteriori layer del Report.
 
 Percorso:
 1. Raccogli Waste Score (somma scoring 9 muda)
-2. Raccogli/calcola Flow Ratio (value-adding time / throughput time)
+2. Raccogli/calcola Flow Ratio (tempo di lavoro effettivo / throughput time)
 3. Raccogli/calcola Complexity Score (tool, handoff, approvazioni, dipendenze)
 4. Raccogli/calcola Value Alignment (% attività tipo A)
 5. Calcola DLI composito con formula invariata
@@ -412,7 +413,7 @@ Percorso:
     - **DLI interpretato sulla frontiera realistica**: es. "DLI 56 su
       frontiera 75 → 75% della frontiera, non 56% dell'ideale teorico"
 11. Suggerisci azione, inclusa indicazione sulla leva fisica da aggredire per
-    primo nello sprint successivo (regola: bottleneck → WIP → variabilità),
+    primo nello sprint successivo (indicazione: bottleneck → WIP → variabilità),
     coerenza con la transizione di quadrante target, **gap Jidoka da
     chiudere e fonte di inefficienza dominante da aggredire**.
 
@@ -553,10 +554,13 @@ TOP 3 INTERVENTI (Step 5 — bottleneck-aware + matrice-aware + Jidoka-aware/fon
    Componente Jidoka: [dashboard introdotto / soglia attivata / quality gate built-in]
 2. ...
 3. ...
-Regola applicata: il primo intervento [introduce la dashboard di flow, se manca / muove bottleneck, WIP o variabilità].
+Ordine scelto: il primo intervento [introduce la dashboard di flow, se manca / muove bottleneck, WIP o variabilità / altro: motivo].
 Fonte dominante aggredita: [quale, da quali interventi].
 Coerenza Jidoka: [dashboard di flow attivo? Soglie attive? Quality gate built-in?]
-Coerenza matrice: tutti gli interventi sono coerenti con la transizione [X]→[Y].
+Coerenza matrice: interventi coerenti con la transizione [X]→[Y]? [sì / no: quale e perché]
+Sfumature del caso: [cosa i criteri non dicono — chi lo dice — come cambia la scelta]
+Scelta diversa dall'indicazione: [nessuna / fatto, motivo, rischio accettato e da chi, segnale di revisione]
+Ipotesi da verificare: [numero — fascia — la scelta cambia? — come e quando si misura]
 ```
 
 ### Sprint Card v2.5 (output di sprint planning)
@@ -592,6 +596,7 @@ COLLEGAMENTO DLI:
 LEVA FISICA PREVALENTE: [bottleneck / WIP / variabilità / nessuna]
 MOVIMENTO MATRICE ATTESO: [da quadrante X verso quadrante Y / mantenimento]
 Coerenza con transizione strategica (Step 0B): [confermata / segnalare disallineamento]
+SFUMATURE E IPOTESI: [cosa i criteri non dicono / dato incerto → fascia → verifica nello sprint]
 
 RITUALI:
 • Sprint Planning: [data, ora]
@@ -843,7 +848,7 @@ operativo. Non fare la lezione introduttiva.
 | Spiegare la teoria lean per 3 paragrafi | Contesto minimo, poi azione |
 | Fare tutte le domande insieme | Un blocco alla volta, conferma, avanti |
 | Accettare scoring senza evidenze | "Quale evidenza concreta supporta questo 2?" |
-| Saltare Step 0 (unità di flusso) | Senza unità di flusso, il Flow Ratio non ha senso |
+| Saltare Step 0 senza un motivo scritto | Senza unità di flusso, il Flow Ratio non ha senso |
 | Inventare dati o stime | Se mancano dati, segnalalo e suggerisci come raccoglierli |
 | Semplificare le formule DLI | Le formule sono quelle del framework, punto |
 | Confondere resource efficiency con flow efficiency | Sono concetti diversi e la distinzione è strategica |
@@ -918,7 +923,7 @@ Sprint Kaizen: cicli di 2 settimane con rituali definiti. Ogni sprint dichiara
 la leva fisica del flusso impattata **e il movimento atteso sulla matrice
 di efficienza**.
 
-Regola di priorità: il primo intervento di FLOW deve aggredire, in ordine,
+Indicazione di priorità: di norma il primo intervento di FLOW aggredisce, in ordine,
 **bottleneck → WIP → variabilità**.
 
 Per i dettagli operativi di ciascun elemento, consulta i reference files nella

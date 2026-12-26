@@ -14,11 +14,13 @@ domande diagnostiche, segnali, scoring 0-3, metriche quantitative, **bisogno ind
 inefficienza tipica**.
 
 **Cosa cambia in v2.4** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretto l'ordine di Motion e
-Transport nella mappatura muda → fonte. Punteggi, domande e metriche non cambiano. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayfarer/digital-lean-framework/blob/main/CHANGELOG.md).
+Transport nella mappatura muda → fonte. Punteggi, domande e metriche non cambiano. La storia delle versioni è nel
+[CHANGELOG](https://github.com/AleWayfarer/digital-lean-framework/blob/main/CHANGELOG.md).
 
 La **fonte di inefficienza tipica** (DLF Sez 8.1) dice da quale causa nasce di solito il muda: lungo throughput time
 (il tempo totale di attraversamento), WIP alto (Work in Progress, il lavoro in corso) o molti riavvii. Dopo i
-punteggi, identifica la fonte che genera più muda gravi. Intervieni prima su quella.
+punteggi, identifica la fonte che genera più muda gravi. Orienta lì gli interventi. Le associazioni sono tipiche, non
+automatiche: verificale con le evidenze del caso.
 
 **Mappatura sintetica muda → fonte:**
 
@@ -34,7 +36,8 @@ punteggi, identifica la fonte che genera più muda gravi. Intervieni prima su qu
 | 8. Unused Talent | WIP alto (con il sovraccarico le persone non possono applicare le competenze) |
 | 9. Perfection Trap | WIP alto (troppe iterazioni aperte insieme) |
 
-I muda con **bisogno indiretto SÌ** hanno la priorità. Se elimini uno di questi muda, elimini anche il lavoro di
+A parità di effetto, preferisci i muda con **bisogno indiretto SÌ**. L'ordine finale degli interventi si decide nello Step 5
+dell'Assessment DLI. Se elimini uno di questi muda, elimini anche il lavoro di
 trazione che genera: è il doppio dividendo.
 
 **Collegamento al framework**: questa checklist opera dentro il contesto dei **5 Pillar** del DLF v2.5:
@@ -90,7 +93,8 @@ Performance Indicator, gli indicatori di prestazione) quando ne servono 5.
 - Step che esistono "per sicurezza" senza un rischio reale da mitigare
 
 **Metrica quantitativa**: numero di step nel processo vs. step a valore diretto.
-Formula: step a valore / step totali. Se < 50%, hai overprocessing significativo.
+Formula: step a valore / step totali. Se < 50%, è un segnale di overprocessing: verifica quanti
+step sono necessari per legge o per controllo.
 
 **Bisogno indiretto associato**: **Sì.** Tool complessi e processi ridondanti generano richieste di chiarimento,
 training continuo per l'uso e documentazione di processo. La documentazione, a sua volta, richiede manutenzione. Il
@@ -118,7 +122,7 @@ Silos organizzativi. Dipendenze non gestite.
 - Code di lavoro che crescono
 
 **Metrica quantitativa**: % del throughput time in attesa vs. in lavorazione. Formula: tempo di attesa / throughput
-time × 100. Se > 70%, il processo è dominato dall'attesa.
+time × 100. Se > 70%, di solito l'attesa è il problema principale.
 
 **Bisogno indiretto associato**: **Sì. È il principale generatore di bisogni indiretti.** L'attesa attiva tutti i
 tipici "lavori di trazione": solleciti, richieste di status update, dashboard di tracking, escalation, riunioni di
@@ -336,8 +340,8 @@ la Perfection Trap è probabile.
 **Bisogno indiretto associato**: **Sì.** Rilasci lenti o assenti generano un flusso continuo di richieste: "quando
 arriva X?", "siete ancora in tempo?", "ce la facciamo per la deadline?". Generano anche review di stato infinite,
 riunioni di "allineamento sulla data" e comunicazioni di ritardo. Il muda primario (perfezionismo che non rilascia)
-genera quindi un muda secondario potente: la comunicazione degli slittamenti. Questo lavoro cresce esponenzialmente
-con il ritardo accumulato.
+genera quindi un muda secondario potente: la comunicazione degli slittamenti. Questo lavoro cresce con il ritardo
+accumulato.
 
 ---
 
@@ -370,8 +374,8 @@ TOP 3 MUDA PER IMPATTO:
 SFUMATURE DEL CASO: [cosa i punteggi non dicono — come cambia la scelta]
 
 NOTA DI LETTURA:
-Di norma i muda con bisogno indiretto "Sì" vengono prima.
-Se scegli un altro ordine, scrivi il motivo.
+A parità di effetto, preferisci i muda con bisogno indiretto "Sì".
+L'ordine finale degli interventi si decide nello Step 5.
 Se li elimini, elimini anche il lavoro di trazione (status update,
 escalation, dashboard di tracking, ecc.). È il doppio dividendo.
 ```

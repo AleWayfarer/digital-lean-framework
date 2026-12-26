@@ -24,7 +24,7 @@ e ne applica la regola "process before model". Si mette fra il "processo pulito"
 Kaizen) e la scelta di "quale AI metterci". Non sostituisce nessun asset esistente e non cambia valori, pillar, muda né
 la formula del DLI.
 
-**Cosa non è.** Non è una valutazione della maturità AI di un'intera azienda (quella entra solo come uno dei vincoli,
+**Cosa non è.** Non è una valutazione della maturità AI di un'intera azienda (quella entra solo come uno dei limiti,
 Step 4), non è una gara fra fornitori e non è un business case finanziario completo. È una lente lean su un processo.
 
 ---
@@ -245,7 +245,7 @@ Eventi da considerare sempre:
 - cambia una regola o una legge.
 
 Per ogni voce in "Riduci", "Agisci subito" o "Prepara un piano" scrivi l'azione, chi la fa e la data. Per il lock-in usa
-la stessa mappa con gli scenari dello Step 6.
+gli scenari e la scala dello Step 6.
 
 ### La persona nel giro (human in the loop)
 
@@ -531,7 +531,7 @@ diventa asintotica. Anche un miglioramento grande può muovere poco l'indice. Il
 toglie lavoro oltre all'attesa, cala anche il tempo a valore. Per questo scrivi accanto al contributo le quattro
 dimensioni e la metrica principale, per esempio il throughput time.
 
- Se il processo è nuovo, non c'è un "prima": il primo DLI fa da baseline.
+Se il processo è nuovo, non c'è un "prima": il primo DLI fa da baseline.
 
 ### What-if: confronta gli scenari
 
@@ -655,7 +655,7 @@ opzioni. Poi le **indicazioni**, che aiutano a scegliere fra quelle rimaste. Il 
 **Regole per ragionare (v0.2).** Le regole 2, 3 e 7 e il lock-in `debito non accettabile` sono protezioni. Le altre sono
 indicazioni.
 
-1. **Cancello.** Se lo Step 0 non passa, nessuna AI nuova: la raccomandazione è lean. L'AI già in uso si tiene solo se
+1. **Cancello.** Se lo Step 0 non passa, di norma nessuna AI nuova: la raccomandazione è lean. L'AI già in uso si tiene solo se
    rispetta le regole 2, 3, 6 e 8; altrimenti si corregge, si riduce o si spegne.
 2. **Autonomia.** L'autonomia raccomandata non supera il minimo fra quella ammessa dal rischio (Step 3) e quella
    sostenibile dalla maturità (Step 4: 0 → A0; 1 → fino ad A1; 2 → fino ad A2; 3 → fino ad A3). Senza i cinque elementi
@@ -668,12 +668,13 @@ indicazioni.
    limitato, con una domanda precisa a cui rispondere.
 5. **Costo e ritorno.** Ritorno e costo totale (Step 5 e Step 7) si confrontano sugli stessi 12 mesi. Se il ritorno è
    economico, si confrontano le cifre; se non lo è, chi possiede il processo scrive perché vale quel costo, umano
-   compreso. La prova di sostenibilità non superata è un blocco. Se il ritorno non regge il confronto, si sceglie un modello più semplice o si cambia processo.
+   compreso. La prova di sostenibilità non superata è di norma un blocco. Se il ritorno non regge il confronto, si
+   sceglie un modello più semplice o si cambia processo.
 6. **Lock-in.** A parità di esito si preferisce l'opzione più reversibile. `debito da ridurre` → si parte solo con il
    piano anti lock-in; `debito non accettabile` → l'opzione è esclusa. Vale per il lock-in esterno e per quello interno.
 7. **Impatto.** Impatto alto → il pilota parte da A0, anche se è ammesso di più, e si sale con le persone, non prima
    di loro.
-8. **Bilancio lean.** `peggiora` → è un blocco e non si procede: si ridisegna l'uso dell'AI o si sceglie un modello più
+8. **Bilancio lean.** `peggiora` → di norma è un blocco: si ridisegna l'uso dell'AI o si sceglie un modello più
    semplice. Diventa `sconsigliata` solo se peggiora anche dopo il ridisegno.
    `neutro` → solo pilota; si estende quando il bilancio diventa `migliora`.
 
@@ -684,8 +685,8 @@ autonomia. Ogni parte riceve uno di questi verdetti; se uno step dà esiti diver
 
 | Verdetto | Quando | Cosa segue |
 |---|---|---|
-| `procedi` | Nessun vincolo aperto, ritorno che regge il costo, bilancio lean che non peggiora | Roadmap di adozione (Step 10) |
-| `rimuovi i blocchi` | L'AI avrebbe senso, ma uno o più vincoli oggi la fermano e si possono togliere | Piano di sblocco, poi roadmap (Step 10) |
+| `procedi` | Nessun blocco aperto, ritorno che regge il costo, bilancio lean che non peggiora | Roadmap di adozione (Step 10) |
+| `rimuovi i blocchi` | L'AI avrebbe senso, ma uno o più blocchi oggi la fermano e si possono togliere | Piano di sblocco, poi roadmap (Step 10) |
 | `procedi in debito` | Il verdetto sarebbe `rimuovi i blocchi` (o `sconsigliata`, solo con deroga massima), ma aspettare mette a rischio il mercato o la continuità del processo e valgono tutte le condizioni qui sotto | Piano di rientro insieme alla roadmap (Step 10) |
 | `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
 
@@ -706,7 +707,7 @@ il tuo caso, distingui due situazioni:
 - **Il blocco è reale, ma non puoi aspettare.** È adozione in debito: servono le condizioni e la deroga qui sotto.
 
 `procedi in debito` può sostituire `rimuovi i blocchi`. Può sostituire `sconsigliata` solo con la deroga
-massima. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto e confermato da chi possiede il
+massima. `debito da ridurre` non è un blocco aperto se il piano anti lock-in è scritto e confermato da chi possiede il
 processo, con un responsabile e una scadenza; se manca, è un blocco.
 
 ### Adozione in debito: quando non si può aspettare
@@ -943,7 +944,7 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 
 ## Nessun indice AI: il contributo al DLI
 
-Un numero unico di "AI readiness" darebbe una precisione falsa. Nasconderebbe proprio i vincoli (dati, rischio, persone)
+Un numero unico di "AI readiness" darebbe una precisione falsa. Nasconderebbe proprio i limiti (dati, rischio, persone)
 che devono decidere. Per questo l'esito è il profilo con la decisione dello Step 9.
 
 Il numero che serve esiste già: è il DLI del processo. L'AI contribuisce al DLI come ogni altro intervento, in meglio o in

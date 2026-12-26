@@ -17,7 +17,9 @@ prove restano uguali per tutti. Soglie, priorità e azioni sono indicazioni: puo
 rischio accettato e segnale di revisione (DLF Sez 3.3). Un dato incerto è un'ipotesi con una fascia, non un blocco.
 
 **Cosa cambia in v2.5** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretti i numeri di quattro muda
-nella mappa muda → fonte dello Step 3. Step 0-6, formula del DLI e soglie non cambiano. Soglie e priorità sono dichiarate come indicazioni. La storia delle versioni è nel [CHANGELOG](../../CHANGELOG.md).
+nella mappa muda → fonte dello Step 3. Step 0-6, formula del DLI e soglie non
+cambiano. Soglie e priorità sono dichiarate come indicazioni. La storia delle versioni è nel
+[CHANGELOG](../../CHANGELOG.md).
 
 ---
 
@@ -67,11 +69,12 @@ L'unità di flusso NON è lo strumento (il ticket, l'alert, il corso). È il val
 | Dominio | Unità di flusso corretta | Unità di flusso SBAGLIATA |
 |---|---|---|
 | Cybersecurity | Il processo di business da garantire integro | L'alert, l'incidente, il ticket |
-| IT Service Delivery | La richiesta dell'utente (il bisogno) | Il ticket IT |
-| Formazione | Il bisogno di competenza → competenza applicata | Il corso, le ore di aula |
-| Digital Transformation | Il processo di business da trasformare | Il progetto IT, la feature |
-| HR/People | Il candidato → collaboratore produttivo | Il CV, la posizione aperta |
-| Decision-making | La decisione da prendere | Il report, il meeting |
+| IT and Digital Service Delivery | La richiesta dell'utente (il bisogno) | Il ticket IT |
+| Leadership & People: formazione | Il bisogno di competenza → competenza applicata | Il corso, le ore di aula |
+| Leadership & People: selezione | Il candidato → collaboratore produttivo | Il CV, la posizione aperta |
+| Leadership & People: decisioni | La decisione da prendere | Il report, il meeting |
+| AI Adoption | Il processo da accelerare o la nuova capacità da creare | Il modello, il prompt, la licenza |
+| Digital Transformation Programs | Il processo di business da trasformare | Il progetto IT, la feature |
 
 Se l'utente confonde l'unità di flusso con lo strumento, correggi:
 > "Attenzione: stai descrivendo lo strumento (il ticket), non l'unità di flusso.
@@ -103,8 +106,9 @@ Output Step 0A:
 - Confini dichiarati: [da X a Y, con razionale]
 - Livello di astrazione: [macro / meso / micro]
 
-RED FLAG: se l'utente non sa rispondere alla domanda "dove inizia e dove finisce il processo", non andare oltre lo
-Step 0A. La discussione dei confini è già un output di valore.
+RED FLAG: se l'utente non sa rispondere alla domanda "dove inizia e dove finisce il processo", discuti prima i confini.
+La discussione è già un output di valore. Se il dubbio resta, scrivi confini provvisori come ipotesi, con chi li conferma
+e quando. Usa gli stessi confini per tutto l'assessment e confermali prima dello Step 4. Se cambiano, rifai le misure.
 
 ### 0B — Posizionamento sulla Matrice di Efficienza
 
@@ -138,8 +142,9 @@ L'output formale è: posizione attuale + target sulla matrice + frontiera raggiu
 
 **Domande per dichiarare il quadrante TARGET:**
 - "Qual è il modello di business del processo? Il cliente paga la velocità o il prezzo?"
-- Se il cliente paga la velocità → quadrante target = Oceano
-- Se accetta il flow basso in cambio del prezzo → quadrante target = Isole
+- Se il cliente paga la velocità, di solito il target è l'Oceano
+- Se accetta il flow basso in cambio del prezzo, di solito il target è Isole
+- Se il modello è misto, dividi il processo in famiglie di casi e scrivi un target per ciascuna
 - Se il quadrante attuale è Deserto → il target è qualunque quadrante diverso
 
 **Non c'è una scelta giusta a priori. C'è una scelta coerente con il modello di business.** Il framework non prescrive
@@ -515,6 +520,8 @@ intervenire per eliminarli alla radice.
 | **2. Troppe unità di flusso in processo (WIP alto)** — il sistema gestisce molte cose contemporaneamente | Overprocessing (#1), Inventory (#6), Unused Talent (#8), Perfection Trap (#9) |
 | **3. Troppi riavvii/handoff per unità di flusso** — perdita di contesto a ogni passaggio | Transport (#7), Defects (#4), Motion (#5), Overproduction (#3) |
 
+La mappa è tipica, non automatica: verifica l'associazione con le evidenze del caso.
+
 Le tre fonti sono interconnesse. Un sistema concentrato solo sulla resource efficiency tende ad averle tutte e tre
 insieme. Di solito, però, *una è dominante*: quella che genera la maggioranza dei muda gravi osservati.
 
@@ -550,6 +557,8 @@ muda).
 **2. Flow Ratio**
 - Input: dal Value Stream Map (Step 2)
 - Formula: (Processing time / Throughput time) × 100
+- Processing time: tutto il lavoro effettivo, anche quello non a valore. Il lavoro non a valore si legge nel Value
+  Alignment e nel Waste Score
 - Risultato: 0% → 100% (ideale)
 
 **3. Complexity Score**
@@ -560,7 +569,7 @@ muda).
   - Processo medio: 15-30
   - Processo complesso: > 30
 - Normalizzazione inversa: (1 - Score/Benchmark_max) × 100
-  - Benchmark_max: definire con l'utente (default 50 per processo IT standard)
+  - Benchmark_max: definire con l'utente (default 50 per processo IT standard). Usa lo stesso valore in ogni ricalcolo
   - Se Score > Benchmark_max, il risultato è 0 (non negativo)
 
 **4. Value Alignment**
@@ -645,8 +654,7 @@ Il Pareto dice quali cause affrontare. La regola di priorità qui sotto dice in 
 
 ### Regola di priorità — Bottleneck → WIP → Variabilità
 
-Se hai più interventi candidati a parità di impatto sul DLI, applica questa regola di priorità. La regola deriva dalle
-Tre Leggi del Flusso:
+Se hai più interventi candidati a parità di impatto sul DLI, parti da questo ordine. Deriva dalle Tre Leggi del Flusso:
 
 **1. PRIMO — Aggredisci il bottleneck.** È la leva con il rapporto impatto/effort (sforzo) più alto. Se ottimizzi uno
 step che NON è il bottleneck, il throughput del processo non cambia. Un intervento può eliminare il bottleneck,
@@ -713,9 +721,9 @@ Il terzo livello dello Step 5 è il Pillar 5 (Jidoka digitale): controlla che gl
 esso. Usa tre indicazioni:
 
 **Indicazione 1 — Visibilità del flusso minima**: ogni sprint ha una dashboard di flow (non di stato) accessibile al
-team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, **il primo intervento
-dello sprint è l'introduzione della dashboard di flow**. Viene prima degli interventi sulle leve fisiche e sui muda. Non puoi accelerare il
-flow se non lo vedi mentre funziona.
+team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, di norma **il primo
+intervento dello sprint è l'introduzione della dashboard di flow**. Viene prima degli interventi sulle leve fisiche e sui
+muda. Non puoi accelerare il flow se non lo vedi mentre funziona.
 
 Per partire basta poco: tre numeri aggiornati a mano su un foglio visibile (throughput time, WIP, throughput). Se c'è
 un'urgenza, l'intervento può partire insieme a questa visibilità minima.
@@ -723,7 +731,7 @@ un'urgenza, l'intervento può partire insieme a questa visibilità minima.
 **Indicazione 2 — Anomaly detection con soglie**: in ogni sprint, dichiara almeno una soglia di anomaly detection attiva
 sulle metriche di flow (WIP, throughput time, throughput). Tara le soglie sulla baseline, non sui default del tool.
 
-**Indicazione 3 — Quality gate built-in**: controlla i quality gate rilevati nello Step 0E. Se sono solo a valle, almeno
+**Indicazione 3 — Quality gate built-in**: controlla i quality gate rilevati nello Step 0E. Se sono solo a valle, di norma almeno
 uno dei 3 interventi dello sprint ne sposta uno da "a valle" a "built-in". Esempio: controllo pre-merge invece di
 UAT finale.
 
@@ -740,7 +748,8 @@ fonte, non solo i sintomi.**
 
 ### Azioni sui warning dello Step 2
 
-Se un warning è acceso, almeno uno dei tre interventi deve agire sulla sua causa. L'ordine degli interventi non cambia.
+Se un warning è acceso, di norma almeno uno dei tre interventi agisce sulla sua causa. L'ordine degli interventi non
+cambia.
 
 | Warning acceso | Azione |
 |---|---|
@@ -749,10 +758,14 @@ Se un warning è acceso, almeno uno dei tre interventi deve agire sulla sua caus
 
 ### Criterio di scelta finale
 
-Preferisci un intervento che soddisfa insieme queste tre condizioni:
+Un solo intervento può rispondere a più criteri: non servono tre interventi per tre indicazioni. Usa i criteri in
+quest'ordine: vedere, scegliere, ordinare, confrontare, ragionare (DLF Sez 11.7).
+
+Tra due interventi simili, preferisci quello che soddisfa più condizioni:
 - attacca la fonte dominante;
 - muove una leva fisica (bottleneck/WIP/variabilità);
-- è coerente con la transizione sulla matrice.
+- è coerente con la transizione sulla matrice;
+- elimina un muda con bisogno indiretto "Sì" (doppio dividendo).
 
 Prima di chiudere il piano chiedi: "Cosa sappiamo di questo caso che i criteri non dicono?". Se la risposta cambia
 l'ordine o la scelta, scrivilo nell'output.
@@ -763,7 +776,7 @@ STEP 5 — PIANO DI INTERVENTO (matrice-aware, Jidoka-aware e fonte-aware)
 
 PARETO: [cause scelte] = [X]% dell'effetto totale — unità: [ore / richieste / errori / costo] — [misura / stima]
 
-INTERVENTO 1 (priorità massima):
+INTERVENTO 1 (il primo da fare):
 • Muda target: [muda]
 • Fonte di inefficienza aggredita: [Lungo TT / WIP / Riavvii]
 • Intervento: [cosa]
@@ -865,4 +878,7 @@ LESSON LEARNED:
 • Cosa ha funzionato: [...]
 • Cosa non ha funzionato: [...]
 • Cosa cambiamo: [...]
+• Cosa le metriche non dicono: [...]
+• Ipotesi verificate: [ipotesi → misura → la scelta cambia?]
+• Scelte diverse dall'indicazione: [segnale di revisione scattato? sì/no → azione]
 ```

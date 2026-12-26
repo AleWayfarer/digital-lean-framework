@@ -275,7 +275,8 @@ PROSSIMO PASSO:
 
 ## <a name="red-flag"></a>Red Flag — Segnali di violazione della Legge Zero
 
-Se intercetti una di queste situazioni, segnalala all'utente:
+Se intercetti una di queste situazioni, segnalala all'utente. Un segnale apre una domanda, non chiude la decisione: chiedi
+il motivo prima di concludere.
 
 | Segnale | Violazione | Risposta |
 |---|---|---|
@@ -284,4 +285,4 @@ Se intercetti una di queste situazioni, segnalala all'utente:
 | "Tutti usano [piattaforma], dobbiamo averla anche noi" | Benchmark senza contesto | "Il fatto che altri la usino non significa che serva a te. Qual è il TUO processo?" |
 | "Implementiamo il framework [X] di [guru]" | Framework prima del bisogno | "Perché? Qual è il bisogno a cui [framework] risponde? Potrebbe essere eccessivo." |
 | "Aggiorniamo il sistema perché è vecchio" | Modernizzazione fine a sé stessa | "Vecchio non è automaticamente sbagliato. Il processo funziona? Genera waste?" |
-| "Mettiamo l'AI su [processo]" | AI washing (AI usata come etichetta) | "Prima: il processo è pulito? L'AI su un processo sporco amplifica il disordine." |
+| "Mettiamo l'AI su [processo]" | AI washing (AI usata come etichetta) | "Prima: il processo è pulito? L'AI su un processo sporco amplifica il disordine. Poi usa l'AI Readiness Assessment." |

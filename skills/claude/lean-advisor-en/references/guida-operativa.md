@@ -98,9 +98,11 @@ Poni questa prima domanda:
 | Umano / organizzativo | **Percorso C** | Il processo riguarda leadership, formazione, decision-making, cultura. La "tecnologia" è un framework, una metodologia, uno strumento HR. |
 | Un mix | **Follow-up** | Chiedi: "Qual è la parte che dà più problemi?" e classifica quella parte. |
 
+Il percorso è un punto di partenza, non un binario. Se durante il lavoro ne serve un altro, cambia o combina i percorsi e scrivi il motivo nel Decision Record.
+
 ## 1.2 Percorso A — Non hai ancora digitalizzato
 
-Esegui i 4 step in sequenza. Non saltare nessuno step.
+Esegui i 4 step in sequenza. Se uno step non serve, scrivi il motivo.
 
 ### Step A1 — COMPRENDI
 
@@ -222,6 +224,8 @@ Alla fine di qualsiasi percorso, compila questo template:
 | **Contesto** | [breve descrizione del punto di partenza] |
 | **Step percorsi** | [sintesi di ciascuno dei 4 step con output] |
 | **Decisione** | [cosa si è deciso e perché] |
+| **Ipotesi e sfumature** | [dati incerti e come verificarli; cosa sappiamo di questo caso che le domande non dicono] |
+| **Segnale di revisione** | [il fatto o la data che ci fa riaprire la decisione] |
 | **Red Flag identificati** | [violazioni della Legge Zero intercettate] |
 | **Prossimo passo** | [azione concreta con owner e data] |
 
@@ -243,14 +247,14 @@ L'Assessment DLI è il percorso strutturato in 7 step (da 0 a 6) che misura la s
 
 | **Elemento** | **Dettaglio** |
 | --- | --- |
-| **CON CHI** | Owner del processo, 2-3 operatori che vivono il processo, 1 stakeholder di business. Per lo Step 0B deve essere presente chi può dichiarare il quadrante target strategico. |
+| **CON CHI** | Owner del processo, 2-3 operatori che vivono il processo, 1 stakeholder di business. Per lo Step 0B invita chi può dichiarare il quadrante target. Se non è disponibile, usa un target provvisorio. |
 | **QUANTO TEMPO** | Assessment completo (Step 0-5): 4.5-6.5 ore distribuite su 3 sessioni. Step 0-1: 75-105 min (con 0C bisogni, 0D catena interna e 0E visibilità del flusso). Step 2: 75-105 min. Step 3: 60-90 min. Step 4-5: 60-90 min (incluse le azioni matrice-aware). Step 6: 30 min (a fine sprint). |
 | **COSA NE ESCE** | Report DLI completo: baseline, muda assessment, DLI scorecard, metriche di fisica del flusso, posizionamento sulla matrice di efficienza con frontiera raggiungibile, matrice della catena interna, piano di intervento matrice-aware. |
 | **COME SI MISURA** | DLI composito calcolato e documentato. Quadrante attuale e target dichiarati. Piano di intervento con owner, metriche, sprint target, leva fisica del flusso impattata e transizione di quadrante. |
 
 ## 2.1 Step 0 — Orientamento Strategico
 
-Prima di qualsiasi calcolo, rispondi a cinque domande fondamentali. Non saltare nessun sotto-step:
+Prima di qualsiasi calcolo, rispondi a cinque domande fondamentali. Se un sotto-step non serve, scrivi il motivo:
 
 - 0A: senza unità di flusso e confini del sistema, il Flow Ratio non ha senso
 
@@ -300,7 +304,7 @@ Il risultato è: tre processi diversi, tre throughput time diversi, tre piani di
 
 - A che livello di astrazione stai guardando? Macro (catena team), meso (catena ruoli), micro (catena attività)?
 
-**RED FLAG sui confini:** se l'interlocutore non sa rispondere alla domanda "dove inizia e dove finisce il processo?", non procedere oltre lo Step 0A. La discussione dei confini è già un output di valore: chiarisce cosa il management vuole davvero ottimizzare.
+**RED FLAG sui confini:** se l'interlocutore non sa rispondere alla domanda "dove inizia e dove finisce il processo?", discuti prima i confini. La discussione è già un output di valore: chiarisce cosa il management vuole davvero ottimizzare. Se il dubbio resta, scrivi confini provvisori come ipotesi, con chi li conferma e quando. Usa gli stessi confini per tutto l'assessment e confermali prima del calcolo del DLI (Step 4). Se cambiano, rifai le misure.
 
 **OUTPUT STEP 0A:** Unità di flusso: [cosa] │ Confini dichiarati: [inizio → fine, con razionale] │ Livello di astrazione: [macro / meso / micro]
 
@@ -310,7 +314,7 @@ Valuta dove si trova oggi il processo (quadrante attuale). Poi fai dichiarare do
 
 **Output formale:** posizione attuale + target sulla matrice.
 
-**Nota importante:** il quadrante target è una scelta di **strategia operativa**, conseguenza della strategia d'impresa. Il framework NON discute la strategia d'impresa (DLF v2.5, Sez 7.5.4). Il practitioner, cioè chi applica il DLF, non sceglie il quadrante al posto del management: ne facilita la dichiarazione. Se il management non sa dichiarare il quadrante target, fermati qui. La discussione è già un output.
+**Nota importante:** il quadrante target è una scelta di **strategia operativa**, conseguenza della strategia d'impresa. Il framework NON discute la strategia d'impresa (DLF v2.5, Sez 7.5.4). Il practitioner, cioè chi applica il DLF, non sceglie il quadrante al posto del management: ne facilita la dichiarazione. Se il management non sa ancora dichiararlo, scrivi un target provvisorio come ipotesi, con chi lo conferma e quando. Gli Step 1-4 restano validi. Conferma il target prima dello Step 5, o scegli azioni utili con qualunque target.
 
 **I quattro quadranti:**
 
@@ -335,7 +339,7 @@ Valuta dove si trova oggi il processo (quadrante attuale). Poi fai dichiarare do
 
 - Qual è il modello di business del processo? Il cliente paga la velocità o il prezzo?
 
-- Se il cliente paga la velocità → quadrante target = Oceano. Se accetta il flow basso in cambio del prezzo → quadrante target = Isole. Non c'è una scelta giusta a priori. C'è una scelta coerente con il modello di business.
+- Se il cliente paga la velocità, di solito il target è l'Oceano. Se accetta il flow basso in cambio del prezzo, di solito il target è Isole. Se il modello è misto, dividi il processo in famiglie di casi e scrivi un target per ciascuna. Non c'è una scelta giusta a priori. C'è una scelta coerente con il modello di business.
 
 - Se il quadrante attuale è Deserto → il target è qualunque quadrante diverso. Dal Deserto si deve uscire.
 
@@ -412,7 +416,7 @@ Lo Step 0E applica il Pillar 5 del DLF v2.5 (Sezione 9, Jidoka digitale). Il pri
 | **Dispositivo Jidoka** | **Domanda da porre** | **Risposta attesa** |
 | --- | --- | --- |
 | **Visual management** (gestione a vista) | Esistono dashboard di flow in tempo reale (throughput time corrente vs baseline, WIP per step, throughput dei bottleneck)? O solo dashboard di stato ("quanti ticket aperti")? | Sì = flow / Parziale / Solo stato / No dashboard |
-| **Andon / Anomaly detection** (rilevamento delle anomalie) | Esistono soglie esplicite su WIP, throughput time e SLA (Service Level Agreement, i livelli di servizio concordati), con notifica automatica quando un valore le supera? O le anomalie emergono solo quando esplodono? | Soglie esplicite / Soglie ma manuali / No soglie |
+| **Andon / Anomaly detection** (rilevamento delle anomalie) | Esistono soglie esplicite su WIP, throughput time e SLA (Service Level Agreement, i livelli di servizio concordati), con notifica automatica quando un valore le supera? O le anomalie emergono solo quando esplodono? | Soglie esplicite / Soglie ma manuali / Solo SLA / No soglie |
 | **Stop the line** (fermare la linea) | Il team ha il potere/dovere dichiarato di fermare il delivery se la qualità non regge? E nei fatti lo esercita? | Dichiarato + esercitato / Dichiarato ma mai esercitato / Non esiste |
 | **Built-in quality** (qualità integrata nel processo) | I quality gate sono al passo (prima del merge, in pipeline, prima del deploy) o a fine processo (UAT, User Acceptance Test, finale, audit a posteriori)? | Built-in / Misti / A valle |
 
@@ -565,17 +569,19 @@ Il piano produce sette output strutturati:
 
 - **1. Le 3 azioni prioritarie sui 9 muda**, scelte con il Pareto (Sezione 5).
 
-- **2. La leva fisica del flusso impattata dalla prima azione**, in ordine di priorità: bottleneck → WIP → variabilità. Eccezione: se manca la dashboard di flow, la prima azione è introdurla. La leva fisica viene subito dopo.
+- **2. La leva fisica del flusso impattata dalla prima azione.** Di norma l'ordine è bottleneck → WIP → variabilità. Se manca la dashboard di flow, di norma la prima azione è introdurla. La leva fisica viene subito dopo.
 
 - **3. Le azioni matrice-aware in funzione della transizione.** Parti dalla coppia (quadrante attuale → quadrante target) dichiarata in 0B. Scegli le azioni specifiche nella tabella sotto.
 
 - **4. Le azioni fonte-aware.** Identifica la fonte di inefficienza dominante: lungo throughput time, WIP alto o molti riavvii. Dai priorità agli interventi che agiscono sulla fonte, non solo sui sintomi.
 
-- **5. Le azioni Jidoka-aware.** Ogni sprint ha una dashboard di flow e almeno una soglia di anomaly detection attiva. Se manca un dispositivo, introdurlo è la prima azione dello sprint. Per partire bastano tre numeri aggiornati a mano: throughput time, WIP, throughput. In caso di urgenza, l'intervento parte insieme a questa visibilità minima.
+- **5. Le azioni Jidoka-aware.** Ogni sprint ha una dashboard di flow e almeno una soglia di anomaly detection attiva. Se mancano, di norma introdurle è la prima azione dello sprint. Per partire bastano tre numeri aggiornati a mano: throughput time, WIP, throughput. In caso di urgenza, l'intervento parte insieme a questa visibilità minima.
 
 - **6. Le azioni sui warning dello Step 2.** Se il warning Metodo o il warning Causa radice è acceso, almeno uno dei tre interventi agisce sulla sua causa.
 
 - **7. La dichiarazione della frontiera raggiungibile** come tetto realistico del DLI nel quadrante target (qualitativa, basata sulla variabilità rilevata).
+
+Un solo intervento può rispondere a più criteri. L'ordine in cui usarli è nel DLF Sez 11.7: vedere, scegliere, ordinare, confrontare, ragionare.
 
 ### Tabella delle azioni matrice-aware
 
@@ -604,6 +610,8 @@ Compila il Report DLI con questi elementi, incluso il posizionamento strategico:
 | **Fonte di inefficienza dominante** | Da Step 3: la fonte che genera la maggior parte dei muda osservati (lungo throughput time / WIP alto / molti riavvii). |
 | **Warning** | Da Step 2: Metodo e Causa radice (acceso / spento / non valutato), con l'evidenza. Non entrano nella formula del DLI. |
 | **Piano di intervento** | 3 azioni prioritarie + leva fisica + transizione sulla matrice + fonte aggredita + componente Jidoka + frontiera dichiarata. |
+| **Ipotesi da verificare** | Numero, fascia, se la scelta cambia dentro la fascia, come e quando si misura. |
+| **Sfumature e scelte diverse** | Cosa i criteri non dicono. Se la scelta è diversa dall'indicazione: fatto, motivo, rischio accettato e da chi, segnale di revisione. |
 
 **OUTPUT STEP 5:** Report DLI completo con baseline numerica, posizionamento matrice, frontiera raggiungibile, visibilità del flusso, fonte dominante, piano di intervento pronto per lo Sprint Kaizen.
 
@@ -680,7 +688,7 @@ Questo è un assessment DLI completo su un processo reale. Include i confini esp
 | Visual management | Dashboard di stato presenti (ticket aperti, ticket per analista, ticket scaduti). Nessuna dashboard di flow (throughput time corrente vs baseline, WIP per step, throughput dei bottleneck). | **Gap dominante**: il team opera senza visibilità del flow. |
 | Anomaly detection | Soglia esistente: alert quando ticket > 5gg supera SLA. Nessuna soglia su WIP, throughput time medio, throughput. | Soglie parziali e tarate solo su SLA, non sulla fisica del flow. |
 | Stop the line | Non dichiarato. Sotto pressione, il team "passa avanti" i ticket anche se la qualità del triage è scarsa. | Non esiste come dispositivo. |
-| Built-in quality | Quality gate solo alla validazione finale (Step 5). Nessun controllo built-in nei passaggi intermedi (triage, approvazione, esecuzione). | Misti: controllo solo a valle. |
+| Built-in quality | Quality gate solo alla validazione finale (Step 5). Nessun controllo built-in nei passaggi intermedi (triage, approvazione, esecuzione). | A valle: nessun controllo al passo. |
 
 **Gap Jidoka dominante:** assenza di visual management di flow. Va aggredita con la prima azione dello Step 5 (vedi sotto).
 
@@ -722,7 +730,7 @@ Questo è un assessment DLI completo su un processo reale. Include i confini esp
 
 ### Step 5 — Piano d'intervento (matrice-aware)
 
-Il piano applica la regola di priorità (bottleneck → WIP → variabilità). Applica anche le azioni della transizione Isole → Oceano: cap WIP rigoroso, buffer di capacità, attacco al bottleneck e alla variabilità, comunicazione esplicita sulla riduzione dell'utilizzo.
+Il piano segue l'indicazione di priorità (bottleneck → WIP → variabilità). Applica anche le azioni della transizione Isole → Oceano: cap WIP rigoroso, buffer di capacità, attacco al bottleneck e alla variabilità, comunicazione esplicita sulla riduzione dell'utilizzo.
 
 **Prima azione — Introduce la dashboard di flow (viene prima dei tre interventi):**
 
@@ -734,7 +742,7 @@ Il piano applica la regola di priorità (bottleneck → WIP → variabilità). A
 
 - Owner: IT Service Manager. Metrica: dashboard usata in ogni stand-up del lunedì (sì/no)
 
-**Intervento 1 — Aggredisce il bottleneck (priorità massima tra le leve fisiche):**
+**Intervento 1 — Aggredisce il bottleneck (prima tra le leve fisiche):**
 
 - Muda target: Waiting (#2) + Overprocessing (#1) sull'approvazione
 
@@ -772,7 +780,11 @@ Il piano applica la regola di priorità (bottleneck → WIP → variabilità). A
 
 - Owner: IT Service Manager + Manager approvazioni. Metrica: % approvazioni entro 24h (da molto variabile a variabile)
 
-**Bisogni indiretti aggrediti:** tutti e tre gli interventi puntano a ridurre il throughput time. Di conseguenza il "lavoro di trazione", oggi al 25% del tempo del team Tier 1, dovrebbe ridursi in modo sostanziale. Delta stimato: -10-15% di tempo dedicato a status update.
+**Bisogni indiretti aggrediti:** tutti e tre gli interventi puntano a ridurre il throughput time. Di conseguenza il "lavoro di trazione", oggi al 25% del tempo del team Tier 1, dovrebbe ridursi in modo sostanziale. Delta stimato: da 10 a 15 punti percentuali in meno di tempo dedicato a status update.
+
+**Ipotesi da verificare (illustrativa):** il lavoro di trazione al 25% è una stima, con una fascia dal 15% al 35%. La scelta degli interventi non cambia dentro la fascia. Il Tier 1 conta le richieste di stato per una settimana, durante il primo sprint.
+
+**Sfumatura del caso (illustrativa):** la delega porta nuovo lavoro e nuova responsabilità al Tier 1, che è già saturo. I criteri non lo dicono. Per questo la delega parte da due sole categorie a basso rischio e si allarga quando il cap WIP libera tempo. Segnale di revisione: la coda del triage cresce per due stand-up di seguito.
 
 ### Dopo 3 Sprint Kaizen — stima realistica
 
@@ -841,13 +853,13 @@ Alla fine, calcola il Waste Score totale e identifica i top 3 muda per impatto.
 | 2 | WAITING | **Sì: principale generatore** | Throughput time vs processing time? Solleciti ricorrenti? Status update richiesti? |
 | 3 | OVERPRODUCTION | Indirettamente | Report con 0 visualizzazioni? Meeting senza decisioni? |
 | 4 | DEFECTS | **Sì** | Tasso di rework (rilavorazione)? Errori ricorrenti? Comunicazioni di scuse? |
-| 5 | MOTION | No (tipicamente esterno) | > 5 tool aperti? > 30% tempo in meeting? |
+| 5 | MOTION | No (tipicamente) | > 5 tool aperti? > 30% tempo in meeting? |
 | 6 | INVENTORY | Indirettamente | Licenze attive vs pagate? Backlog > 6 mesi? |
 | 7 | TRANSPORT | **Sì** | Numero di handoff? Informazioni duplicate tra sistemi? |
 | 8 | UNUSED TALENT | No (tipicamente) | % di tempo dei senior su task operativi? Idee proposte? |
 | 9 | PERFECTION TRAP | **Sì** | Rilasci/90gg? Tempo fino al primo utente > 90gg? |
 
-**Nota di lettura:** dai priorità ai muda con bisogno indiretto. Se li elimini, elimini anche il lavoro di trazione (status update, escalation, dashboard di tracking). Il beneficio è doppio: è il "doppio dividendo".
+**Nota di lettura:** a parità di effetto, preferisci i muda con bisogno indiretto. L'ordine finale degli interventi si decide nello Step 5. Se li elimini, elimini anche il lavoro di trazione (status update, escalation, dashboard di tracking). Il beneficio è doppio: è il "doppio dividendo".
 
 Per il dettaglio diagnostico di ciascun muda (definizione, domande, segnali, metriche quantitative), consulta la muda-checklist nelle reference del Lean Advisor.
 
@@ -881,7 +893,7 @@ Per il dettaglio diagnostico di ciascun muda (definizione, domande, segnali, met
 | **QUANTO TEMPO** | Planning: 1h (giorno 1). Stand-up: 15 min (ogni lunedì). Review + Retrospettiva: 1h (giorno 10). |
 | **COME SI MISURA** | Ogni sprint produce un delta DLI documentato + delta sulle leve fisiche del flusso + eventuale delta di posizione sulla matrice di efficienza. Ogni retrospettiva produce almeno 1 cambiamento. |
 
-## 4.1 6 Principi dello Sprint Kaizen
+## 4.1 Gli 8 principi dello Sprint Kaizen
 
 - **Affettare l'elefante:** nessun intervento > 2 settimane. Se è più grande, spezzalo.
 
@@ -894,6 +906,10 @@ Per il dettaglio diagnostico di ciascun muda (definizione, domande, segnali, met
 - **Leva fisica e matrice dichiarate:** ogni sprint dichiara quale delle tre leve fisiche aggredisce (bottleneck / WIP / variabilità). Dichiara anche quale movimento vuole produrre sulla Matrice di Efficienza, anche solo "mantenimento posizione attuale".
 
 - **Ritmo, non eroismo:** la potenza è la cadenza costante.
+
+- **Visibilità del flow:** ogni sprint dichiara dove si vede il flow e almeno una soglia. Per partire bastano tre numeri aggiornati a mano.
+
+- **Standard e indicazioni:** la retrospettiva aggiorna uno standard. Le regole orientano: se il caso richiede altro, scrivi fatto, motivo, rischio accettato e segnale di revisione.
 
 ## 4.2 Sprint Planning (1h — Giorno 1)
 
@@ -951,15 +967,17 @@ Ogni lunedì mattina, il team condivide:
 
 ### Retrospettiva (30 min)
 
+**Prima di tutto:** cosa è successo in questo sprint che le metriche non dicono?
+
 **4 domande standard:**
 
-- Cosa ha funzionato bene?
+- Cosa ha funzionato?
 
 - Cosa non ha funzionato?
 
-- Cosa cambiamo nel prossimo sprint?
+- Cosa abbiamo imparato?
 
-- Qual è 1 cambiamento concreto che decidiamo prima di chiudere?
+- Cosa cambiamo nel prossimo sprint? Scegli almeno 1 cambiamento concreto prima di chiudere.
 
 **5ª domanda — Standardizzazione**
 
@@ -974,8 +992,8 @@ A fine retrospettiva, prima di chiudere, il practitioner conduce il **Lean Test*
 | **Test** | **Domanda** | **Se NO** |
 | --- | --- | --- |
 | **1. Strumento orfano** | Prendi ogni strumento applicato in questo sprint. Sai dire in 30 secondi (a) quale principio del DLF serve e (b) quale valore concreto ne riceve il cliente del processo? | Lo strumento è orfano. Sospendilo o ricollegalo al principio. Meglio non farlo che farlo a vuoto. |
-| **2. Metodo cosmetico** | Negli ultimi 3 sprint, una delle metriche di flusso si è mossa? (DLI, flow ratio, posizione sulla matrice, throughput time, lavoro di trazione) | Ferma gli sprint. Fai una diagnosi: stai aggredendo i sintomi invece della fonte di inefficienza dominante? Gli interventi sono troppo piccoli? Il management ha cambiato priorità senza dirlo? |
-| **3. Strategia in fuga** | Qualche cliente, interno o finale, ha avuto un'esperienza tangibilmente migliore? (Throughput time percepito più corto, meno solleciti, meno escalation) | Torna allo Step 0A (unità di flusso, confini) e 0C (bisogni). Probabilmente hai sbagliato a definire cosa il cliente vuole davvero. |
+| **2. Metodo cosmetico** | Negli ultimi 3 sprint, una delle metriche di flusso si è mossa? (DLI, flow ratio, posizione sulla matrice, throughput time, lavoro di trazione). Con meno di 3 sprint scrivi "troppo presto" | Ferma gli sprint. Fai una diagnosi: stai aggredendo i sintomi invece della fonte di inefficienza dominante? Gli interventi sono troppo piccoli? Il management ha cambiato priorità senza dirlo? |
+| **3. Strategia in fuga** | Negli ultimi 3 sprint, qualche cliente, interno o finale, ha avuto un'esperienza tangibilmente migliore? (Throughput time percepito più corto, meno solleciti, meno escalation) | Torna allo Step 0A (unità di flusso, confini) e 0C (bisogni). Probabilmente hai sbagliato a definire cosa il cliente vuole davvero. |
 
 **Verdetto del Lean Test:**
 
@@ -1003,7 +1021,7 @@ Il numero di no è un segnale. Conta il motivo: cercalo prima di scegliere cosa 
 
 L'80-20 è un orientamento, non una soglia fissa. I rischi gravi su persone, dati, sicurezza e leggi restano candidati anche se sono rari. Se le cause pesano tutte allo stesso modo, cerca una causa comune a monte.
 
-**COSA FARE:** Posiziona ogni intervento candidato su una matrice 2x2 (impatto sul valore × complessità di intervento). Poi applica la regola di priorità bottleneck-aware.
+**COSA FARE:** Posiziona ogni intervento candidato su una matrice 2x2 (impatto sul valore × complessità di intervento). Poi usa l'indicazione di priorità bottleneck-aware.
 
 ## 5.1 La matrice 2×2
 
@@ -1148,7 +1166,7 @@ Apri una conversazione nel progetto DLF e descrivi cosa vuoi fare. Esempi:
 
 - Produce output strutturati: report, scorecard, sprint card, decision record.
 
-- Segue fedelmente il DLF v2.5. Non semplifica le formule e non salta step.
+- Segue fedelmente il DLF v2.5. Non semplifica le formule e non salta step in silenzio. Propone, ma decide la persona.
 
 - Distingue chiaramente i dati qualitativi dai quantitativi. Segnala quando una valutazione è qualitativa e non rigorosa (variabilità, frontiera raggiungibile, posizione sulla matrice).
 
@@ -1156,7 +1174,7 @@ Apri una conversazione nel progetto DLF e descrivi cosa vuoi fare. Esempi:
 
 - Prepara i dati prima della sessione: tempi del processo, numero di tool, handoff, livelli di approvazione, stima WIP per step.
 
-- Prepara la dichiarazione del quadrante target. Parla in anticipo con il business owner per sapere se il modello è "prezzo" (Isole), "velocità" (Oceano) o ibrido.
+- Prepara la dichiarazione del quadrante target. Parla in anticipo con il business owner per sapere se il modello è "prezzo" (Isole), "velocità" (Oceano) o misto (un target per famiglia di casi). Se non c'è ancora una risposta, si parte con un target provvisorio.
 
 - Coinvolgi le persone giuste: chi vive il processo dà le risposte migliori.
 

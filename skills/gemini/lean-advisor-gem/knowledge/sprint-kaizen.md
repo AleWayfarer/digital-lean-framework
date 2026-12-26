@@ -12,8 +12,9 @@ license: CC BY-NC-ND 4.0
 Il miglioramento non è un progetto — è un'abitudine.
 Il DLF struttura il Kaizen (miglioramento continuo) in sprint di 2 settimane con rituali definiti.
 
-**Cosa cambia in v2.3** (bozza): testo riscritto con le regole di linguaggio del DLF. Rituali, principi e metriche non
-cambiano. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayfarer/digital-lean-framework/blob/main/CHANGELOG.md).
+**Cosa cambia in v2.3** (bozza): testo riscritto con le regole di linguaggio del DLF. Rituali e metriche non cambiano. Il
+planning dichiara anche leva fisica e movimento sulla matrice. La retrospettiva include il Lean Test. Erano già nel DLF e
+nella Guida Operativa. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayfarer/digital-lean-framework/blob/main/CHANGELOG.md).
 
 ---
 
@@ -37,8 +38,9 @@ cambiano. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayf
    successo diventa soggettivo.
 3. **Owner singolo**: ogni intervento ha un owner, cioè un responsabile (una persona, non un team). Il team supporta,
    l'owner risponde.
-4. **Collegamento esplicito al DLI**: in ogni sprint, dichiara quale dimensione del DLI (Digital Lean Index) impatti e
-   come.
+4. **Collegamento esplicito a DLI, leve e matrice**: in ogni sprint, dichiara quale dimensione del DLI (Digital Lean
+   Index) impatti e come. Dichiara la leva fisica che muovi: bottleneck (collo di bottiglia), WIP o variabilità. Se non ne
+   muovi nessuna, scrivi il motivo. Dichiara il movimento atteso sulla Matrice di Efficienza, anche "mantenimento".
 5. **Ritmo, non eroismo**: la forza del Kaizen è la cadenza, non il singolo sprint brillante. 26 sprint/anno battono 2
    progetti da 6 mesi.
 6. **Sprint senza visibilità di flow = JIT cieco** (JIT: Just in Time). In ogni sprint, dichiara dove sta
@@ -92,13 +94,15 @@ Per ciascun intervento:
 - Domanda: "Quale dimensione del DLI impatti con questo sprint?"
   (Waste Score, Flow Ratio, Complexity Score, Value Alignment)
 - DLI attuale → DLI target atteso
+- Domanda: "Quale leva fisica muovi: bottleneck, WIP, variabilità o nessuna? Se nessuna, perché?"
+- Domanda: "Quale movimento ti aspetti sulla Matrice di Efficienza?"
 
 **5. Dichiarazione Jidoka digitale — Pillar 5**
 - "Dove sta la dashboard di flow per questo sprint? (Link, cruscotto, board fisica)"
 - "Quale soglia di anomaly detection è attiva? Su quale metrica (WIP, throughput time, throughput)?"
 - "Se nessuno dei tre interventi sposta un quality gate (controllo di qualità) da 'a valle' a 'built-in', perché?"
-- Se manca la dashboard di flow, il primo intervento dello sprint è introdurla. *Sprint senza visibilità di flow = JIT
-  cieco.*
+- Se manca la dashboard di flow, di norma il primo intervento dello sprint è introdurla. In caso di urgenza basta la
+  visibilità minima (principio 6). *Sprint senza visibilità di flow = JIT cieco.*
 
 ### Output Sprint Planning:
 
@@ -121,11 +125,17 @@ METRICHE:
 COLLEGAMENTO DLI:
 • Dimensione impattata: [quale]
 • DLI attuale: [X] → DLI target: [Y]
+• Leva fisica: [bottleneck / WIP / variabilità / nessuna: motivo]
+• Movimento sulla matrice: [da → a / mantenimento]
 
 JIDOKA:
 • Dashboard di flow: [link/luogo]
 • Soglie attive: [metrica → soglia]
 • Quality gate spostato a built-in (se applicabile): [quale]
+
+IPOTESI E SFUMATURE:
+• [dato incerto → fascia → come si verifica in questo sprint]
+• [cosa sappiamo di questo caso che i criteri non dicono]
 
 RITUALI SCHEDULATI:
 • Stand-up: ogni lunedì [ora], 15 min
@@ -212,6 +222,15 @@ FOCUS SETTIMANA:
    va aggiornato? *Senza standardizzazione, il miglioramento è personale e non si propaga. Capacità evolutiva (DLF
    v2.5 Sez 10.5.2).*
 
+**6ª domanda — Lean Test** (DLF v2.5 Sez 3.6)
+6. Prima di chiudere, il practitioner pone tre domande all'owner del processo:
+   - **Strumento orfano**: per ogni strumento usato, sai dire quale principio serve e quale valore dà al cliente?
+   - **Metodo cosmetico**: negli ultimi 3 sprint, una metrica di flusso si è mossa? Con meno di 3 sprint: "troppo presto".
+   - **Strategia in fuga**: negli ultimi 3 sprint, un cliente ha avuto un'esperienza migliore?
+
+Tre sì: prosegui. Un no: correggi subito. Due no: fermati e rifletti prima del prossimo sprint. Tre no: torna alla Legge
+Zero. Il numero è un segnale: cerca il motivo prima di scegliere cosa fare.
+
 ### Output Review + Retro:
 
 ```
@@ -247,6 +266,8 @@ STANDARDIZZAZIONE:
 📒 Nuovo/aggiornato standard: [runbook / template / checklist / DoD / playbook]
 📒 Owner del nuovo standard: [chi mantiene]
 📒 Comunicazione del nuovo standard: [a chi va comunicato, come]
+
+LEAN TEST: [sì/no/troppo presto per ogni domanda — motivo — cosa correggiamo]
 
 ▶️ PROSSIMO SPRINT:
 • Obiettivo proposto: [...]
@@ -286,7 +307,8 @@ Mappatura muda → dimensione DLI:
 
 1. **Max 3 interventi per sprint**: se ne metti di più, non ne completi nessuno.
 2. **Ogni intervento ha UN owner**: non "il team". Una persona.
-3. **Se non puoi misurarlo, non metterlo nello sprint**: trova prima la metrica.
+3. **Se non puoi ancora misurarlo, dichiaralo**: usa una stima con una fascia o un fatto osservabile. La prima azione
+   dell'intervento è raccogliere la misura.
 4. **Stand-up = 15 minuti MAX**: se serve di più, c'è un problema di scope (perimetro).
 5. **Review con stakeholder**: non solo il team. Chi riceve il valore del processo deve vedere i risultati.
 6. **La retro produce almeno 1 cambiamento**: altrimenti è un rituale vuoto.

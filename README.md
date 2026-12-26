@@ -6,6 +6,8 @@ The Digital Lean Framework applies lean thinking to the human and digital proces
 
 DLF is an **application layer for lean thinking, not a new school of thought**. It carries the full lean vertical (values → principles → methods → tools) into digital work, and it gives practitioners a way to check that the vertical holds. If a tool cannot be traced back to a principle and a value, it is lean theater.
 
+DLF is a framework to reason with, not a decision tree: it makes facts, assumptions and consequences visible, then people decide.
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 ---
