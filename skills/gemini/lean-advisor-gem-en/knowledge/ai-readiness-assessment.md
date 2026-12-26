@@ -16,8 +16,8 @@ Asset operativo del track **AI Adoption** del DLF. Serve a rispondere a due doma
    modello di frontiera o locale; fornitore esterno o soluzione costruita in casa. E con quale roadmap ci si arriva.
 
 > **Stato: bozza v0.2.** Il percorso e le scale sono una prima proposta, da provare sul campo prima di diventare
-> stabili. Non c'è ancora un indice composito: la v0.2 produce un **profilo** per dimensione e una decisione
-> motivata (vedi "Perché ancora nessun indice composito").
+> stabili. Non c'è un indice AI: la v0.2 produce un **profilo** per dimensione, una decisione motivata e il
+> contributo dell'AI al DLI (vedi "Nessun indice AI: il contributo al DLI").
 
 **Posizione nel framework.** L'asset estende il track AI Adoption (DLF v2.5 Sez 12.4, Guida Operativa v1.5 Sez 6.4)
 e ne applica la regola "process before model". Si mette fra il "processo pulito" (Legge Zero, Assessment DLI, Sprint
@@ -45,17 +45,17 @@ Se manca la mappa del processo, si parte da lì: senza mappa questo assessment p
 
 | Step | Domanda | Esito |
 |---|---|---|
-| **0. Legge Zero** | Il processo è stato semplificato? Il bottleneck è cognitivo e ripetibile? | Cancello: se no, prima uno Sprint Kaizen, niente AI |
-| **1. Processo** | Volume, ripetitività, variabilità, eccezioni, costo dell'errore | Idoneità del processo |
+| **0. Legge Zero** | Perché serve l'AI: accelerare un processo o aprire un'opportunità? Il processo è stato semplificato? | Scopo e cancello: se non passa, prima uno Sprint Kaizen |
+| **1. Processo** | Volume, ripetitività, variabilità, eccezioni, costo dell'errore | Profilo dei cinque fattori e idoneità, per famiglia di casi |
 | **2. Dati** | Struttura, qualità, disponibilità, classificazione, dati personali | Vincoli sul tipo di modello e su dove gira |
-| **3. Rischio e autonomia** | Quanto è critico l'output? Serve la validazione umana? Si può fermare la linea? | Livello di autonomia ammesso |
+| **3. Rischio e autonomia** | Quanto è critico l'output? Che ruolo ha la persona? Come viene chiamata? | Autonomia ammessa, ruoli della persona, andon |
 | **4. Maturità AI dell'organizzazione** | Competenze, governance, strumenti, esperienza | Quanto in alto si può andare oggi |
 | **5. Costo totale** | Quanto costa, in denaro e in persone, costruirlo e tenerlo in vita? | Costo economico e costo umano stimati |
-| **6. Lock-in e sourcing** | AI esterna o modello locale? Fornitore o costruzione in casa? Quanto è reversibile? | Livello di lock-in, rischio e decisione sul debito |
-| **7. Ritorno di valore** | Cosa produce di misurabile, anche non economico? Toglie spreco o lo sposta? | Ritorno atteso con baseline e metrica, bilancio lean |
+| **6. Lock-in e sourcing** | AI esterna o modello locale? Fornitore o costruzione in casa? Quanto dipendiamo da un fornitore o da pochi esperti? | Lock-in esterno e interno, rischio e decisione sul debito |
+| **7. Ritorno di valore** | Cosa produce di misurabile, anche non economico? Toglie spreco o lo sposta? | Ritorno atteso con baseline e metrica, bilancio lean, contributo al DLI |
 | **8. Impatto del cambiamento** | Chi cambia lavoro, come, con quale fatica? | Livello di impatto e piano per le persone |
 | **9. Modello di applicazione** | Incrocio degli Step 1-8 | Verdetto e modello per ogni parte del processo, alternative scartate con motivo |
-| **10. Roadmap** | Cosa blocca l'adozione, come si toglie, da dove si parte | Piano di sblocco, piano anti lock-in e gradini, oppure perché l'adozione è sconsigliata |
+| **10. Roadmap** | Cosa blocca l'adozione, come si toglie, da dove si parte | Piano di sblocco, piano anti lock-in, piano di rientro e gradini, oppure perché l'adozione è sconsigliata |
 
 Ogni step ha il suo esito: un cancello (Step 0), un livello 0-3, un livello di autonomia A0-A3 oppure
 basso/medio/alto. Ogni esito porta una motivazione di una riga e la sua fonte: dato misurato, documento, intervista o
@@ -64,8 +64,11 @@ stima. Le scale servono a ragionare, non a sommare: lo Step 9 le legge come vinc
 **Decide la persona.** Per l'idoneità del processo (Step 1) e il lock-in (Step 6) la regola propone un livello a partire
 dal fattore peggiore. Chi conduce l'assessment può cambiarlo, in più o in meno, scrivendo il motivo. Il report riporta
 il livello della regola, quello scelto, chi ha deciso e perché. Una skill o un agente può proporre la modifica, non
-deciderla. Le regole dello Step 9 si applicano al livello scelto e non si possono
-derogare.
+deciderla. Le regole dello Step 9 si applicano al livello scelto. Non si possono
+derogare, tranne quelle indicate nell'adozione in debito (Step 9).
+
+**Un livello non viaggia mai da solo.** Una scala 0-3 può nascondere i dettagli. Accanto a ogni livello si scrivono
+sempre il fattore che lo limita, la prova e i valori di tutti i fattori.
 
 **Se manca un dato, si scrive `non valutato`.** Non si riempie il vuoto con una stima ottimista. Se manca un esito che
 serve allo Step 9, la raccomandazione resta condizionata e il pilota non parte: raccogliere quel dato diventa un blocco
@@ -83,6 +86,13 @@ da rimuovere (Step 10).
 | `già nel processo` | Si valuta se tenerla com'è, correggerla, ridurla o estenderla. Il cancello vale per l'estensione; gli Step 2-8 si applicano a ciò che è già in uso |
 | `parte del prodotto` | L'AI è ciò che il cliente riceve, non un modo per produrlo. Per quella parte le domande su bottleneck e "problema senza AI" non si applicano; valgono gli Step 2-8. Il processo intorno si valuta a parte |
 
+**Seconda domanda: perché serve l'AI?**
+
+| Scopo | Domanda guida | Come cambia il percorso |
+|---|---|---|
+| `accelerare` | Quale processo esistente deve diventare più veloce, produttivo o profittevole? | Valgono tutte le domande qui sotto |
+| `aprire un'opportunità` | Cosa vorremmo fare e oggi non possiamo fare, per capacità, scala o costo? | La domanda sul bottleneck diventa: "Quale limite ci impedisce di farlo, e l'AI lo toglie?". La domanda sulla mappa vale per il processo nuovo: si disegna semplice da subito |
+
 Prima semplifica, poi digitalizza, poi automatizza. L'AI su un processo rotto produce risultati sporchi più in fretta
 e somiglia a un successo (DLF Sez 12.4).
 
@@ -90,15 +100,20 @@ e somiglia a un successo (DLF Sez 12.4).
 |---|---|
 | Il processo è stato mappato e i muda gravi sono stati aggrediti? | Assessment DLI e Sprint Kaizen prima di tutto |
 | Il bottleneck del processo è un'attività cognitiva e ripetibile? | L'AI non muove il throughput: si interviene sul vero bottleneck |
-| Il bisogno diretto è chiaro (tempo, qualità decisionale, carico cognitivo)? | Torna a VALUE: senza bisogno chiaro è AI washing |
+| Il bisogno diretto è chiaro (tempo, qualità decisionale, carico cognitivo, nuova capacità)? | Torna a VALUE: senza bisogno chiaro è AI washing |
 | Il problema resterebbe anche senza AI, cioè c'è un problema prima della tecnologia? | Se l'AI è la soluzione in cerca di un problema, fermati |
 
-**Esito:** la situazione di partenza, e `passa` oppure `non passa` (con l'azione lean da fare prima). Un
-processo che non passa può comunque ottenere una roadmap (Step 10), il cui primo gradino non è AI.
+**Esito:** la situazione di partenza, lo scopo, e `passa` oppure `non passa` (con l'azione lean da fare prima). Un
+processo che non passa può comunque ottenere una roadmap (Step 10), il cui primo gradino non è AI. Unica eccezione:
+l'adozione in debito (Step 9).
 
 ---
 
 ## Step 1 — Idoneità del processo
+
+**Dividi prima i casi in famiglie.** Una media sul processo intero nasconde le differenze. Esempio: l'80% delle
+richieste è standard e il 20% è unico. Valutate insieme danno un livello intermedio che non descrive nessuna delle due.
+Per ogni famiglia scrivi la quota di casi e valuta i cinque fattori.
 
 | Fattore | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -114,11 +129,23 @@ processo che non passa può comunque ottenere una roadmap (Step 10), il cui prim
 - **Alta:** tutti e cinque i fattori sono almeno a 2.
 - **Media:** tutti gli altri casi.
 
+**Il livello è solo un filtro iniziale.** Il risultato è il profilo completo dei cinque fattori. Due processi "medi"
+possono richiedere azioni opposte:
+
+| Famiglia | Volume | Ripetitività | Input | Eccezioni | Errore | Idoneità | Fattore che limita |
+|---|---|---|---|---|---|---|---|
+| A | 1 | 3 | 3 | 3 | 3 | Media | Volume: il ritorno può non coprire il costo |
+| B | 3 | 3 | 1 | 2 | 1 | Media | Input ed errore: servono standard e validazione |
+
+Per ogni fattore a 0 o 1 scrivi la prova e l'azione che lo alza. Se lo scopo è `aprire un'opportunità`, i valori sono
+stime sul processo che si vuole creare: dichiaralo.
+
 Il livello si può cambiare motivandolo ("Decide la persona"). Il costo dell'errore torna nello Step 3, dove limita
 l'autonomia.
 
-**Esito:** idoneità del processo (bassa, media, alta) e il passo del flusso in cui l'AI avrebbe più leva. La leva
-massima è sul bottleneck cognitivo ripetibile (Guida Operativa Sez 6.4).
+**Esito:** per ogni famiglia di casi, quota, profilo dei cinque fattori, idoneità (bassa, media, alta) e fattore che
+limita. Poi il passo del flusso in cui l'AI avrebbe più leva. La leva
+massima è sul bottleneck cognitivo ripetibile o sul limite che oggi blocca un'opportunità (Guida Operativa Sez 6.4).
 
 ---
 
@@ -179,8 +206,48 @@ serve la persona nel giro, e più serve poter fermare l'AI quando devia.
 | **A2 — Esecuzione supervisionata** | L'AI agisce, la persona controlla a campione e sulle anomalie | Errore recuperabile, anomaly detection attiva, stop-the-line possibile |
 | **A3 — Esecuzione autonoma** | L'AI agisce da sola entro confini definiti | Errore a basso costo e subito visibile, monitoraggio continuo, rollback |
 
-**Esito:** livello massimo di autonomia ammesso dal rischio, e i dispositivi Jidoka richiesti (monitoraggio
-dell'output, soglie, stop-the-line, validazione umana).
+### La persona nel giro (human in the loop)
+
+Human in the loop vuol dire che una persona ha un ruolo attivo nel lavoro dell'AI. Non è solo controllo delle anomalie.
+I ruoli sono cinque:
+
+| Ruolo | Cosa fa la persona |
+|---|---|
+| **Indirizza** | Definisce obiettivo, confini, regole ed esempi |
+| **Decide** | Prende le decisioni che richiedono responsabilità, contesto o etica |
+| **Valida** | Controlla l'output prima dell'uso, tutto o a campione |
+| **Interviene** | Risponde quando l'AI o il monitoraggio segnala un problema (andon) |
+| **Migliora** | Corregge la causa e aggiorna regole, esempi e standard |
+
+Per ogni uso dell'AI scrivi chi copre ciascun ruolo. Un ruolo può essere non necessario: scrivi il motivo.
+
+### L'andon applicato all'AI
+
+L'andon è il segnale con cui un lavoratore chiama aiuto e, se serve, ferma la linea (DLF Sez 9.1). Con l'AI regola il
+ruolo **Interviene**: l'AI segnala, si ferma e chiama. La persona decide e corregge la causa.
+
+| Autonomia | Chi attiva l'andon | Cosa fa la persona |
+|---|---|---|
+| **A0 e A1** | La persona, quando la proposta o la bozza è sbagliata | Decide o valida ogni output e segnala l'errore ricorrente |
+| **A2** | L'AI o il monitoraggio, su soglia o dubbio; la persona, sempre | Risponde alla chiamata e controlla a campione |
+| **A3** | Il monitoraggio, in automatico; la persona, sempre | Risponde agli stop e rivede soglie e confini |
+
+Dichiara cinque elementi:
+
+1. **Segnale:** cosa attiva l'andon.
+2. **Stop:** cosa si ferma e cosa può continuare.
+3. **Chi risponde:** una persona con nome, competenza e potere di fermare l'AI.
+4. **Tempo di risposta:** entro quando. Se nessuno risponde, l'attività segnalata resta ferma.
+5. **Apprendimento:** quale causa radice si cerca quando la chiamata si ripete.
+
+**Regola:** se manca uno dei cinque elementi, l'autonomia massima è A1.
+
+**Attenzione.** Troppe chiamate stancano la persona, che approva senza leggere. Zero chiamate possono indicare soglie
+sbagliate: mantieni il controllo a campione. L'AI può sbagliare senza avere dubbi: il segnale non può dipendere solo da
+lei.
+
+**Esito:** livello massimo di autonomia ammesso dal rischio, ruoli della persona, i cinque elementi dell'andon e gli
+altri dispositivi Jidoka richiesti (monitoraggio dell'output, soglie, validazione umana).
 
 ---
 
@@ -217,6 +284,11 @@ di risorse (Sez 4.3) vale anche per l'energia delle persone.
 | Validazione umana | Ore delle persone che controllano l'output (spesso la voce più sottovalutata) |
 | Uscita | Quanto costerebbe cambiare soluzione (si collega allo Step 6) |
 
+**Prova di sostenibilità.** Chiediti: "Il costo regge se le persone usano l'AI dove serve davvero?". Se il conto torna
+solo limitando l'uso, e le persone tornano a fare a mano i compiti ripetitivi per consumare meno token, l'adozione è
+sbagliata e il costo non è sostenibile. È un blocco. Prima di limitare l'uso, scegli un modello più piccolo, una regola
+fissa o meno passaggi.
+
 **Costo umano**, valutato con le persone che fanno il lavoro:
 
 | Voce | Domanda |
@@ -227,7 +299,7 @@ di risorse (Sez 4.3) vale anche per l'energia delle persone.
 | Competenze | Quali competenze si perdono se l'AI fa il lavoro (rischio di de-skilling)? |
 | Senso del lavoro | Il ruolo resta riconoscibile e con un valore che la persona sente suo? |
 
-**Esito:** costo economico stimato (con fascia di incertezza) e costo umano (basso, medio, alto) con la motivazione.
+**Esito:** costo economico stimato (con fascia di incertezza), prova di sostenibilità superata o no, e costo umano (basso, medio, alto) con la motivazione.
 Un costo umano alto non è un veto, ma entra nello Step 8 e nella roadmap.
 
 ---
@@ -241,18 +313,33 @@ Due assi indipendenti, da decidere in modo esplicito e non per inerzia:
 | **Dove gira il modello** | Modello di frontiera via servizio esterno · modello aperto in un ambiente dell'organizzazione · modello locale sul dispositivo o sul server · ibrido (locale per i dati vincolati, frontiera per il resto) |
 | **Chi costruisce la soluzione** | Prodotto di un fornitore, configurato (buy) · piattaforma di un fornitore con flussi propri (assemble) · soluzione costruita in casa (make) |
 
-**Fattori di lock-in** (0 = nessuno, 3 = forte):
+Il lock-in può essere **esterno** (da un fornitore o da un modello) o **interno** (da pochi esperti). Si valutano
+separati: un livello unico nasconderebbe uno dei due.
+
+**Fattori di lock-in esterno** (0 = nessuno, 3 = forte):
 
 | Fattore | Domanda |
 |---|---|
 | Portabilità dei dati | Dati, configurazioni e storico escono in formati aperti? |
-| Portabilità della logica | Prompt, flussi e regole sono nostri e riusabili su un altro modello? |
+| Portabilità della logica | Prompt, flussi e regole stanno fuori dal modello e dallo strumento, e sono riusabili altrove? |
+| Portabilità della memoria | Contesto, esempi e conoscenza accumulata stanno fuori dal modello e dallo strumento, in formati aperti? |
 | Dipendenza da funzioni proprietarie | La soluzione usa funzioni che esistono solo da quel fornitore? |
 | Costo di uscita | Quanto costa, in tempo e denaro, cambiare modello o fornitore? |
 | Controllo dei cambiamenti | Chi decide quando il modello cambia versione e comportamento? |
 | Sovranità | Giurisdizione, residenza dei dati, continuità del fornitore |
 
-**Come si ricava il livello:** alto se almeno un fattore è a 3, medio se il massimo è 2, basso se nessuno supera 1.
+**Fattori di lock-in interno** (0 = nessuno, 3 = forte):
+
+| Fattore | Domanda |
+|---|---|
+| Conoscenza concentrata | Quante persone sanno fare o controllare il lavoro? Se è una sola, il valore è 3 |
+| Metodo non standard | L'esperto lavora in un modo suo, che nessuno ha scritto? |
+| Tempo di sostituzione | Quanto tempo serve perché un'altra persona sia autonoma? |
+
+Se gli esperti non lavorano con uno standard, il turnover porta via la conoscenza. Se nello Step 2 dell'Assessment DLI il
+warning Metodo è acceso, valuta sempre questi fattori.
+
+**Come si ricava il livello**, per ciascuno dei due: alto se almeno un fattore è a 3, medio se il massimo è 2, basso se nessuno supera 1.
 Il livello si può cambiare motivandolo ("Decide la persona").
 
 ### Il lock-in come debito
@@ -271,6 +358,7 @@ delle contromisure già attive, non di quelle previste.
 | Condizioni | Cosa succede se cambiano le regole sull'uso dei dati o la giurisdizione? |
 | Continuità | Per quanto tempo il processo regge se il servizio è fermo? |
 | Competenze | Chi sa ancora fare o controllare il lavoro senza quel fornitore? |
+| Turnover | Cosa succede se la persona più esperta lascia il team? Quanto lavoro si ferma, e per quanto? |
 
 | Probabilità | Impatto basso | Impatto medio | Impatto alto |
 |---|---|---|---|
@@ -300,8 +388,8 @@ Il rischio del lock-in è quello dello scenario peggiore.
 La decisione è di chi possiede il processo; una skill o un agente può proporla. Si conferma dopo lo Step 7, quando il
 bilancio lean è noto.
 
-**Esito:** livello di lock-in (basso, medio, alto), scelta motivata sui due assi, decisione sul debito e, se il
-livello è medio o alto, rischio (basso, medio, alto) con lo scenario peggiore.
+**Esito:** livello di lock-in esterno e interno (basso, medio, alto), scelta motivata sui due assi, decisione sul debito
+per ciascuno dei due e, se il livello è medio o alto, rischio (basso, medio, alto) con lo scenario peggiore.
 
 ---
 
@@ -318,7 +406,8 @@ specifico'" (DLF Sez 12.4). Il ritorno non è per forza economico.
 | Rischio | Errori evitati, controlli che prima non si facevano |
 | Esperienza del cliente | Tempi di risposta, soddisfazione del cliente interno o esterno |
 | Apprendimento | Competenze nuove, capacità di replicare la soluzione su altri processi |
-| Economico | Costo per unità di flusso, costi evitati |
+| Economico | Costo per unità di flusso, costi evitati, margine del processo |
+| Nuova capacità | Cose che prima non si potevano fare: servizi nuovi, casi in più gestiti con la stessa squadra |
 
 **Regole:**
 
@@ -326,6 +415,8 @@ specifico'" (DLF Sez 12.4). Il ritorno non è per forza economico.
 - **Netto dei bisogni indiretti.** Il tempo risparmiato si conta al netto della validazione e delle eccezioni.
 - **Confronto con il costo totale.** Il ritorno si legge contro il costo dello Step 5, umano compreso. Il ritorno
   economico (ROI) si calcola quando ha senso, ma non è l'unico criterio.
+- **Costi ottimizzati in modo etico.** Il tempo liberato serve a riqualificare le persone (reskill), non a eliminarle.
+- **Costo di restare fermi.** Se i concorrenti si muovono, si stima anche quanto costa non adottare, con la fonte.
 - **Una metrica principale.** Una sola metrica decide se il gradino ha funzionato; le altre accompagnano.
 
 ### Bilancio lean: bisogni indiretti e muda
@@ -364,6 +455,8 @@ sempre da solo, anche se il totale dei muda migliora:
 - Chi ha più esperienza passa a decidere meglio, o a correggere bozze dell'AI?
 - Chi sta imparando continua a fare pratica sui casi che formano il mestiere?
 - Chi fa il lavoro può cambiare o fermare l'AI, o la subisce?
+- Le persone fanno a mano compiti ripetitivi per risparmiare token? È talento sprecato e segnala un costo non
+  sostenibile (Step 5).
 
 Se l'AI è già in uso, il confronto è fra prima dell'AI e oggi. Se il dato di prima manca, si parte da oggi e si scrive.
 
@@ -373,8 +466,25 @@ Se l'AI è già in uso, il confronto è fra prima dell'AI e oggi. Se il dato di 
 | `neutro` | Nessun peggioramento, ma manca almeno una delle altre condizioni |
 | `peggiora` | I bisogni indiretti aumentano nell'insieme, o almeno un muda sale, Unused Talent compreso |
 
+### Contributo dell'AI al DLI
+
+L'AI non ha un indice suo. Il suo effetto si legge nel DLI del processo, con la formula invariata:
+
+**Contributo AI = DLI dopo l'adozione − DLI prima dell'adozione**
+
+| Dimensione del DLI | Come l'AI può migliorarla | Come l'AI può peggiorarla |
+|---|---|---|
+| **Waste Score** | Toglie attese, errori e lavoro ripetitivo | Aggiunge bozze, controlli e talento sprecato |
+| **Flow Ratio** | Riduce le attese | Crea coda davanti a chi valida |
+| **Complexity Score** | Elimina tool e passaggi di mano | Aggiunge tool, approvazioni e dipendenze esterne |
+| **Value Alignment** | Sposta le persone su attività a valore | Aggiunge attività di supervisione |
+
+Calcola prima e dopo con gli stessi confini di processo. Scrivi il contributo per dimensione: il totale può nascondere un
+peggioramento. Se nello stesso periodo ci sono stati altri interventi, dichiarali: il contributo è una stima. Prima del
+pilota è una previsione, dopo è una misura. Se il processo è nuovo, non c'è un "prima": il primo DLI fa da baseline.
+
 **Esito:** ritorno atteso (basso, medio, alto) con metrica principale, baseline e soglia di successo; bilancio lean con i
-bisogni indiretti creati e tolti, e il punteggio di Unused Talent oggi e dopo.
+bisogni indiretti creati e tolti; punteggio di Unused Talent oggi e dopo; contributo al DLI, per dimensione.
 
 ---
 
@@ -418,16 +528,19 @@ quelle rimaste.
 1. **Cancello.** Se lo Step 0 non passa, nessuna AI nuova: la raccomandazione è lean. L'AI già in uso si tiene solo se
    rispetta le regole 2, 3, 6 e 8; altrimenti si corregge, si riduce o si spegne.
 2. **Autonomia.** L'autonomia raccomandata non supera il minimo fra quella ammessa dal rischio (Step 3) e quella
-   sostenibile dalla maturità (Step 4: 0 → A0; 1 → fino ad A1; 2 → fino ad A2; 3 → fino ad A3).
+   sostenibile dalla maturità (Step 4: 0 → A0; 1 → fino ad A1; 2 → fino ad A2; 3 → fino ad A3). Senza i cinque elementi
+   dell'andon, il massimo è A1.
 3. **Dati.** Qualità 0 → prima si sistemano i dati, niente pilota; qualità 1 → al massimo A1. Vincolo
    `perimetro` → modello locale o in ambiente dedicato; vincolo `contrattuale` → servizio esterno solo con garanzie
    scritte.
-4. **Idoneità.** Idoneità del processo bassa → al massimo conversazionale, finché il processo non si standardizza.
+4. **Idoneità.** Si applica a ogni famiglia di casi. Idoneità bassa → al massimo conversazionale, finché il processo non
+   si standardizza. Se lo scopo è `aprire un'opportunità`, è ammesso anche un pilota esplorativo: al massimo A1, a tempo
+   limitato, con una domanda precisa a cui rispondere.
 5. **Costo e ritorno.** Ritorno e costo totale (Step 5 e Step 7) si confrontano sugli stessi 12 mesi. Se il ritorno è
    economico, si confrontano le cifre; se non lo è, chi possiede il processo scrive perché vale quel costo, umano
-   compreso. Se il ritorno non regge il confronto, si sceglie un modello più semplice o si cambia processo.
+   compreso. La prova di sostenibilità non superata è un blocco. Se il ritorno non regge il confronto, si sceglie un modello più semplice o si cambia processo.
 6. **Lock-in.** A parità di esito si preferisce l'opzione più reversibile. `debito da ridurre` → si parte solo con il
-   piano anti lock-in; `debito non accettabile` → l'opzione è esclusa.
+   piano anti lock-in; `debito non accettabile` → l'opzione è esclusa. Vale per il lock-in esterno e per quello interno.
 7. **Impatto.** Impatto alto → il pilota parte da A0, anche se è ammesso di più, e si sale con le persone, non prima
    di loro.
 8. **Bilancio lean.** `peggiora` → è un blocco e non si procede: si ridisegna l'uso dell'AI o si sceglie un modello più
@@ -443,11 +556,42 @@ autonomia. Ogni parte riceve uno di questi verdetti; se uno step dà esiti diver
 |---|---|---|
 | `procedi` | Nessun vincolo aperto, ritorno che regge il costo, bilancio lean che non peggiora | Roadmap di adozione (Step 10) |
 | `rimuovi i blocchi` | L'AI avrebbe senso, ma uno o più vincoli oggi la fermano e si possono togliere | Piano di sblocco, poi roadmap (Step 10) |
+| `procedi in debito` | Il verdetto sarebbe `rimuovi i blocchi`, ma aspettare mette a rischio la presenza sul mercato e valgono tutte le condizioni qui sotto | Piano di rientro insieme alla roadmap (Step 10) |
 | `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
 
 I verdetti si leggono in quest'ordine: prima `sconsigliata`, poi `rimuovi i blocchi`, poi `procedi`. Vale il primo che
-corrisponde. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto e confermato da chi
+corrisponde. `procedi in debito` può sostituire solo `rimuovi i blocchi`, mai `sconsigliata`. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto e confermato da chi
 possiede il processo, con un responsabile e una scadenza; se manca, è un blocco.
+
+### Adozione in debito: quando non si può aspettare
+
+A volte i concorrenti adottano l'AI e chi aspetta esce dal mercato. In questo caso si può partire anche se non si è
+pronti. Si accettano debito e inefficienza iniziali, perché costano meno dell'uscita dal mercato. Non è una scorciatoia:
+è una decisione scritta, con un piano di rientro.
+
+**Condizioni che la abilitano** (servono tutte):
+
+1. **Minaccia provata.** C'è un fatto con una fonte: clienti persi, gare perse, offerta di un concorrente. La paura di
+   restare indietro non basta.
+2. **Aspettare costa di più.** Il costo di restare fermi è stimato e supera il costo del debito.
+3. **Perimetro limitato.** Si parte da poche famiglie di casi, con una via d'uscita.
+4. **Debito finanziato.** Persone e budget per il rientro sono assegnati prima di partire.
+5. **Decisione della direzione.** Chi risponde del business firma la decisione, la data di revisione e la soglia di
+   uscita.
+
+| Si può derogare, per un tempo definito | Non si deroga mai |
+|---|---|
+| Cancello della Legge Zero (regola 1), tranne il bisogno chiaro | Leggi, contratti e vincolo sui dati (regola 3) |
+| Idoneità (regola 4) | Autonomia ammessa da rischio e maturità, andon compreso (regola 2) |
+| Ritorno, costo e prova di sostenibilità (regola 5) | Partenza da A0 con impatto alto (regola 7) |
+| `debito da ridurre` (regola 6), con il piano scritto | Rischio non accettabile e `debito non accettabile` |
+| Bilancio lean `peggiora` (regola 8) | Qualità dei dati 0 |
+
+La Legge Zero non è cancellata: è rimandata, con una data.
+
+**Bisogni secondari di sostegno.** All'inizio possono servire attività che di norma sono spreco: più validazione,
+supporto dedicato, formazione, doppio canale. Si accettano solo se rendono sostenibile la partenza. Ognuna ha un
+responsabile, un costo e una data di fine. Senza data di fine è muda.
 
 **Esito:** per ogni parte, verdetto, modello raccomandato (interazione × dove gira × sourcing), alternative scartate con
 il motivo e dispositivi Jidoka richiesti. Con `sconsigliata` il modello raccomandato è "nessuno".
@@ -458,7 +602,11 @@ il motivo e dispositivi Jidoka richiesti. Con `sconsigliata` il modello raccoman
 
 Il contenuto dipende dal verdetto di ogni parte (Step 9): un piano di sblocco, una roadmap di adozione, o il motivo per cui
 l'adozione è sconsigliata. Un "no" senza una di queste tre cose non è un esito valido. Con `debito da ridurre` (Step 6)
-si aggiunge il piano anti lock-in.
+si aggiunge il piano anti lock-in. Con `procedi in debito` (Step 9) si aggiunge il piano di rientro.
+
+**Scegli con il Pareto.** Ordina blocchi, famiglie di casi o cause per effetto sul processo. Parti dalle poche voci che
+generano la maggior parte dell'effetto, indicativamente l'80%. Il metodo è nell'Assessment DLI, Step 5. I blocchi che
+espongono dati, persone o obblighi di legge vengono sempre prima, anche se sono rari.
 
 ### Piano di sblocco
 
@@ -489,15 +637,40 @@ strato di astrazione costoso per un'uscita improbabile è Overprocessing.
 | Fattore | Azione tipica | Prova che funziona |
 |---|---|---|
 | Portabilità dei dati | Esportazione periodica in formati aperti | Un ripristino riuscito fuori dal fornitore |
-| Portabilità della logica | Prompt, regole e flussi in file propri, con versioni | Gli stessi file usati su un secondo modello |
+| Portabilità della logica | Regole (ruleset), prompt e flussi in file propri, con versioni, fuori dal modello e dallo strumento | Gli stessi file usati su un secondo modello e un secondo strumento |
+| Portabilità della memoria | Contesto, esempi e conoscenza in un archivio proprio, in formati aperti e interoperabili | Un secondo strumento legge l'archivio e completa un caso di prova |
 | Funzioni proprietarie | Uno strato fra processo e modello, o un'alternativa già scelta | Una prova con l'alternativa, giudicata da chi usa l'output |
 | Costo di uscita | Prova di uscita su un caso reale, a tempo limitato | Ore e denaro misurati, non stimati |
 | Controllo dei cambiamenti | Versione del modello fissata e casi di prova propri | Casi di prova eseguiti prima di ogni cambio |
 | Sovranità | Clausole su dati, residenza e uscita, o ambiente dedicato | Condizioni scritte e verificate |
+| Conoscenza concentrata | Affiancamento e almeno una seconda persona autonoma | La seconda persona gestisce un caso reale da sola |
+| Metodo non standard | Standard scritto con l'esperto e provato dal team | Un collega ottiene lo stesso risultato seguendo lo standard |
+| Tempo di sostituzione | Percorso di inserimento con casi reali | Tempo misurato per diventare autonomi |
 
 Per ogni azione si scrivono anche chi la fa, la scadenza e la **soglia di uscita**: il fatto che fa partire il cambio
 (per esempio un prezzo oltre un limite o il ritiro di una funzione). A piano chiuso si ripete la decisione dello Step 6:
 il debito diventa positivo, o si esce.
+
+### Piano di rientro (adozione in debito)
+
+Una riga per ogni regola derogata e per ogni bisogno secondario di sostegno:
+
+| Campo | Contenuto |
+|---|---|
+| Voce di debito | Regola derogata o attività di sostegno |
+| Interesse | Quanto costa ogni mese: ore, denaro, errori, fatica delle persone |
+| Azione di rientro | La più piccola che lo riduce |
+| Chi | Chi la fa e chi la decide |
+| Prova di chiusura | Il fatto misurabile che dice che la voce è chiusa |
+| Scadenza | Data di fine |
+
+**Regole del rientro:**
+
+1. A ogni Sprint Kaizen, almeno un intervento riduce il debito.
+2. A ogni Review si controllano interessi, scadenze e contributo al DLI.
+3. Il perimetro non si estende finché il debito non cala.
+4. Se una scadenza salta, la direzione decide entro lo sprint successivo: ridurre il perimetro, fermare o rifinanziare.
+5. Il debito è chiuso quando il verdetto, rivalutato senza deroghe, è `procedi`.
 
 ### Adozione sconsigliata
 
@@ -567,26 +740,27 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 | Campo | Contenuto |
 |---|---|
 | Processo | Nome, unità di flusso, confini, data della valutazione |
-| Step 0 — Legge Zero | AI oggi: `assente` / `già nel processo` / `parte del prodotto` · `passa` / `non passa` e azione lean richiesta |
-| Step 1 — Idoneità | Bassa · media · alta, con il passo a leva massima; se cambiata: livello della regola, chi ha deciso, motivo |
+| Step 0 — Legge Zero | AI oggi: `assente` / `già nel processo` / `parte del prodotto` · scopo: `accelerare` / `aprire un'opportunità` · `passa` / `non passa` e azione lean richiesta |
+| Step 1 — Idoneità | Per ogni famiglia di casi: quota, cinque fattori 0-3, fattore che limita, bassa · media · alta. Poi il passo a leva massima; se cambiata: livello della regola, chi ha deciso, motivo |
 | Step 2 — Dati | Qualità 0-3 · vincolo `nessuno` / `contrattuale` / `perimetro` |
-| Step 3 — Autonomia ammessa | A0-A3 e dispositivi Jidoka richiesti |
+| Step 3 — Autonomia ammessa | A0-A3 · ruoli della persona · cinque elementi dell'andon · altri dispositivi Jidoka |
 | Step 4 — Maturità | 0-3 e gap principali |
-| Step 5 — Costo totale | Economico (fascia, 12 mesi) · umano (basso, medio, alto) |
-| Step 6 — Lock-in | Basso · medio · alto, scelta sui due assi · rischio e scenario peggiore · `non rilevante` / `debito positivo` / `debito da ridurre` / `debito non accettabile`, con data di revisione e soglia di uscita; se cambiato: livello della regola, chi ha deciso, motivo |
-| Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo |
+| Step 5 — Costo totale | Economico (fascia, 12 mesi) · prova di sostenibilità · umano (basso, medio, alto) |
+| Step 6 — Lock-in | Esterno e interno, ciascuno basso · medio · alto, con il fattore che limita · scelta sui due assi · rischio e scenario peggiore · `non rilevante` / `debito positivo` / `debito da ridurre` / `debito non accettabile`, con data di revisione e soglia di uscita; se cambiato: livello della regola, chi ha deciso, motivo |
+| Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
-| Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
-| Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto |
+| Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `procedi in debito` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
+| Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito |
 
 ---
 
-## Perché ancora nessun indice composito
+## Nessun indice AI: il contributo al DLI
 
-Il DLI è un indice composito perché le sue dimensioni sono state messe alla prova sul campo. Qui non ancora: un numero
-unico darebbe una precisione falsa e nasconderebbe proprio i vincoli (dati, rischio, persone) che devono decidere.
-Nella v0.2 l'esito è il profilo e la decisione dello Step 9. Un indice potrà arrivare dopo le prime applicazioni, se
-serve davvero a confrontare processi.
+Un numero unico di "AI readiness" darebbe una precisione falsa. Nasconderebbe proprio i vincoli (dati, rischio, persone)
+che devono decidere. Per questo l'esito è il profilo con la decisione dello Step 9.
+
+Il numero che serve esiste già: è il DLI del processo. L'AI contribuisce al DLI come ogni altro intervento, in meglio o in
+peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque altra azione lean.
 
 ---
 
@@ -599,6 +773,12 @@ serve davvero a confrontare processi.
 | **Lock-in silenzioso** | Nessuno ha deciso il fornitore, è successo | Step 6 scritto come decisione sul debito |
 | **Debito dimenticato** | Il lock-in è stato accettato, ma nessuno guarda più soglia e data di revisione | Responsabile e revisione nel report; senza, il debito non è positivo |
 | **Persone a guardia dell'AI** | Chi ha più esperienza passa le giornate a correggere bozze | Bilancio lean (Step 7), con Unused Talent valutato da solo |
+| **Risparmio sui token** | Le persone fanno a mano compiti ripetitivi perché l'AI costa troppo | Prova di sostenibilità (Step 5): modello più piccolo, regola fissa, meno passaggi |
+| **Conoscenza in una testa sola** | Solo un esperto sa fare o controllare il lavoro | Lock-in interno (Step 6): standard e seconda persona autonoma |
+| **Memoria prigioniera** | Regole e memoria vivono solo dentro lo strumento | Ruleset e memoria fuori dal modello e dallo strumento (Step 10) |
+| **Urgenza senza prova** | "Lo fanno tutti" basta per partire | Condizioni dell'adozione in debito (Step 9) |
+| **Debito senza rientro** | L'adozione in debito non ha scadenze o budget | Piano di rientro (Step 10); senza, non si parte |
+| **Media che nasconde** | Un solo livello per tutto il processo | Famiglie di casi e profilo dei fattori (Step 1) |
 | **ROI di sole ore** | Le ore risparmiate si contano senza sottrarre validazione ed eccezioni | Ritorno netto dei bisogni indiretti |
 | **Costo umano invisibile** | Il business case ignora fatica, fiducia e competenze | Step 5 costo umano e Step 8 impatto |
 | **Automatizzare il sintomo** | L'AI risponde a un bisogno indiretto (per esempio un chatbot per "a che punto è il mio ticket?") | Togliere la causa dell'attesa: il bisogno indiretto sparisce (DLF Sez 8) |
@@ -609,7 +789,7 @@ serve davvero a confrontare processi.
 ## Domande aperte per la v0.2
 
 - Le scale 0-3 sono le giuste? Vanno provate su almeno tre processi di track diversi.
-- Serve un indice composito, o basta il profilo con le regole dello Step 9?
+- Le deroghe dell'adozione in debito sono quelle giuste? Serve una durata massima?
 - Il costo umano va misurato con le persone (un breve questionario) o stimato dal practitioner?
 - Il bilancio lean deve bloccare anche quando un solo muda sale di poco, o serve una tolleranza?
 - Le regole dello Step 9 vanno tradotte in una tabella di decisione completa?

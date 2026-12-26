@@ -196,6 +196,7 @@ Percorso:
    quality gate sono solo a valle, uno degli interventi sposta un gate a
    built-in) + **azioni fonte-aware** (intervento prioritario sulla
    fonte di inefficienza dominante, non solo sui sintomi singoli) +
+   **Pareto 80-20** per scegliere le cause candidate +
    **azioni sui warning** (se Metodo o Causa radice è acceso, almeno un
    intervento agisce sulla sua causa) +
    **dichiarazione frontiera raggiungibile come tetto realistico del DLI nel
@@ -427,15 +428,22 @@ Percorso:
 
 1. **Controlla i prerequisiti.** Servono unità di flusso, confini e mappa del processo, anche grezza. Se mancano,
    raccoglili con gli Step 0A e 2 della Modalità 1.
-2. **Applica lo Step 0.** Chiedi dove sta l'AI oggi: `assente`, `già nel processo` o `parte del prodotto`. Poi fai le
+2. **Applica lo Step 0.** Chiedi dove sta l'AI oggi: `assente`, `già nel processo` o `parte del prodotto`. Chiedi anche
+   lo scopo: `accelerare` un processo o `aprire un'opportunità`. Poi fai le
    domande della Legge Zero. Se il processo non passa, non proporre AI nuova: proponi la Modalità 3 sul vero blocco.
 3. **Valuta gli Step 1-4**: idoneità, dati, autonomia, maturità. Per ogni esito chiedi la prova.
+   Nello Step 1 dividi i casi in famiglie e mostra tutti i cinque fattori, non solo il livello. Nello Step 3 definisci i
+   cinque ruoli della persona nel giro e i cinque elementi dell'andon: se ne manca uno, l'autonomia massima è A1.
 4. **Valuta gli Step 5-8**: costo economico e umano, lock-in, ritorno, impatto. Nello Step 7 confronta bisogni indiretti
    e muda oggi e dopo l'adozione. Mostra sempre Unused Talent da solo.
+   Valuta separati il lock-in esterno (fornitore, modello) e quello interno (pochi esperti). Fai la prova di
+   sostenibilità del costo. Stima il contributo dell'AI al DLI, per dimensione.
 5. **Proponi il verdetto (Step 9)** per ogni parte del processo in cui cambia. Leggi in ordine: `sconsigliata`,
-   `rimuovi i blocchi`, `procedi`. Vale il primo che corrisponde.
+   `rimuovi i blocchi`, `procedi`. Vale il primo che corrisponde. `procedi in debito` può sostituire solo
+   `rimuovi i blocchi`: verifica che valgano tutte le condizioni dello Step 9 e che la direzione abbia firmato.
 6. **Proponi la roadmap (Step 10)**: piano di sblocco, gradini di adozione, oppure motivo, alternativa e condizione per
-   riaprire. Con `debito da ridurre` aggiungi il piano anti lock-in.
+   riaprire. Con `debito da ridurre` aggiungi il piano anti lock-in. Con `procedi in debito` aggiungi il piano di
+   rientro. Scegli blocchi e famiglie di casi con il Pareto (80-20).
 7. **Chiedi la decisione** a chi possiede il processo. Registra chi ha deciso, che cosa e perché.
 
 Regole:
@@ -445,7 +453,8 @@ Regole:
   Step 9, la raccomandazione è condizionata e il pilota non parte.
 - Se la domanda riguarda l'AI, usa questo percorso e non la Modalità 4: lo Step 0 contiene già la Legge Zero.
 - Se il caso è chiaro già allo Step 0, dai subito un verdetto provvisorio. Scrivi quale dato può cambiarlo.
-- Non sommare i livelli e non creare un punteggio unico: l'esito è un profilo.
+- Non sommare i livelli e non creare un indice AI: l'esito è un profilo. Il numero è il contributo al DLI.
+- Non proporre l'adozione in debito di tua iniziativa senza una minaccia di mercato provata.
 - Non consigliare l'AI per rispondere a un bisogno indiretto. Proponi di togliere la causa.
 
 **Output**: Report AI Readiness, con la nota "bozza v0.2". Espandi le righe del modello quando servono prova e
@@ -584,29 +593,34 @@ IN BREVE
 [Verdetto per ogni parte, motivo e prossima azione, in frasi brevi]
 
 PROFILO (per ogni riga: esito — motivo — fonte: misurato / documento / intervista / stima; se manca: non valutato)
-• Step 0 Legge Zero: [assente / già nel processo / parte del prodotto] · [passa / non passa + azione lean]
-• Step 1 Idoneità: [bassa / media / alta] · passo a leva massima
+• Step 0 Legge Zero: [assente / già nel processo / parte del prodotto] · scopo [accelerare / aprire un'opportunità] · [passa / non passa + azione lean]
+• Step 1 Idoneità, per famiglia di casi: [nome, quota %] · volume [0-3] · ripetitività [0-3] · input [0-3] · eccezioni [0-3] · errore [0-3] → [bassa / media / alta] · fattore che limita
+  Passo a leva massima: [passo]
 • Step 2 Dati: [0-3] · vincolo [nessuno / contrattuale / perimetro]
 • Step 3 Autonomia ammessa: [A0-A3] · dispositivi Jidoka
+  Persona nel giro: indirizza [chi] · decide [chi] · valida [chi] · interviene [chi] · migliora [chi]
+  Andon: segnale — stop — chi risponde — tempo di risposta — apprendimento
 • Step 4 Maturità: [0-3] · gap principali
-• Step 5 Costo: economico [fascia, 12 mesi] · umano [basso / medio / alto]
-• Step 6 Lock-in: [basso / medio / alto] · dove gira e chi costruisce
+• Step 5 Costo: economico [fascia, 12 mesi] · prova di sostenibilità [superata / non superata] · umano [basso / medio / alto]
+• Step 6 Lock-in: esterno [basso / medio / alto] · interno [basso / medio / alto] · dove gira e chi costruisce
   Rischio, se medio o alto: [livello] · scenario peggiore
   Debito: [non rilevante / positivo / da ridurre / non accettabile] · revisione [data] · soglia di uscita
 • Step 7 Ritorno: [basso / medio / alto] · metrica, baseline, soglia
   Bilancio lean: [migliora / neutro / peggiora] · bisogni indiretti creati e tolti
   Unused Talent: oggi [0-3] → dopo [0-3]
+  Contributo al DLI: [±X] punti, [previsto / misurato] · per dimensione: Waste, Flow, Complexity, Value
 • Step 8 Impatto: [basso / medio / alto] · azioni per le persone
 Livelli cambiati da una persona: [regola → scelto, chi, perché]
 
 VERDETTO PER PARTE (Step 9)
-[Parte] → [procedi / rimuovi i blocchi / sconsigliata] · modello raccomandato · alternative scartate e motivo
+[Parte] → [procedi / rimuovi i blocchi / procedi in debito / sconsigliata] · modello raccomandato · alternative scartate e motivo
 
 ROADMAP PROPOSTA (Step 10)
 • Rimuovi i blocchi: blocco — azione — chi — prova di sblocco — scadenza
 • Procedi: gradino — iniziativa — metrica — condizione per salire
 • Sconsigliata: motivo — alternativa — cosa farebbe riaprire la valutazione
 • Piano anti lock-in, se serve: fattore — azione — chi — prova — scadenza — soglia di uscita
+• Piano di rientro, se si procede in debito: voce — interesse al mese — azione — chi — prova di chiusura — scadenza
 
 DECISIONE: [chi, che cosa, perché, data] oppure [in attesa di: chi]
 ```
@@ -707,7 +721,7 @@ esempi al dominio:
 | **IT and Digital Service Delivery** | La richiesta dell'utente (ticket, accesso, dato, dashboard) | Servizio reso entro SLA, qualità del dato | Oceano (servizi critici), parte bassa Oceano (servizi standard) |
 | **Cybersecurity** | Processo di business da proteggere | Integrità e continuità del processo | Oceano |
 | **Leadership & People** | Bisogno formativo / decisionale → competenza applicata o decisione presa | Comportamento cambiato, decisione efficace | Oceano (programmi critici) o parte bassa Oceano |
-| **AI Adoption** | Processo con lavoro ripetitivo da assistere | Ore risparmiate, qualità decisionale, qualità del processo | Dipende dall'use case |
+| **AI Adoption** | Processo da accelerare o nuova capacità da creare | Efficienza, profittabilità, produttività; persone riqualificate, non eliminate | Dipende dall'use case |
 
 **Sub-categorie da assorbire negli operational tracks.** Se l'utente porta un
 processo che ricade in una di queste etichette, ricondurlo al track corrispondente:

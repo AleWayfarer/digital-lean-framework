@@ -288,6 +288,8 @@ di amplificarlo. Se non liberi le persone per il pensiero di alto livello, l'aut
 - Idee che non trovano spazio perché non rientrano nel perimetro formale
 - Automazione di task che poteva liberare tempo per il pensiero strategico, ma ha solo spostato le persone su altri
   task operativi
+- Persone che fanno a mano compiti ripetitivi per consumare meno token: l'AI costa troppo per come è stata adottata
+- Un solo esperto che sa fare il lavoro, senza uno standard scritto
 
 **Metrica quantitativa**: % tempo senior su task operativi vs. strategici.
 Secondaria: numero di idee di miglioramento proposte dal team negli ultimi 90 giorni.

@@ -434,6 +434,7 @@ Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2
 - **Sì**: usa il Cycle Time del gruppo e lavora sul gruppo.
 - **No**: accendi il **warning Metodo**. Il dato del gruppo non basta: qualcuno può compensare gli altri. Confronta i
   modi di lavorare. Valuta con attenzione Unused Talent (#8) nello Step 3. Poi definisci uno standard con il team.
+  Se il metodo lo conosce una sola persona, segnala anche il **lock-in interno**: con il turnover la conoscenza si perde.
 
 **Domanda 2 — "Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro?"**
 - **No**: lavora sul processo.
@@ -612,6 +613,25 @@ Per ciascun intervento:
 Principio "affettare l'elefante": se un intervento richiede > 2 settimane, dividilo in sotto-interventi da 2 settimane
 ciascuno.
 
+### Pareto (regola 80-20) — Scegli i candidati
+
+Poche cause generano di solito la maggior parte dell'effetto. Usa il Pareto prima della regola di priorità:
+
+1. Elenca le cause: muda, step, tipi di richiesta o famiglie di casi.
+2. Misura l'effetto di ciascuna con una sola unità: ore perse, richieste, errori o costo.
+3. Ordinale dalla più grande alla più piccola e somma le quote.
+4. Prendi le poche cause che arrivano a circa l'80% dell'effetto. Sono gli interventi candidati.
+
+Esempio: su 100 richieste, 50 nascono da un modulo poco chiaro, 30 da accessi scaduti e 20 da dodici cause diverse. Le
+prime due cause fanno l'80%: parti da lì.
+
+- **L'80-20 è un orientamento**, non una soglia fissa.
+- **I rischi gravi non si scartano.** Persone, dati, sicurezza e leggi restano candidati anche se il caso è raro.
+- **Se le cause pesano tutte allo stesso modo**, il Pareto non aiuta: cerca una causa comune a monte.
+- **Se mancano i dati**, usa una stima dichiarata e raccogli la misura nel primo sprint.
+
+Il Pareto dice quali cause affrontare. La regola di priorità qui sotto dice in quale ordine.
+
 ### Regola di priorità — Bottleneck → WIP → Variabilità
 
 Se hai più interventi candidati a parità di impatto sul DLI, applica questa regola di priorità. La regola deriva dalle
@@ -708,8 +728,8 @@ Se un warning è acceso, almeno uno dei tre interventi deve agire sulla sua caus
 
 | Warning acceso | Azione |
 |---|---|
-| **Metodo** | Confronta i modi di lavorare con il team. Scegli il metodo migliore, scrivilo come standard e trasferiscilo a tutti. |
-| **Causa radice** | Classifica le richieste per origine. Coinvolgi chi possiede il processo a monte. Togli prima la causa più frequente. |
+| **Metodo** | Confronta i modi di lavorare con il team. Scegli il metodo migliore, scrivilo come standard e trasferiscilo a tutti. Con lock-in interno, rendi autonoma almeno una seconda persona. |
+| **Causa radice** | Classifica le richieste per origine. Coinvolgi chi possiede il processo a monte. Scegli le cause con il Pareto. |
 
 ### Criterio di scelta finale
 
@@ -721,6 +741,8 @@ Dai priorità assoluta a un intervento che soddisfa insieme queste tre condizion
 **Output Step 5:**
 ```
 STEP 5 — PIANO DI INTERVENTO (matrice-aware, Jidoka-aware e fonte-aware)
+
+PARETO: [cause scelte] = [X]% dell'effetto totale — unità: [ore / richieste / errori / costo] — [misura / stima]
 
 INTERVENTO 1 (priorità massima):
 • Muda target: [muda]

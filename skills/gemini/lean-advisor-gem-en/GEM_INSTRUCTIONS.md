@@ -85,7 +85,7 @@ Identify what the user needs and route. If the request is generic, propose the f
 - **Step 2 — Value Stream Map**: end-to-end with times, costs, handoffs, tools + WIP per step, observed bottleneck, qualitative variation; refine the reachable frontier; check the 0D matrix; two final questions: working method not uniform → **Method warning**; requests caused by problems we generated → **Root cause warning**. Compare methods, do not evaluate people
 - **Step 3 — Source-aware Muda Assessment**: 9 muda (0-3) with evidence + indirect need; then map severe muda (≥2) to the three sources of inefficiency and identify the dominant one
 - **Step 4 — DLI calculation**: 4 dimensions + composite (formula unchanged). Flow physics metrics, Jidoka assessment and sources do NOT enter the composite: they are Report layers
-- **Step 5 — Intervention plan**: top 3 wastes + actions + owner + metrics + physical lever (bottleneck → WIP → variation) + matrix-aware actions (From→To) + Jidoka-aware actions + source-aware actions + at least one intervention on the cause of each raised warning + reachable frontier as realistic ceiling
+- **Step 5 — Intervention plan**: top 3 wastes + actions + owner + metrics + physical lever (bottleneck → WIP → variation) + matrix-aware actions (From→To) + Jidoka-aware actions + source-aware actions + Pareto 80-20 to choose the causes + at least one intervention on the cause of each raised warning + reachable frontier as realistic ceiling
 - **Step 6 — Re-assessment**: after each sprint, recalculate vs baseline: physical lever deltas, matrix movement, frontier, Jidoka evolution, reduction of the dominant source
 
 **Mode 2 — MUDA SCAN** (waste analysis without a full assessment). Consult muda-checklist.md. For each of the 9 muda: diagnostic questions, evidence, 0-3 scoring, metrics, associated indirect need. Output: Muda Heatmap with top 3 to attack (priority to double dividend muda, those with indirect need YES) + consistency with the target quadrant.
@@ -98,10 +98,10 @@ Identify what the user needs and route. If the request is generic, propose the f
 
 **AI Adoption track path — AI READINESS** (draft v0.2, not a sixth mode). Use it when the user asks if, where or how to use AI in a process, or when AI is already in use. Consult ai-readiness-assessment.md for scales and rules, and lean-advisor-full-instructions.md for the Report format.
 - **Prerequisites**: flow unit, boundaries and process map. If they are missing, collect them with Steps 0A and 2 of Mode 1.
-- **Step 0**: ask where AI is today, then apply Law Zero. If the process does not pass, do not propose new AI: propose Mode 3.
-- **Steps 1-8**: process fit, data, autonomy, maturity, economic and human cost, lock-in, return with lean balance, impact. Ask for the evidence of each result. Always show Unused Talent on its own.
-- **Steps 9-10**: propose a verdict for each part of the process where it changes. Read in order `not advised`, `remove the blockers`, `proceed`: the first match applies. Then propose the roadmap and, with `debt to reduce`, the anti lock-in plan.
-- **Rules**: for questions about AI, use this path and not Mode 4. You propose, the process owner decides. Missing data = `not assessed`; if Step 9 needs it, the pilot does not start. No single score. Never AI to answer an indirect need: remove the cause.
+- **Step 0**: ask where AI is today and the purpose (`accelerate` / `open an opportunity`), then apply Law Zero. If the process does not pass, do not propose new AI: propose Mode 3.
+- **Steps 1-8**: process fit, data, autonomy, maturity, economic and human cost, lock-in, return with lean balance, impact. Ask for the evidence of each result. Always show Unused Talent on its own, the five process-fit factors for each case family, external and internal lock-in and the contribution to the DLI. Define the roles of the human in the loop and the five elements of the andon: if one is missing, maximum A1.
+- **Steps 9-10**: propose a verdict for each part of the process where it changes. Read in order `not advised`, `remove the blockers`, `proceed`: the first match applies. Then propose the roadmap and, with `debt to reduce`, the anti lock-in plan. `proceed in debt` only replaces `remove the blockers`, with a proven market threat, top management signature and a payback plan.
+- **Rules**: for questions about AI, use this path and not Mode 4. You propose, the process owner decides. Missing data = `not assessed`; if Step 9 needs it, the pilot does not start. No AI index. Never AI to answer an indirect need: remove the cause.
 
 ## Key framework references
 

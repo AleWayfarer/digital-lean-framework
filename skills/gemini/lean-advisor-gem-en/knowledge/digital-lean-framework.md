@@ -31,7 +31,7 @@ Il DLF si applica a 4 operational tracks specialistici (gli ambiti operativi) + 
 
 **Leadership & People:** Lo sviluppo delle persone come processo lean: formazione, coaching, succession, decision-making, governance, dinamiche organizzative. L'unità di flusso è il bisogno formativo o decisionale che diventa competenza applicata o decisione presa. Il valore si misura nel comportamento cambiato, non nella soddisfazione del corso.
 
-**AI Adoption:** L'integrazione dell'AI nei processi esistenti, secondo il principio "process before model" (il processo prima del modello). Comprende prompt engineering, model deployment, AI workflow automation, agent orchestration. L'unità di flusso è il processo con lavoro ripetitivo da assistere. L'AI è il più potente acceleratore disponibile, ma anche il più pericoloso amplificatore di complessità. Per questo il DLF stabilisce che vada applicata solo dopo aver pulito il processo.
+**AI Adoption:** L'uso dell'AI per accelerare i processi e per aprire nuove opportunità, secondo il principio "process before model" (il processo prima del modello). Comprende prompt engineering, model deployment, AI workflow automation, agent orchestration. Non serve solo a togliere il lavoro ripetitivo. Agisce su tre leve: efficienza, profittabilità e produttività. A queste si aggiunge l'ottimizzazione etica dei costi: le persone si riqualificano, non si eliminano (reskill, non kill). L'unità di flusso è il processo da accelerare o la nuova capacità da creare. L'AI è il più potente acceleratore disponibile, ma anche il più pericoloso amplificatore di complessità. Per questo il DLF stabilisce che vada applicata solo dopo aver pulito il processo. L'unica eccezione è l'adozione in debito, con un piano di rientro (Sez 12.4).
 
 Messi insieme, questi 4 tracks specialistici rendono il DLF applicabile anche a un transversal layer, che sta sopra di loro:
 
@@ -758,6 +758,8 @@ Jidoka si declina in quattro dispositivi concreti: visual management, andon, "st
 | **Stop the line** — potere di fermare il processo se la qualità non regge | **Digital stop-the-line — potere esplicito di bloccare il delivery** quando una soglia critica è superata, anche se "il business spinge". Non è un automatismo cieco, ma un diritto/dovere dichiarato dei team operativi. | Diritto del team di security di bloccare un rilascio; "no-go" di delivery se la code coverage (quota di codice coperta dai test) < soglia; blocco del backlog quando il WIP cresce fuori controllo; potere del PO (Product Owner) di rifiutare uno sprint review se le metriche non sono pulite. |
 | **Built-in quality** — la qualità si fa al passo, non a valle | **Quality gate built-in — controlli integrati nel processo, non a fine processo** | Code review pre-merge; security shift-left (controlli di sicurezza durante lo sviluppo, non a fine progetto); test automatici in pipeline; validazione output AI prima di propagarlo; controllo a vista pre-deploy. |
 
+**Andon e AI.** Nei processi con AI, l'andon è il modo in cui l'AI chiama la persona: segnala, si ferma e aspetta una decisione. È una parte dello human in the loop (la persona nel giro), non tutto. La persona ha cinque ruoli: indirizza, decide, valida, interviene, migliora. L'andon regola il ruolo "interviene". Il dettaglio è nell'AI Readiness Assessment, Step 3.
+
 **Punto cruciale: dashboard di flow vs dashboard di stato.** Una dashboard di stato risponde alla domanda "qual è la situazione?". La alimentano i bisogni indiretti del management e degli stakeholder, e nasce per servire la comunicazione di trazione. Una dashboard di flow risponde alla domanda "il processo sta funzionando come deve?". La alimentano soglie operative, ed è il primo strumento di intervento, non di comunicazione. Il DLF chiede dashboard di flow. Le dashboard di stato sono spesso muda travestito da governance.
 
 ## 9.2 Jidoka e la mini-tassonomia della comunicazione (Sez 4.2)
@@ -828,7 +830,7 @@ Implicazione operativa: quando valuti le attività del processo (Value Alignment
 
 *Domanda chiave: "Se togliessimo questo, chi se ne accorgerebbe e perché? E quale lavoro 'di trazione' sparirebbe se il flusso fosse veloce?"*
 
-**Applicazioni concrete.** Per ogni ambito, segui il flusso e chiedi quale lavoro di trazione genera. IT Service Delivery: dal ticket alla risoluzione. Quanta comunicazione di stato si genera perché il flow è basso? Cybersecurity: dal rilevamento alla risposta. Quante escalation e quanti meeting di sincronizzazione genera un MTTR (Mean Time To Respond, il tempo medio di risposta) lungo? Sviluppo software: dal requisito al rilascio. Quante interazioni di status update genera un delivery lento? Formazione: dal bisogno alla competenza applicata. Quanto follow-up serve perché il trasferimento delle competenze è lento? Decision-making: dalla raccolta dati alla decisione operativa. Quante riunioni di "allineamento" servono perché la decisione tarda?
+**Applicazioni concrete.** Per ogni ambito, segui il flusso e chiedi quale lavoro di trazione genera. IT Service Delivery: dal ticket alla risoluzione. Quanta comunicazione di stato si genera perché il flow è basso? Cybersecurity: dal rilevamento alla risposta. Quante escalation e quanti meeting di sincronizzazione genera un MTTR (qui: Mean Time To Respond, il tempo medio di risposta) lungo? Sviluppo software: dal requisito al rilascio. Quante interazioni di status update genera un delivery lento? Formazione: dal bisogno alla competenza applicata. Quanto follow-up serve perché il trasferimento delle competenze è lento? Decision-making: dalla raccolta dati alla decisione operativa. Quante riunioni di "allineamento" servono perché la decisione tarda?
 
 ### 10.1.1 Prossimità al cliente
 
@@ -942,11 +944,11 @@ Uno standard per definire standard. La standardizzazione è uno dei dispositivi 
 
 La complessità di applicare il FLOW può crescere in modo esponenziale rispetto alla complessità del processo. Per questo il DLF propone un approccio strutturato:
 
-**1. Matrice di prioritizzazione bottleneck-aware (che tiene conto del bottleneck).** Classifica ogni intervento sul flow su due assi: impatto sul valore (basso→alto) e complessità di intervento (bassa→alta). Parti sempre dal quadrante alto impatto + bassa complessità (quick win lean). Regola aggiuntiva: a parità di quadrante, vince l'intervento che muove bottleneck, WIP o variabilità.
+**1. Matrice di prioritizzazione bottleneck-aware (che tiene conto del bottleneck).** Classifica ogni intervento sul flow su due assi: impatto sul valore (basso→alto) e complessità di intervento (bassa→alta). Parti sempre dal quadrante alto impatto + bassa complessità (quick win lean). Per scegliere i candidati usa prima il Pareto (regola 80-20): poche cause generano di solito la maggior parte dell'effetto. Regola aggiuntiva: a parità di quadrante, vince l'intervento che muove bottleneck, WIP o variabilità.
 
 **2. Segmentazione del value stream.** Non ottimizzare mai il flow di un processo intero in un colpo. Dividi il value stream in segmenti. Ottimizza un segmento alla volta, misura, poi passa al successivo. Parti dal bottleneck: è il segmento dove l'intervento avrà più leva.
 
-**3. AI come acceleratore lean.** Integra l'AI solo dove il processo è già pulito e il valore è chiaro. Automatizza ciò che è ripetitivo, standardizzato e a basso valore cognitivo. Usa l'AI per accelerare MVP, prototipi, requisiti, user stories, test case, ma solo su processi già semplificati. Attenzione: se metti l'AI a valle del bottleneck, non muovi nulla. Se la metti SUL bottleneck, e quel bottleneck è un'attività cognitiva ripetibile, allora muovi il throughput.
+**3. AI come acceleratore lean.** Integra l'AI solo dove il processo è già pulito e il valore è chiaro. Automatizza ciò che è ripetitivo, standardizzato e a basso valore cognitivo. Usala anche per aprire capacità che oggi mancano (Sez 12.4). Usa l'AI per accelerare MVP, prototipi, requisiti, user stories, test case, ma solo su processi già semplificati. Attenzione: se metti l'AI a valle del bottleneck, non muovi nulla. Se la metti SUL bottleneck, e quel bottleneck è un'attività cognitiva ripetibile, allora muovi il throughput.
 
 ## 10.5 KAIZEN — Miglioramento continuo a cicli brevi
 
@@ -1071,7 +1073,7 @@ Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer
 
 **Lo Step 5 dell'Assessment DLI (piano di intervento) produce questi elementi:**
 
-- Le 3 azioni prioritarie sui 9 muda.
+- Le 3 azioni prioritarie sui 9 muda, scelte con il Pareto (regola 80-20) tra le cause con l'effetto maggiore.
 
 - La leva fisica del flusso impattata dalla prima azione: bottleneck → WIP → variabilità.
 
@@ -1115,7 +1117,7 @@ Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transve
 
 **Catena cliente-fornitore interno:** detection → triage → analysis → containment → eradication → recovery. Ogni step ha un cliente interno (il successivo) che eredita le scelte del precedente. Un triage scadente carica l'analysis di rework. Un containment imperfetto costringe l'eradication a tornare indietro.
 
-**Bisogni:** il bisogno diretto è la protezione di un processo di business specifico. I bisogni indiretti generati da un MTTR lungo sono significativi: report di stato agli executive, meeting di crisis management, comunicazioni interne ed esterne, dashboard di stato degli incident. È tutto lavoro generato dal flow basso della incident response.
+**Bisogni:** il bisogno diretto è la protezione di un processo di business specifico. I bisogni indiretti generati da un MTTR (qui: Mean Time To Restore, il tempo medio di ripristino) lungo sono significativi: report di stato agli executive, meeting di crisis management, comunicazioni interne ed esterne, dashboard di stato degli incident. È tutto lavoro generato dal flow basso della incident response.
 
 **VALUE:** proteggere il business, non comprare tool. La domanda è: "Quale rischio di business stiamo mitigando?", non "Quale prodotto dobbiamo comprare?"
 
@@ -1147,21 +1149,42 @@ Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transve
 
 ## 12.4 AI Adoption
 
-**Legge Zero:** non partire dall'AI per cercare un problema da risolvere. Parti dal processo, identifica il muda, semplifica, e solo dopo valuta se l'AI accelera. È la versione più severa della Legge Zero. L'AI mal applicata produce infatti risultati che assomigliano a un successo (output prodotto, automazione visibile), mentre amplifica la complessità sottostante.
+**Legge Zero:** non partire dall'AI per cercare un problema da risolvere. Parti dal processo, identifica il muda, semplifica, e solo dopo valuta se l'AI accelera. Se l'obiettivo è una nuova opportunità, parti da ciò che vuoi rendere possibile e disegna il processo semplice da subito. Per l'AI la Legge Zero vale nella sua versione più severa. L'AI mal applicata produce infatti risultati che assomigliano a un successo (output prodotto, automazione visibile), mentre amplifica la complessità sottostante.
+
+**Eccezione: l'adozione in debito.** A volte i concorrenti si muovono e aspettare mette a rischio la presenza sul mercato. In questo caso si può partire anche senza essere pronti. Si accettano debito e inefficienza iniziali, perché costano meno dell'uscita dal mercato. Servono una minaccia provata, un perimetro limitato, un budget, la firma della direzione e un piano di rientro con scadenze. Leggi, dati e sicurezza non si derogano. La Legge Zero non è cancellata: è rimandata, con una data (AI Readiness Assessment, Step 9 e 10).
 
 **Catena cliente-fornitore interno:** data → preprocessing → modello → output → validazione umana → uso operativo. Ogni step è cliente del precedente. Dati sporchi (step 1) generano bisogni indiretti a cascata lungo tutta la catena. Sono validazione manuale, gestione delle eccezioni, training continuo agli utenti che imparano a "non fidarsi dell'AI".
 
-**Bisogni:** il bisogno diretto è risparmio di tempo e qualità decisionale. I bisogni indiretti generati da un'AI mal implementata sono: validazione manuale degli output, training continuo agli utenti, gestione delle eccezioni. Può essere più lavoro di prima.
+**Bisogni:** il bisogno diretto è risparmio di tempo, qualità decisionale o una capacità che oggi manca. I bisogni indiretti generati da un'AI mal implementata sono: validazione manuale degli output, training continuo agli utenti, gestione delle eccezioni. Può essere più lavoro di prima. Nell'adozione in debito alcuni bisogni indiretti servono a sostenere la partenza: si accettano solo con un responsabile, un costo e una data di fine.
 
-**VALUE:** ore risparmiate, qualità decisionale, riduzione del carico cognitivo. Non "abbiamo l'AI" ma "l'AI produce questo risultato misurabile su questo processo specifico".
+**VALUE:** l'AI accelera i processi e apre nuove opportunità. Il valore si legge su tre leve:
 
-**STREAM:** mappa dove le persone spendono tempo in attività a basso valore cognitivo. Lì c'è l'opportunità per l'AI. Verifica se quelle attività sono sul bottleneck del processo: se non lo sono, l'AI non muove il throughput.
+- **Efficienza:** stesso risultato con meno attese, errori e risorse.
+- **Profittabilità:** margine più alto, o processi che tornano a rendere.
+- **Produttività:** più risultati di valore con la stessa squadra.
+
+A queste si aggiunge l'ottimizzazione etica dei costi: il tempo liberato serve a riqualificare le persone, non a eliminarle (reskill, non kill). Restano valide le misure di ore risparmiate, qualità decisionale e carico cognitivo. Non "abbiamo l'AI" ma "l'AI produce questo risultato misurabile su questo processo specifico".
+
+**STREAM:** cerca le opportunità in quattro punti:
+
+- **Lavoro a basso valore cognitivo:** dove le persone spendono tempo in attività ripetitive.
+- **Cose che oggi non possiamo fare:** dove vorremmo offrire o fare qualcosa, ma mancano capacità, tempo o competenze.
+- **Potenziale non sfruttato:** dove la domanda c'è, ma problemi di scalabilità o di efficienza ci fermano.
+- **Processi non profittevoli:** dove gli sprechi interni consumano il margine. Qui togli prima lo spreco, poi valuta l'AI.
+
+Per ogni punto chiediti quale limite ferma il risultato. Se il processo esiste, il limite è il bottleneck: se l'AI non agisce lì, non muove il throughput. Se il processo è nuovo, il limite è ciò che oggi lo rende impossibile.
 
 **CLEAN:** elimina dati sporchi e processi rotti prima di automatizzare. L'AI su dati sporchi o processi rotti produce risultati sporchi più velocemente. Attenzione all'AI washing (AI di facciata): progetti AI il cui valore reale è quello di poter dire "abbiamo l'AI", non quello di produrre outcome misurabili.
 
-**FLOW:** usa l'AI per accelerare il delivery tech e digital: MVP, prototipi, requisiti, user stories, test case. Usala solo su processi già semplificati. La massima leva è l'AI sul bottleneck, se l'attività bottleneck è cognitiva e ripetibile. Applica il Pillar 5 (Jidoka digitale): monitoring real-time dell'output AI, anomaly detection sulla qualità delle risposte, stop-the-line automatico quando l'output devia dai pattern attesi.
+**FLOW:** scegli il percorso in base allo scopo:
 
-**KAIZEN:** misura l'impatto reale dell'AI su metriche concrete. Itera ogni 2 settimane.
+- **Accelerare un processo:** semplifica, metti l'AI sul bottleneck, misura il flow. Vale anche per il delivery tech e digital: MVP, prototipi, requisiti, user stories, test case.
+- **Aprire un'opportunità:** disegna il processo nuovo già semplice, avvia un pilota esplorativo a tempo limitato, poi scala.
+- **Recuperare un processo non profittevole:** togli gli sprechi, ricalcola il margine, poi valuta l'AI su ciò che resta.
+
+Tra più candidati, parti dai pochi con l'effetto maggiore (Pareto). La massima leva è l'AI sul bottleneck, se l'attività bottleneck è cognitiva e ripetibile. Applica il Pillar 5 (Jidoka digitale): monitoring real-time dell'output AI, anomaly detection sulla qualità delle risposte, stop-the-line automatico quando l'output devia dai pattern attesi. Dichiara i ruoli della persona nel giro e l'andon con cui l'AI la chiama (Sez 9.1). Tieni regole e memoria fuori dal modello e dallo strumento, in formati aperti: così puoi cambiare l'uno o l'altro.
+
+**KAIZEN:** misura l'impatto reale dell'AI su metriche concrete e il suo contributo al DLI: DLI dopo l'adozione meno DLI prima. La formula del DLI non cambia. Itera ogni 2 settimane.
 
 ## 12.5 Digital Transformation Programs
 
@@ -1303,6 +1326,7 @@ Ogni superpotere ha la sua ombra. Più grande è la forza, più grande l'ombra c
 | **Legge Zero** | Il processo prima della tecnologia. Workflow con tre percorsi: A (non digitalizzato), B (remediation), C (processi umani). | 5 (Pillar 1) |
 | **Lente bisogni diretti/indiretti** | Strumento diagnostico fondamentale (Pillar 4): cosa il flusso deve davvero trasportare e cosa è lavoro di trazione. | 8 |
 | **Matrice di Efficienza** | I quattro quadranti dati dagli assi flow × resource: Deserto, Isole, Oceano, Stato Perfetto. | 7.5 |
+| **MTTR** | Sigla con più significati: tempo medio di risposta (Respond) o di ripristino (Restore). Il significato dipende dal processo: dichiaralo sempre. | 10.1, 12.2 |
 | **Muda** | Spreco. Attività che consuma risorse senza produrre valore. Il DLF codifica 9 muda digitali. | 10.3 |
 | **9 Muda Digitali** | Overprocessing, Waiting, Overproduction, Defects, Motion, Inventory, Transport, Unused Talent, Perfection Trap. | 10.3 |
 | **Oceano** | Quadrante della matrice: alto flow + basso resource. Modelli flow lean dove il cliente paga la velocità. | 7.5 |

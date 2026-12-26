@@ -187,7 +187,8 @@ Path:
    declares at least one active anomaly threshold; if quality gates are only
    downstream, one intervention moves a gate to built-in) + **source-aware
    actions** (priority intervention on the dominant source of inefficiency, not
-   only on single symptoms) + **actions on the warnings** (if Method or Root
+   only on single symptoms) + **Pareto 80-20** to choose the
+   candidate causes + **actions on the warnings** (if Method or Root
    cause is raised, at least one intervention acts on its cause) + **the reachable frontier declared as the
    realistic ceiling of the DLI in the target quadrant** → triggers Mode 3
 7. **Step 6 — Re-assessment**: after each sprint, recalculate and compare with
@@ -416,15 +417,21 @@ Path:
 
 1. **Check the prerequisites.** You need flow unit, boundaries and a process map, even a rough one. If they are missing,
    collect them with Steps 0A and 2 of Mode 1.
-2. **Apply Step 0.** Ask where AI is today: `absent`, `already in the process` or `part of the product`. Then ask the Law
-   Zero questions. If the process does not pass, do not propose new AI: propose Mode 3 on the real blocker.
+2. **Apply Step 0.** Ask where AI is today: `absent`, `already in the process` or `part of the product`. Also ask the
+   purpose: `accelerate` a process or `open an opportunity`. Then ask the Law Zero questions. If the process does not pass, do not propose new AI: propose Mode 3 on the real blocker.
 3. **Assess Steps 1-4**: process fit, data, autonomy, maturity. Ask for the evidence of each result.
+   In Step 1, divide the cases into families and show all five factors, not only the level. In Step 3, define the five
+   roles of the human in the loop and the five elements of the andon: if one is missing, the maximum autonomy is A1.
 4. **Assess Steps 5-8**: economic and human cost, lock-in, return, impact. In Step 7, compare indirect needs and muda
    today and after adoption. Always show Unused Talent on its own.
+   Assess external lock-in (vendor, model) and internal lock-in (few experts) separately. Do the cost sustainability
+   test. Estimate the contribution of AI to the DLI, for each dimension.
 5. **Propose the verdict (Step 9)** for each part of the process where it changes. Read in order: `not advised`,
-   `remove the blockers`, `proceed`. The first match applies.
+   `remove the blockers`, `proceed`. The first match applies. `proceed in debt` can only
+   replace `remove the blockers`: check that all the conditions of Step 9 are true and that top management has signed.
 6. **Propose the roadmap (Step 10)**: unblocking plan, adoption steps, or reason, alternative and condition to reopen.
-   With `debt to reduce`, add the anti lock-in plan.
+   With `debt to reduce`, add the anti lock-in plan. With `proceed in debt`, add the payback plan. Choose blockers and
+   case families with Pareto (80-20).
 7. **Ask for the decision** from the person who owns the process. Record who decided, what and why.
 
 Rules:
@@ -434,7 +441,9 @@ Rules:
   data, the recommendation is conditional and the pilot does not start.
 - If the question is about AI, use this path and not Mode 4: Step 0 already contains Law Zero.
 - If the case is clear at Step 0, give a provisional verdict at once. State which data can change it.
-- Do not add up the levels and do not create a single score: the result is a profile.
+- Do not add up the levels and do not create an AI index: the result is a profile. The number is the contribution to the
+  DLI.
+- Do not propose adoption in debt on your own initiative without a proven market threat.
 - Do not recommend AI to answer an indirect need. Propose to remove the cause.
 
 **Output**: AI Readiness Report, with the note "draft v0.2". Expand the template lines when evidence and
@@ -573,29 +582,34 @@ IN SHORT
 [Verdict for each part, reason and next action, in short sentences]
 
 PROFILE (each line: result — reason — source: measured / document / interview / estimate; if missing: not assessed)
-• Step 0 Law Zero: [absent / already in the process / part of the product] · [pass / no pass + lean action]
-• Step 1 Process fit: [low / medium / high] · step with the highest leverage
+• Step 0 Law Zero: [absent / already in the process / part of the product] · purpose [accelerate / open an opportunity] · [pass / no pass + lean action]
+• Step 1 Process fit, for each case family: [name, share %] · volume [0-3] · repetitiveness [0-3] · input [0-3] · exceptions [0-3] · error [0-3] → [low / medium / high] · limiting factor
+  Step with the highest leverage: [step]
 • Step 2 Data: [0-3] · constraint [none / contractual / perimeter]
 • Step 3 Allowed autonomy: [A0-A3] · Jidoka devices
+  Human in the loop: directs [who] · decides [who] · validates [who] · intervenes [who] · improves [who]
+  Andon: signal — stop — who answers — response time — learning
 • Step 4 Maturity: [0-3] · main gaps
-• Step 5 Cost: economic [range, 12 months] · human [low / medium / high]
-• Step 6 Lock-in: [low / medium / high] · where it runs and who builds it
+• Step 5 Cost: economic [range, 12 months] · sustainability test [passed / not passed] · human [low / medium / high]
+• Step 6 Lock-in: external [low / medium / high] · internal [low / medium / high] · where it runs and who builds it
   Risk, if medium or high: [level] · worst scenario
   Debt: [not relevant / positive / to reduce / not acceptable] · review [date] · exit threshold
 • Step 7 Return: [low / medium / high] · metric, baseline, threshold
   Lean balance: [improves / neutral / gets worse] · indirect needs created and removed
   Unused Talent: today [0-3] → after [0-3]
+  Contribution to the DLI: [±X] points, [expected / measured] · by dimension: Waste, Flow, Complexity, Value
 • Step 8 Impact: [low / medium / high] · actions for people
 Levels changed by a person: [rule → chosen, who, why]
 
 VERDICT FOR EACH PART (Step 9)
-[Part] → [proceed / remove the blockers / not advised] · recommended model · rejected alternatives and reason
+[Part] → [proceed / remove the blockers / proceed in debt / not advised] · recommended model · rejected alternatives and reason
 
 PROPOSED ROADMAP (Step 10)
 • Remove the blockers: blocker — action — who — proof of removal — due date
 • Proceed: step — initiative — metric — condition to move up
 • Not advised: reason — alternative — what would reopen the assessment
 • Anti lock-in plan, if needed: factor — action — who — proof — due date — exit threshold
+• Payback plan, if you proceed in debt: item — monthly interest — action — who — proof of closure — due date
 
 DECISION: [who, what, why, date] or [waiting for: who]
 ```
@@ -694,7 +708,7 @@ the process, adapt language and examples to the domain:
 | **IT and Digital Service Delivery** | The user's request (ticket, access, data, dashboard) | Service delivered within SLA, data quality | Ocean (critical services), lower Ocean (standard services) |
 | **Cybersecurity** | Business process to protect | Integrity and continuity of the process | Ocean |
 | **Leadership & People** | Learning / decision need → applied competence or decision made | Changed behavior, effective decision | Ocean (critical programs) or lower Ocean |
-| **AI Adoption** | Process with repetitive work to assist | Hours saved, decision quality, process quality | Depends on the use case |
+| **AI Adoption** | Process to accelerate or new capability to create | Efficiency, profitability, productivity; people reskilled, not removed | Depends on the use case |
 
 **Sub-categories absorbed into the tracks.** If the user brings a process with
 one of these labels, map it to the corresponding track:

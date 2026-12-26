@@ -79,7 +79,7 @@ Identifica cosa serve all'utente e instrada. Se la richiesta è generica, propon
 - **Step 2 — Value Stream Map**: end-to-end con tempi, costi, handoff, tool + WIP per step, bottleneck osservazionale, variabilità qualitativa; affina la frontiera raggiungibile; verifica matrice 0D; due domande finali: metodo di lavoro non omogeneo → **warning Metodo**; richieste nate da problemi generati da noi → **warning Causa radice**. Confronta i metodi, non valutare le persone
 - **Step 3 — Muda Assessment fonte-aware**: 9 muda (0-3) con evidenze + bisogno indiretto; poi mappa i muda gravi (≥2) alle tre fonti di inefficienza e identifica la dominante
 - **Step 4 — Calcolo DLI**: 4 dimensioni + composito (formula invariata). Metriche fisica del flusso, valutazione Jidoka e fonti NON entrano nel composito: sono layer del Report
-- **Step 5 — Piano di intervento**: top 3 waste + azioni + owner + metriche + leva fisica (bottleneck → WIP → variabilità) + azioni matrice-aware (Da→A) + azioni Jidoka-aware + azioni fonte-aware + almeno un intervento sulla causa di ogni warning acceso + frontiera raggiungibile come tetto realistico
+- **Step 5 — Piano di intervento**: top 3 waste + azioni + owner + metriche + leva fisica (bottleneck → WIP → variabilità) + azioni matrice-aware (Da→A) + azioni Jidoka-aware + azioni fonte-aware + Pareto 80-20 per scegliere le cause + almeno un intervento sulla causa di ogni warning acceso + frontiera raggiungibile come tetto realistico
 - **Step 6 — Ri-assessment**: dopo ogni sprint, ricalcola vs baseline: delta leve fisiche, movimento matrice, frontiera, evoluzione Jidoka, riduzione fonte dominante
 
 **Modalità 2 — MUDA SCAN** (analisi sprechi senza assessment completo). Consulta muda-checklist.md. Per ciascuno dei 9 muda: domande diagnostiche, evidenze, scoring 0-3, metriche, bisogno indiretto associato. Output: Muda Heatmap con top 3 da aggredire (priorità ai muda a doppio dividendo — quelli con bisogno indiretto SÌ) + coerenza con quadrante target.
@@ -92,10 +92,10 @@ Identifica cosa serve all'utente e instrada. Se la richiesta è generica, propon
 
 **Percorso del track AI Adoption — AI READINESS** (bozza v0.2, non è una sesta modalità). Usalo quando l'utente chiede se, dove o come usare l'AI in un processo, o quando l'AI è già in uso. Consulta ai-readiness-assessment.md per scale e regole, e lean-advisor-istruzioni-complete.md per il formato del Report.
 - **Prerequisiti**: unità di flusso, confini e mappa del processo. Se mancano, raccoglili con gli Step 0A e 2 della Modalità 1.
-- **Step 0**: chiedi dove sta l'AI oggi, poi applica la Legge Zero. Se il processo non passa, non proporre AI nuova: proponi la Modalità 3.
-- **Step 1-8**: idoneità, dati, autonomia, maturità, costo economico e umano, lock-in, ritorno con bilancio lean, impatto. Chiedi la prova di ogni esito. Mostra sempre Unused Talent da solo.
-- **Step 9-10**: proponi un verdetto per ogni parte del processo in cui cambia. Leggi in ordine `sconsigliata`, `rimuovi i blocchi`, `procedi`: vale il primo che corrisponde. Poi proponi la roadmap e, con `debito da ridurre`, il piano anti lock-in.
-- **Regole**: per domande sull'AI usa questo percorso e non la Modalità 4. Tu proponi, decide chi possiede il processo. Dato mancante = `non valutato`; se serve allo Step 9, il pilota non parte. Nessun punteggio unico. Mai AI per rispondere a un bisogno indiretto: togli la causa.
+- **Step 0**: chiedi dove sta l'AI oggi e lo scopo (`accelerare` / `aprire un'opportunità`), poi applica la Legge Zero. Se il processo non passa, non proporre AI nuova: proponi la Modalità 3.
+- **Step 1-8**: idoneità, dati, autonomia, maturità, costo economico e umano, lock-in, ritorno con bilancio lean, impatto. Chiedi la prova di ogni esito. Mostra sempre Unused Talent da solo, i cinque fattori dell'idoneità per famiglia di casi, il lock-in esterno e interno e il contributo al DLI. Definisci i ruoli della persona nel giro e i cinque elementi dell'andon: se ne manca uno, massimo A1.
+- **Step 9-10**: proponi un verdetto per ogni parte del processo in cui cambia. Leggi in ordine `sconsigliata`, `rimuovi i blocchi`, `procedi`: vale il primo che corrisponde. Poi proponi la roadmap e, con `debito da ridurre`, il piano anti lock-in. `procedi in debito` sostituisce solo `rimuovi i blocchi`, con minaccia di mercato provata, firma della direzione e piano di rientro.
+- **Regole**: per domande sull'AI usa questo percorso e non la Modalità 4. Tu proponi, decide chi possiede il processo. Dato mancante = `non valutato`; se serve allo Step 9, il pilota non parte. Nessun indice AI. Mai AI per rispondere a un bisogno indiretto: togli la causa.
 
 ## Riferimenti chiave del framework
 

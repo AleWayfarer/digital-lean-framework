@@ -286,7 +286,7 @@ Il risultato è: tre processi diversi, tre throughput time diversi, tre piani di
 | **IT and Digital Service Delivery** | La richiesta dell'utente (il bisogno) | Il ticket IT, la query SQL, il report |
 | **Leadership & People** | Bisogno di competenza o decisione → competenza applicata o decisione presa | Il corso, il CV, il report, il meeting |
 | **Digital Transformation Programs** | L'iniziativa di redesign / migrazione end-to-end di un processo di business | Il progetto IT, la feature, il deliverable singolo |
-| **AI Adoption** | Il processo con lavoro ripetitivo da assistere | Il modello, il prompt, l'API call |
+| **AI Adoption** | Il processo da accelerare o la nuova capacità da creare | Il modello, il prompt, l'API call |
 
 **Domande da porre per dichiarare unità di flusso E confini:**
 
@@ -528,7 +528,7 @@ Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2
 
 | **Domanda** | **Se la risposta è sì** | **Se la risposta è no** |
 | --- | --- | --- |
-| A parità di tipo di lavoro, le persone seguono lo stesso metodo e hanno tempi simili? | Usa il Cycle Time del gruppo e lavora sul gruppo. | Accendi il **warning Metodo**. Confronta i modi di lavorare, valuta Unused Talent (#8), poi definisci uno standard con il team. |
+| A parità di tipo di lavoro, le persone seguono lo stesso metodo e hanno tempi simili? | Usa il Cycle Time del gruppo e lavora sul gruppo. | Accendi il **warning Metodo**. Confronta i modi di lavorare, valuta Unused Talent (#8), poi definisci uno standard con il team. Se il metodo lo conosce una sola persona, segnala il lock-in interno: con il turnover la conoscenza si perde. |
 | Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro? | Accendi il **warning Causa radice**. Classifica le richieste per origine e cerca la causa a monte. | Lavora sul processo. |
 
 I warning non entrano nella formula del DLI: orientano lo Step 5. Se mancano i dati per rispondere, scrivi "non valutato".
@@ -561,7 +561,7 @@ Il piano di intervento applica la regola di priorità bottleneck → WIP → var
 
 Il piano produce sette output strutturati:
 
-- **1. Le 3 azioni prioritarie sui 9 muda.**
+- **1. Le 3 azioni prioritarie sui 9 muda**, scelte con il Pareto (Sezione 5).
 
 - **2. La leva fisica del flusso impattata dalla prima azione**, in ordine di priorità: bottleneck → WIP → variabilità. Eccezione: se manca la dashboard di flow, la prima azione è introdurla. La leva fisica viene subito dopo.
 
@@ -991,6 +991,14 @@ A fine retrospettiva, prima di chiudere, il practitioner conduce il **Lean Test*
 
 *Nota importante: la Matrice FLOW di questa sezione è la matrice impatto/complessità per prioritizzare gli interventi sul flusso. È diversa dalla Matrice di Efficienza del Pillar 3 (DLF v2.5 Sez 7.5), che è la matrice strategica flow × resource. Non confonderle: la prima serve a scegliere gli interventi (tattica), la seconda a posizionare il processo (strategica).*
 
+**PRIMA — Scegli i candidati con il Pareto (regola 80-20).** Poche cause generano di solito la maggior parte dell'effetto:
+
+- elenca le cause e misura l'effetto di ciascuna (ore perse, richieste, errori, costo);
+- ordinale dalla più grande alla più piccola e somma le quote;
+- prendi le poche che arrivano a circa l'80% dell'effetto: sono i candidati per la matrice.
+
+L'80-20 è un orientamento, non una soglia fissa. I rischi gravi su persone, dati, sicurezza e leggi restano candidati anche se sono rari. Se le cause pesano tutte allo stesso modo, cerca una causa comune a monte.
+
 **COSA FARE:** Posiziona ogni intervento candidato su una matrice 2x2 (impatto sul valore × complessità di intervento). Poi applica la regola di priorità bottleneck-aware.
 
 ## 5.1 La matrice 2×2
@@ -1027,7 +1035,7 @@ Questa sezione contiene le guide rapide per applicare il DLF v2.5 ai 4 operation
 | **Quadrante target tipico** | Oceano (servizi critici), parte bassa Oceano (servizi standard ad alto volume) |
 | **Bottleneck tipico** | L2 saturo, un solo SME (Subject Matter Expert, esperto della materia) a L3, fuso orario del vendor; per i dati: validatore unico, pipeline che si ferma per problemi di qualità dei dati |
 | **Primo passo** | Mappa il flusso end-to-end del servizio o della pipeline dati. Identifica i rimbalzi tra livelli (segnale di catena cliente-fornitore rotta). Per i dati: definisci data contracts (accordi su formato e qualità dei dati) a monte |
-| **Metrica chiave** | MTTR (tempo medio di ripristino) / cycle time del ticket; per i dati: freshness (aggiornamento), accuracy (accuratezza), completeness (completezza), misurate al consumo |
+| **Metrica chiave** | MTTR (qui: Mean Time To Restore, il tempo medio di ripristino) / cycle time del ticket; per i dati: freshness (aggiornamento), accuracy (accuratezza), completeness (completezza), misurate al consumo |
 
 ## 6.2 Cybersecurity
 
@@ -1059,14 +1067,18 @@ Questa sezione contiene le guide rapide per applicare il DLF v2.5 ai 4 operation
 
 | **Elemento** | **Dettaglio** |
 | --- | --- |
-| **Unità di flusso** | Processo con lavoro ripetitivo da automatizzare |
-| **Bisogno diretto** | Risparmio di tempo, qualità decisionale, riduzione carico cognitivo |
+| **Unità di flusso** | Processo da accelerare o nuova capacità da creare |
+| **Bisogno diretto** | Risparmio di tempo, qualità decisionale, riduzione carico cognitivo, capacità che oggi manca |
+| **Leve di valore** | Efficienza, profittabilità, produttività. In più, ottimizzazione etica dei costi: le persone si riqualificano (reskill), non si eliminano |
+| **Dove cercare** | Lavoro a basso valore cognitivo; cose che oggi non possiamo fare; potenziale fermo per scalabilità o efficienza; processi non profittevoli per sprechi interni |
 | **Bisogni indiretti tipici** | Validazione manuale degli output AI, training continuo agli utenti, gestione delle eccezioni |
 | **Catena interna** | Data → Preprocessing → Modello → Output → Validazione umana → Uso operativo |
 | **Quadrante target tipico** | Dipende dall'use case; tipicamente Oceano per AI critica, Isole per AI ad alto volume e basso valore unitario |
-| **Bottleneck tipico** | Step cognitivo ripetibile non automatizzato. Se l'AI non agisce sul bottleneck, non muove il throughput |
-| **Primo passo** | Mappa i processi ad alto contenuto ripetitivo. Identifica se il bottleneck è cognitivo. Semplifica il processo PRIMA di introdurre l'AI. Esegui l'AI Readiness Assessment (bozza) sul processo. Avvia un pilota su 1-2 use case |
-| **Metrica chiave** | Impatto reale dell'AI su metriche concrete vs aspettative |
+| **Bottleneck tipico** | Step cognitivo ripetibile non automatizzato. Se l'AI non agisce sul bottleneck, non muove il throughput. Per un'opportunità nuova: il limite che oggi la rende impossibile |
+| **Persona nel giro** | Cinque ruoli: indirizza, decide, valida, interviene, migliora. Per "interviene" dichiara l'andon: segnale, stop, chi risponde, tempo di risposta, apprendimento |
+| **Primo passo** | Scegli lo scopo: accelerare un processo o aprire un'opportunità. Mappa i candidati nei quattro punti di "Dove cercare" e scegli con il Pareto. Identifica il bottleneck o il limite. Semplifica il processo PRIMA di introdurre l'AI. Esegui l'AI Readiness Assessment (bozza) sul processo. Avvia un pilota su 1-2 use case |
+| **Metrica chiave** | Impatto reale dell'AI su metriche concrete vs aspettative; contributo al DLI (DLI dopo meno DLI prima) |
+| **Se non puoi aspettare** | Adozione in debito: solo con minaccia di mercato provata, perimetro limitato, budget, firma della direzione e piano di rientro (AI Readiness Assessment, Step 9 e 10) |
 
 ## 6.5 Digital Transformation Programs
 

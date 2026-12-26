@@ -71,6 +71,9 @@ cambiano. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayf
   metrica muovi?"
 
 **2. Interventi concreti (1-3 max)**
+- Prima scegli con il Pareto: "Quali poche cause generano circa l'80% dell'effetto?" (metodo: Assessment DLI, Step 5)
+- Se il processo è in adozione AI in debito, almeno un intervento riduce il debito.
+
 Per ciascun intervento:
 - Cosa fai (descrizione operativa)
 - Chi è l'owner
