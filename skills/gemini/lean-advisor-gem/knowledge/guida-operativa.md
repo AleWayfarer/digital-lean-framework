@@ -112,7 +112,7 @@ Esegui i 4 step in sequenza. Non saltare nessuno step.
 
 ### Step A2 — OTTIMIZZA il processo (senza tecnologia)
 
-**Obiettivo:** elimina gli sprechi, semplifica i passaggi e riduci gli handoff (i passaggi di consegne). Fallo a prescindere dalla tecnologia.
+**Obiettivo:** elimina gli sprechi, semplifica i passaggi e riduci gli handoff (i passaggi di mano). Fallo a prescindere dalla tecnologia.
 
 - Quali step sono ridondanti o non aggiungono valore?
 
@@ -522,9 +522,22 @@ Classifica la variabilità in tre livelli qualitativi:
 
 - **Molto variabile:** scostamenti grandi, picchi imprevedibili, interruzioni frequenti. → Frontiera matrice BASSA (solo parte bassa del quadrante target accessibile)
 
+### Decisione: gruppo, metodo o causa a monte
+
+Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2, poni due domande:
+
+| **Domanda** | **Se la risposta è sì** | **Se la risposta è no** |
+| --- | --- | --- |
+| A parità di tipo di lavoro, le persone seguono lo stesso metodo e hanno tempi simili? | Usa il Cycle Time del gruppo e lavora sul gruppo. | Accendi il **warning Metodo**. Confronta i modi di lavorare, valuta Unused Talent (#8), poi definisci uno standard con il team. |
+| Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro? | Accendi il **warning Causa radice**. Classifica le richieste per origine e cerca la causa a monte. | Lavora sul processo. |
+
+I warning non entrano nella formula del DLI: orientano lo Step 5. Se mancano i dati per rispondere, scrivi "non valutato".
+
+**Attenzione:** confronta i metodi, non valutare le persone. Raccogli i dati in forma aggregata o anonima. Se serve una misura per persona, verificala prima con le funzioni HR e legale.
+
 Alla fine, calcola le metriche aggregate: throughput time totale, processing time totale, numero di handoff, numero di tool coinvolti, numero di livelli di approvazione, dipendenze esterne, WIP totale.
 
-**OUTPUT STEP 2:** Value Stream Map completa per step + metriche aggregate + WIP totale + bottleneck identificato + variabilità qualitativa complessiva + frontiera raggiungibile. Aggiorna la frontiera dichiarata nello Step 0B in base alla variabilità rilevata.
+**OUTPUT STEP 2:** Value Stream Map completa per step + metriche aggregate + WIP totale + bottleneck identificato + variabilità qualitativa complessiva + warning Metodo e Causa radice + frontiera raggiungibile. Aggiorna la frontiera dichiarata nello Step 0B in base alla variabilità rilevata.
 
 ## 2.4 Step 3 — Muda Assessment
 
@@ -546,7 +559,7 @@ Il piano di intervento applica la regola di priorità bottleneck → WIP → var
 
 **Struttura del piano di intervento**
 
-Il piano produce sei output strutturati:
+Il piano produce sette output strutturati:
 
 - **1. Le 3 azioni prioritarie sui 9 muda.**
 
@@ -558,7 +571,9 @@ Il piano produce sei output strutturati:
 
 - **5. Le azioni Jidoka-aware.** Ogni sprint deve avere una dashboard di flow e almeno una soglia di anomaly detection attiva. Se manca un dispositivo, introdurlo è la prima azione dello sprint.
 
-- **6. La dichiarazione della frontiera raggiungibile** come tetto realistico del DLI nel quadrante target (qualitativa, basata sulla variabilità rilevata).
+- **6. Le azioni sui warning dello Step 2.** Se il warning Metodo o il warning Causa radice è acceso, almeno uno dei tre interventi agisce sulla sua causa.
+
+- **7. La dichiarazione della frontiera raggiungibile** come tetto realistico del DLI nel quadrante target (qualitativa, basata sulla variabilità rilevata).
 
 ### Tabella delle azioni matrice-aware
 
@@ -585,6 +600,7 @@ Compila il Report DLI con questi elementi, incluso il posizionamento strategico:
 | **Top 3 muda con bisogno indiretto** | Da Step 3 (Muda Assessment). |
 | **Visibilità del flusso (Pillar 5)** | Da Step 0E: livello dei 4 dispositivi Jidoka e gap dominante. Non entra nella formula del DLI. |
 | **Fonte di inefficienza dominante** | Da Step 3: la fonte che genera la maggior parte dei muda osservati (lungo throughput time / WIP alto / molti riavvii). |
+| **Warning** | Da Step 2: Metodo e Causa radice (acceso / spento / non valutato), con l'evidenza. Non entrano nella formula del DLI. |
 | **Piano di intervento** | 3 azioni prioritarie + leva fisica + transizione sulla matrice + fonte aggredita + componente Jidoka + frontiera dichiarata. |
 
 **OUTPUT STEP 5:** Report DLI completo con baseline numerica, posizionamento matrice, frontiera raggiungibile, visibilità del flusso, fonte dominante, piano di intervento pronto per lo Sprint Kaizen.

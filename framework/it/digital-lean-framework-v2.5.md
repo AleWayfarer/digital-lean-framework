@@ -544,6 +544,8 @@ Vale nel manufacturing pull, nelle metodologie Kanban e nelle pratiche di svilup
 
 Il risultato è il throughput time medio atteso, in ore lavorate. Vale se il WIP e il ritmo di completamento sono stabili nel periodo misurato. Una singola unità può impiegare molto di più: la differenza dipende da variabilità e bottleneck (vedi 7.2 e 7.3).
 
+**Il limite della media.** Il Cycle Time descrive il gruppo, non il modo di lavorare dei singoli. Esempio: due gruppi di quattro persone chiudono 16 ticket simili in 8 ore. Il Cycle Time è 0,5 ore per entrambi. Nel primo gruppo ognuno chiude 4 ticket. Nel secondo le persone ne chiudono 7, 5, 3 e 1. Il secondo gruppo sembra efficiente, ma qualcuno compensa gli altri: può esserci talento sprecato (Unused Talent, #8). Prima di usare il dato del gruppo, controlla che il metodo di lavoro sia omogeneo (warning Metodo, Assessment DLI, Step 2).
+
 ## 7.2 La Legge dei Colli di Bottiglia: Il throughput è governato dal sub-processo più lento
 
 Il tasso di completamento di un processo end-to-end coincide con il tasso di completamento del suo sotto-processo più lento. Non si può andare più veloci del bottleneck.
@@ -573,6 +575,8 @@ Più i tempi di arrivo o di lavorazione variano, più cresce il tempo di attesa 
 In termini semplici: se gli arrivi e i tempi sono perfettamente regolari, puoi spingere l'utilizzo molto in alto senza creare code. Se sono irregolari, anche utilizzi medi (70-80%) generano code che crescono fuori controllo.
 
 **Esempio.** Una persona del customer support riceve esattamente 1 chiamata ogni 10 minuti. Ogni chiamata dura esattamente 8 minuti. L'utilizzo è dell'80% e non si forma mai coda. Ora le chiamate arrivano "in media" 1 ogni 10 minuti, ma a volte 5 nello stesso quarto d'ora. A volte durano 2 minuti e a volte 25. Cinque chiamate da 8 minuti in un quarto d'ora sono 40 minuti di lavoro: si forma una coda. In media la capacità basta. È la variabilità a creare la coda.
+
+**Da dove nasce la variabilità.** Nell'esempio il customer support può lavorare bene e avere comunque la coda. Se le chiamate nascono da problemi che l'organizzazione ha generato, diversi tra loro, la causa è a monte. Migliorare il customer support cura solo il sintomo. In questo caso accendi il warning Causa radice (Assessment DLI, Step 2) e cerca la causa dove il problema nasce.
 
 **Il paradosso dell'efficienza.** Spingere ogni risorsa al 100% di utilizzo (resource efficiency massima) sembra eliminare lo spreco. Invece amplifica la variabilità e fa esplodere il throughput time.
 
@@ -868,7 +872,7 @@ Prima di aggiungere qualsiasi tecnologia, processo o strumento, elimina il muda.
 | **4. DEFECTS** | Rework (rilavorazione) causato da processi mal disegnati. Errori ripetitivi. Incidenti di sicurezza da configurazioni errate. | "L'abbiamo già corretto la settimana scorsa." Stessi errori. Incident ricorrenti. | Richieste di status sulla correzione, comunicazioni di scuse, follow-up. |
 | **5. MOTION** | Context switching (passaggio continuo da un'attività all'altra). Meeting inutili. Complessità organizzativa. Tempo speso a cercare informazioni invece che a usarle. | Più di 5 tool aperti. Più del 30% del tempo in meeting. "Non so dove trovare..." | Tipicamente no: è muda interno al team, non si manifesta come bisogno indiretto del cliente esterno. |
 | **6. INVENTORY** | Licenze software inutilizzate. Tech debt (debito tecnico) accumulato. Backlog infiniti. Progetti zombie. | Licenze pagate e non attivate. Backlog > 6 mesi. Progetti senza progressi da mesi. | Indirettamente: un backlog gonfio genera richieste di "a che punto è X?". |
-| **7. TRANSPORT** | Passaggi di consegna non necessari. Duplicazione di informazioni tra sistemi. Dati copiati manualmente. | Copia-incolla tra sistemi. Handoff > 3 per processo. Info in 4 posti diversi. | Handoff multipli generano richieste di status update da chi ha consegnato. |
+| **7. TRANSPORT** | Passaggi di mano non necessari. Duplicazione di informazioni tra sistemi. Dati copiati manualmente. | Copia-incolla tra sistemi. Handoff > 3 per processo. Info in 4 posti diversi. | Handoff multipli generano richieste di status update da chi ha consegnato. |
 | **8. UNUSED TALENT** | Persone senior su lavoro operativo ripetitivo. Competenze bloccate nei silos. Idee che muoiono perché "non è nel mio perimetro". | Senior su task da junior. "Non è di mia competenza." Nessuno chiede "perché lo facciamo?" | Tipicamente no: è muda interno organizzativo. |
 | **9. PERFECTION TRAP** | Cercare il prodotto perfetto invece dell'MVP. Feature che mancano sempre. Iterazioni infinite senza utenti reali. Sunk cost fallacy (continuare solo perché si è già speso). | "Manca solo questa feature." Progetti > 6 mesi senza utente reale. Specifiche in continuo cambiamento. | Rilasci lenti generano richieste continue di "quando arriva X?" e review di stato infinite. |
 
@@ -1076,6 +1080,8 @@ Oltre al DLI composito e alle metriche dimensionali, il Report contiene un layer
 - Le azioni fonte-aware (sulla fonte di inefficienza). Identifica la fonte dominante (lungo throughput time / WIP alto / molti riavvii). Dai priorità agli interventi che agiscono sulla fonte, non solo sui sintomi.
 
 - Le azioni Jidoka-aware (sulla visibilità del flusso): ogni sprint deve avere una dashboard di flow e almeno una soglia di anomaly detection attiva. Se non è così, la prima azione dello sprint è introdurre il dispositivo Jidoka mancante.
+
+- Le azioni sui warning dello Step 2 (Metodo, Causa radice): se un warning è acceso, almeno uno dei tre interventi agisce sulla sua causa.
 
 - La dichiarazione della frontiera raggiungibile come tetto realistico del DLI nel quadrante target.
 

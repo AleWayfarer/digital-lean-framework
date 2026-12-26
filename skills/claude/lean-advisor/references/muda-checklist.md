@@ -239,7 +239,7 @@ valutazione di valore).
 
 ## Muda 7 — TRANSPORT (Trasporto inutile)
 
-**Definizione**: passaggi di consegna non necessari. Duplicazione di informazioni
+**Definizione**: passaggi di mano non necessari. Duplicazione di informazioni
 tra sistemi. Dati copiati manualmente.
 
 **Domande diagnostiche:**

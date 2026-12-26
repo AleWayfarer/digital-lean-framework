@@ -426,6 +426,26 @@ Classifica la variabilità in tre livelli qualitativi:
 - **Molto variabile**: scostamenti grandi, picchi imprevedibili, interruzioni esterne frequenti. Le code probabilmente
   crescono fuori controllo.
 
+### Decisione: gruppo, metodo o causa a monte
+
+Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2, poni due domande.
+
+**Domanda 1 — "A parità di tipo di lavoro, le persone seguono lo stesso metodo e hanno tempi simili?"**
+- **Sì**: usa il Cycle Time del gruppo e lavora sul gruppo.
+- **No**: accendi il **warning Metodo**. Il dato del gruppo non basta: qualcuno può compensare gli altri. Confronta i
+  modi di lavorare. Valuta con attenzione Unused Talent (#8) nello Step 3. Poi definisci uno standard con il team.
+
+**Domanda 2 — "Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro?"**
+- **No**: lavora sul processo.
+- **Sì**: accendi il **warning Causa radice**. Il processo può funzionare bene e curare solo il sintomo. Classifica le
+  richieste per origine. Poi cerca la causa a monte, dove il problema nasce.
+
+I due warning possono essere accesi insieme. Non entrano nella formula del DLI: orientano lo Step 5. Se mancano i dati
+per rispondere, scrivi "non valutato".
+
+> **Attenzione**: confronta i metodi, non valutare le persone. Raccogli i dati in forma aggregata o anonima. Se serve
+> una misura per persona, verificala prima con le funzioni HR e legale.
+
 Alla fine, calcola le metriche aggregate:
 - **Throughput time totale** = somma di tutti i tempi (lavorazione + attesa)
 - **Processing time totale** = somma solo dei tempi di lavorazione
@@ -460,6 +480,10 @@ METRICHE DI FISICA DEL FLUSSO (orientano lo Step 5, non entrano nel DLI):
 • Bottleneck identificato: [step] — segnali: [coda davanti / tempi morti dopo]
 • Variabilità complessiva: [stabile / variabile / molto variabile]
   (valutazione qualitativa)
+
+WARNING (orientano lo Step 5, non entrano nel DLI):
+• Metodo: [acceso / spento / non valutato] — evidenza: [differenze tra i modi di lavorare]
+• Causa radice: [acceso / spento / non valutato] — evidenza: [origine delle richieste]
 ```
 
 ---
@@ -678,6 +702,17 @@ fonte, non solo i sintomi.**
 | WIP alto | Metti un cap esplicito al WIP di ogni step. Usa un sistema pull al posto di push. Blocca i nuovi item finché il WIP corrente non scende. |
 | Molti riavvii/handoff | Riduci gli handoff (unisci gli step ridondanti). Definisci tra gli step una Definition of Done vincolante (cosa il cliente interno *deve* ricevere). Standardizza il passaggio (template, runbook). |
 
+### Azioni sui warning dello Step 2
+
+Se un warning è acceso, almeno uno dei tre interventi deve agire sulla sua causa. L'ordine degli interventi non cambia.
+
+| Warning acceso | Azione |
+|---|---|
+| **Metodo** | Confronta i modi di lavorare con il team. Scegli il metodo migliore, scrivilo come standard e trasferiscilo a tutti. |
+| **Causa radice** | Classifica le richieste per origine. Coinvolgi chi possiede il processo a monte. Togli prima la causa più frequente. |
+
+### Criterio di scelta finale
+
 Dai priorità assoluta a un intervento che soddisfa insieme queste tre condizioni:
 - attacca la fonte dominante;
 - muove una leva fisica (bottleneck/WIP/variabilità);
@@ -705,6 +740,7 @@ INTERVENTO 3: [...stessi campi...]
 
 REGOLA APPLICATA: il primo intervento [introduce la dashboard di flow, se manca / muove bottleneck, WIP o variabilità].
 FONTE DOMINANTE AGGREDITA: [quale fonte, da quali interventi].
+WARNING AGGREDITI: [Metodo / Causa radice / nessuno acceso — da quali interventi].
 COERENZA JIDOKA: dashboard di flow attiva? Soglie attive? Quality gate built-in attivi? [sì/parziale/no]
 COERENZA MATRICE: tutti gli interventi sono coerenti con la transizione [X]→[Y].
 

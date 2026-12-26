@@ -159,6 +159,12 @@ Percorso:
    bottleneck identificato osservazionalmente, variabilità qualitativa.
    Affina la frontiera raggiungibile alla luce della variabilità
    rilevata. Verifica la matrice catena interna compilata in 0D.
+   Prima di chiudere, poni due domande. (1) A parità di tipo di lavoro, le
+   persone seguono lo stesso metodo e hanno tempi simili? Se no, accendi il
+   **warning Metodo**: la media del gruppo non basta. (2) Le richieste nascono
+   da problemi generati da noi, diversi tra loro? Se sì, accendi il **warning
+   Causa radice**: la causa è a monte. Confronta i metodi, non valutare le
+   persone: usa dati aggregati o anonimi.
 4. **Step 3 — Muda Assessment** (fonte-aware): valuta ciascuno
    dei 9 muda (0-3) con evidenze + annota bisogno indiretto associato →
    innesca Modalità 2. Dopo lo scoring, mappa i muda dominanti
@@ -180,6 +186,8 @@ Percorso:
    quality gate sono solo a valle, uno degli interventi sposta un gate a
    built-in) + **azioni fonte-aware** (intervento prioritario sulla
    fonte di inefficienza dominante, non solo sui sintomi singoli) +
+   **azioni sui warning** (se Metodo o Causa radice è acceso, almeno un
+   intervento agisce sulla sua causa) +
    **dichiarazione frontiera raggiungibile come tetto realistico del DLI nel
    quadrante target** → innesca Modalità 3
 7. **Step 6 — Ri-assessment**: dopo ogni sprint,
@@ -498,6 +506,8 @@ METRICHE DI FISICA DEL FLUSSO (non entrano nel DLI, orientano lo Step 5)
 • WIP totale: [valore]
 • Bottleneck identificato: [step] — segnali: [coda davanti / tempi morti dopo]
 • Variabilità complessiva: [stabile/variabile/molto variabile] ⚠️ valutazione qualitativa
+• Warning Metodo: [acceso/spento/non valutato] — [evidenza]
+• Warning Causa radice: [acceso/spento/non valutato] — [evidenza]
 
 TOP 3 INTERVENTI (Step 5 — bottleneck-aware + matrice-aware + Jidoka-aware/fonte-aware)
 1. [Intervento] — Owner: [chi] — Metrica: [cosa] — Sprint: [N]

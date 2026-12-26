@@ -175,6 +175,12 @@ Path:
    tools, decisions + WIP per step, bottleneck identified by observation,
    qualitative variation. Refine the reachable frontier in light of the
    variation observed. Check the internal chain matrix filled in at 0D.
+   Before closing, ask two questions. (1) For the same type of work, do people
+   follow the same method, with similar times? If not, raise the **Method
+   warning**: the group average is not enough. (2) Do the requests come from
+   problems that we generated, different from each other? If so, raise the
+   **Root cause warning**: the cause is upstream. Compare methods, do not
+   evaluate people: use aggregated or anonymous data.
 4. **Step 3 — Muda Assessment (source-aware)**: score each of the 9 muda (0-3)
    with evidence + note the associated indirect need → triggers Mode 2. After
    scoring, map the dominant muda (score ≥ 2) to the three sources of
@@ -193,7 +199,8 @@ Path:
    declares at least one active anomaly threshold; if quality gates are only
    downstream, one intervention moves a gate to built-in) + **source-aware
    actions** (priority intervention on the dominant source of inefficiency, not
-   only on single symptoms) + **the reachable frontier declared as the
+   only on single symptoms) + **actions on the warnings** (if Method or Root
+   cause is raised, at least one intervention acts on its cause) + **the reachable frontier declared as the
    realistic ceiling of the DLI in the target quadrant** → triggers Mode 3
 7. **Step 6 — Re-assessment**: after each sprint, recalculate and compare with
    the baseline, **including the delta on the physical flow levers, movement on
@@ -510,6 +517,8 @@ FLOW PHYSICS METRICS (not part of the DLI; they steer Step 5)
 • Total WIP: [value]
 • Bottleneck identified: [step] — signals: [queue in front / idle time after]
 • Overall variation: [stable/variable/highly variable] ⚠️ qualitative assessment
+• Method warning: [raised/not raised/not assessed] — [evidence]
+• Root cause warning: [raised/not raised/not assessed] — [evidence]
 
 TOP 3 INTERVENTIONS (Step 5 — bottleneck-aware, matrix-aware, Jidoka-aware, source-aware)
 1. [Intervention] — Owner: [who] — Metric: [what] — Sprint: [N]
