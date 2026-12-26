@@ -439,8 +439,10 @@ Percorso:
    Valuta separati il lock-in esterno (fornitore, modello) e quello interno (pochi esperti). Fai la prova di
    sostenibilità del costo. Stima il contributo dell'AI al DLI, per dimensione.
 5. **Proponi il verdetto (Step 9)** per ogni parte del processo in cui cambia. Leggi in ordine: `sconsigliata`,
-   `rimuovi i blocchi`, `procedi`. Vale il primo che corrisponde. `procedi in debito` può sostituire solo
-   `rimuovi i blocchi`: verifica che valgano tutte le condizioni dello Step 9 e che la direzione abbia firmato.
+   `rimuovi i blocchi`, `procedi`. Vale il primo che corrisponde. `procedi in debito` può sostituire
+   `rimuovi i blocchi`: verifica che valgano tutte le condizioni dello Step 9 e che la direzione abbia firmato. Per
+   superare `sconsigliata` o l'autonomia ammessa serve la deroga massima: un organo decisionale accetta il rischio per
+   iscritto e attiva il monitoraggio stringente. Leggi, contratti e diritti delle persone non si derogano.
 6. **Proponi la roadmap (Step 10)**: piano di sblocco, gradini di adozione, oppure motivo, alternativa e condizione per
    riaprire. Con `debito da ridurre` aggiungi il piano anti lock-in. Con `procedi in debito` aggiungi il piano di
    rientro. Scegli blocchi e famiglie di casi con il Pareto (80-20).
@@ -620,7 +622,8 @@ ROADMAP PROPOSTA (Step 10)
 • Procedi: gradino — iniziativa — metrica — condizione per salire
 • Sconsigliata: motivo — alternativa — cosa farebbe riaprire la valutazione
 • Piano anti lock-in, se serve: fattore — azione — chi — prova — scadenza — soglia di uscita
-• Piano di rientro, se si procede in debito: voce — interesse al mese — azione — chi — prova di chiusura — scadenza
+• Deroga, se si procede in debito: [ordinaria / massima] — chi ha firmato — data di fine — soglia di stop
+• Piano di rientro: voce — interesse al mese — azione — chi — prova di chiusura — scadenza
 
 DECISIONE: [chi, che cosa, perché, data] oppure [in attesa di: chi]
 ```

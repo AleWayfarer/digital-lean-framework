@@ -44,7 +44,7 @@ Draft for the author's review. It becomes a release only when the author approve
 - **AI Readiness, less flattening:** Step 1 divides the cases into families and always shows the five factors and the limiting one.
 - **AI Readiness, lock-in:** internal lock-in on few experts is assessed apart from external lock-in. Rulesets and memory stay outside the model and the tool.
 - **AI Readiness, sustainability test:** if people do repetitive tasks by hand to save tokens, the cost is not sustainable. It is a blocker and a case of Unused Talent.
-- **AI Readiness, adoption in debt (new verdict):** a proven market threat can justify a start before the organization is ready. It needs five conditions, a list of rules that never change, and a payback plan.
+- **AI Readiness, adoption in debt (new verdict):** a proven market threat can justify a start before the organization is ready. It needs five conditions and a payback plan. Top management can sign the ordinary waiver. For the riskier rules, a decision body accepts the risk in writing (maximum waiver) and starts strict monitoring of performance and payback. Laws, contracts and the rights of people are never waived.
 - **AI Readiness, no AI index:** the number is the contribution of AI to the DLI (DLI after minus DLI before). The DLI formula does not change.
 - **Pareto (80-20):** it chooses the candidate causes before the priority rule (bottleneck, WIP, variability). DLI Assessment Step 5, Operating Guide Sez 5, Sprint Kaizen, AI Readiness Step 10.
 - **MTTR:** the texts say each time if it is the time to respond or to restore.

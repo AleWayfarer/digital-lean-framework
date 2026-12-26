@@ -53,6 +53,7 @@ The reference files of this skill are the canonical Italian texts of DLF v2.5. U
 | Contributo dell'AI al DLI | Contribution of AI to the DLI |
 | Warning Metodo · warning Causa radice | Method warning · root cause warning |
 | Adozione in debito · piano di rientro | Adoption in debt · payback plan |
+| Deroga ordinaria · massima · organo decisionale | Ordinary · maximum waiver · decision body |
 | Verdetto: procedi · rimuovi i blocchi · procedi in debito · sconsigliata | Verdict: proceed · remove the blockers · proceed in debt · not advised |
 | Debito: non rilevante · positivo · da ridurre · non accettabile | Debt: not relevant · positive · to reduce · not acceptable |
 | Bilancio lean: migliora · neutro · peggiora | Lean balance: improves · neutral · gets worse |

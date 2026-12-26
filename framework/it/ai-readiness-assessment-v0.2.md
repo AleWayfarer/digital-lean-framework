@@ -64,8 +64,8 @@ stima. Le scale servono a ragionare, non a sommare: lo Step 9 le legge come vinc
 **Decide la persona.** Per l'idoneità del processo (Step 1) e il lock-in (Step 6) la regola propone un livello a partire
 dal fattore peggiore. Chi conduce l'assessment può cambiarlo, in più o in meno, scrivendo il motivo. Il report riporta
 il livello della regola, quello scelto, chi ha deciso e perché. Una skill o un agente può proporre la modifica, non
-deciderla. Le regole dello Step 9 si applicano al livello scelto. Non si possono
-derogare, tranne quelle indicate nell'adozione in debito (Step 9).
+deciderla. Le regole dello Step 9 si applicano al livello scelto. Si possono
+derogare solo con l'adozione in debito (Step 9).
 
 **Un livello non viaggia mai da solo.** Una scala 0-3 può nascondere i dettagli. Accanto a ogni livello si scrivono
 sempre il fattore che lo limita, la prova e i valori di tutti i fattori.
@@ -556,12 +556,13 @@ autonomia. Ogni parte riceve uno di questi verdetti; se uno step dà esiti diver
 |---|---|---|
 | `procedi` | Nessun vincolo aperto, ritorno che regge il costo, bilancio lean che non peggiora | Roadmap di adozione (Step 10) |
 | `rimuovi i blocchi` | L'AI avrebbe senso, ma uno o più vincoli oggi la fermano e si possono togliere | Piano di sblocco, poi roadmap (Step 10) |
-| `procedi in debito` | Il verdetto sarebbe `rimuovi i blocchi`, ma aspettare mette a rischio la presenza sul mercato e valgono tutte le condizioni qui sotto | Piano di rientro insieme alla roadmap (Step 10) |
+| `procedi in debito` | Il verdetto sarebbe `rimuovi i blocchi` (o `sconsigliata`, solo con deroga massima), ma aspettare mette a rischio la presenza sul mercato e valgono tutte le condizioni qui sotto | Piano di rientro insieme alla roadmap (Step 10) |
 | `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
 
 I verdetti si leggono in quest'ordine: prima `sconsigliata`, poi `rimuovi i blocchi`, poi `procedi`. Vale il primo che
-corrisponde. `procedi in debito` può sostituire solo `rimuovi i blocchi`, mai `sconsigliata`. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto e confermato da chi
-possiede il processo, con un responsabile e una scadenza; se manca, è un blocco.
+corrisponde. `procedi in debito` può sostituire `rimuovi i blocchi`. Può sostituire `sconsigliata` solo con la deroga
+massima. `debito da ridurre` non è un vincolo aperto se il piano anti lock-in è scritto e confermato da chi possiede il
+processo, con un responsabile e una scadenza; se manca, è un blocco.
 
 ### Adozione in debito: quando non si può aspettare
 
@@ -579,13 +580,23 @@ pronti. Si accettano debito e inefficienza iniziali, perché costano meno dell'u
 5. **Decisione della direzione.** Chi risponde del business firma la decisione, la data di revisione e la soglia di
    uscita.
 
-| Si può derogare, per un tempo definito | Non si deroga mai |
-|---|---|
-| Cancello della Legge Zero (regola 1), tranne il bisogno chiaro | Leggi, contratti e vincolo sui dati (regola 3) |
-| Idoneità (regola 4) | Autonomia ammessa da rischio e maturità, andon compreso (regola 2) |
-| Ritorno, costo e prova di sostenibilità (regola 5) | Partenza da A0 con impatto alto (regola 7) |
-| `debito da ridurre` (regola 6), con il piano scritto | Rischio non accettabile e `debito non accettabile` |
-| Bilancio lean `peggiora` (regola 8) | Qualità dei dati 0 |
+**Chi può derogare, e a cosa.** Le deroghe hanno due livelli. Valgono tutte per un tempo definito.
+
+| Livello | Chi decide | A cosa può derogare |
+|---|---|---|
+| **Deroga ordinaria** | La direzione che risponde del business | Cancello della Legge Zero (regola 1), tranne il bisogno chiaro · idoneità (regola 4) · ritorno, costo e prova di sostenibilità (regola 5) · `debito da ridurre`, con il piano scritto (regola 6) · bilancio lean `peggiora` (regola 8) |
+| **Deroga massima** | Un organo decisionale che accetta il rischio per iscritto (per esempio consiglio di amministrazione o comitato rischi) | Anche: autonomia ammessa e andon (regola 2) · qualità dei dati e vincoli decisi dall'organizzazione (regola 3) · `debito non accettabile` (regola 6) · partenza da A0 con impatto alto (regola 7) · verdetto `sconsigliata` |
+
+Restano fuori da ogni deroga leggi, contratti e diritti delle persone: nessun organo interno può sospenderli.
+
+**La deroga massima attiva un monitoraggio stringente:**
+
+1. **Atto scritto.** Riporta rischio accettato, regole derogate, chi decide, data di fine e soglia di stop.
+2. **Controllo ogni settimana.** Una persona nominata controlla prestazioni, errori e avanzamento del rientro.
+3. **Stop immediato.** Una persona nominata può fermare l'AI in ogni momento. Se si supera la soglia di stop, l'AI si
+   ferma prima della discussione.
+4. **Rapporto all'organo decisionale.** Almeno una volta al mese. L'organo conferma, riduce o ritira la deroga.
+5. **Fine automatica.** Alla data di fine la deroga scade. Per prolungarla serve un nuovo atto.
 
 La Legge Zero non è cancellata: è rimandata, con una data.
 
@@ -669,8 +680,9 @@ Una riga per ogni regola derogata e per ogni bisogno secondario di sostegno:
 1. A ogni Sprint Kaizen, almeno un intervento riduce il debito.
 2. A ogni Review si controllano interessi, scadenze e contributo al DLI.
 3. Il perimetro non si estende finché il debito non cala.
-4. Se una scadenza salta, la direzione decide entro lo sprint successivo: ridurre il perimetro, fermare o rifinanziare.
-5. Il debito è chiuso quando il verdetto, rivalutato senza deroghe, è `procedi`.
+4. Con la deroga massima il controllo è settimanale, non solo alla Review.
+5. Se una scadenza salta, chi ha firmato la deroga decide entro lo sprint successivo: ridurre il perimetro, fermare o rifinanziare.
+6. Il debito è chiuso quando il verdetto, rivalutato senza deroghe, è `procedi`.
 
 ### Adozione sconsigliata
 
@@ -750,7 +762,7 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 | Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
 | Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `procedi in debito` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
-| Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito |
+| Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito, con livello di deroga, chi ha firmato, data di fine e soglia di stop |
 
 ---
 
@@ -789,7 +801,7 @@ peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque
 ## Domande aperte per la v0.2
 
 - Le scale 0-3 sono le giuste? Vanno provate su almeno tre processi di track diversi.
-- Le deroghe dell'adozione in debito sono quelle giuste? Serve una durata massima?
+- Serve una durata massima uguale per tutte le deroghe, o la decide ogni volta chi firma?
 - Il costo umano va misurato con le persone (un breve questionario) o stimato dal practitioner?
 - Il bilancio lean deve bloccare anche quando un solo muda sale di poco, o serve una tolleranza?
 - Le regole dello Step 9 vanno tradotte in una tabella di decisione completa?

@@ -427,8 +427,10 @@ Path:
    Assess external lock-in (vendor, model) and internal lock-in (few experts) separately. Do the cost sustainability
    test. Estimate the contribution of AI to the DLI, for each dimension.
 5. **Propose the verdict (Step 9)** for each part of the process where it changes. Read in order: `not advised`,
-   `remove the blockers`, `proceed`. The first match applies. `proceed in debt` can only
-   replace `remove the blockers`: check that all the conditions of Step 9 are true and that top management has signed.
+   `remove the blockers`, `proceed`. The first match applies. `proceed in debt` can
+   replace `remove the blockers`: check that all the conditions of Step 9 are true and that top management has signed. To
+   override `not advised` or the allowed autonomy, you need the maximum waiver: a decision body accepts the risk in
+   writing and starts strict monitoring. Laws, contracts and the rights of people are never waived.
 6. **Propose the roadmap (Step 10)**: unblocking plan, adoption steps, or reason, alternative and condition to reopen.
    With `debt to reduce`, add the anti lock-in plan. With `proceed in debt`, add the payback plan. Choose blockers and
    case families with Pareto (80-20).
@@ -609,7 +611,8 @@ PROPOSED ROADMAP (Step 10)
 • Proceed: step — initiative — metric — condition to move up
 • Not advised: reason — alternative — what would reopen the assessment
 • Anti lock-in plan, if needed: factor — action — who — proof — due date — exit threshold
-• Payback plan, if you proceed in debt: item — monthly interest — action — who — proof of closure — due date
+• Waiver, if you proceed in debt: [ordinary / maximum] — who signed — end date — stop threshold
+• Payback plan: item — monthly interest — action — who — proof of closure — due date
 
 DECISION: [who, what, why, date] or [waiting for: who]
 ```
