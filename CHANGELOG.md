@@ -2,12 +2,85 @@
 
 Versioning: the master framework drives the baseline version. Each operational asset carries its own version and declares the master version it is compatible with.
 
-## Unreleased
+## DLF v2.5 — draft, not released yet
 
-- **AI Readiness Assessment v0.1, draft (2026-12-21):** new operational asset of the AI Adoption track, Italian only (`framework/it/ai-readiness-assessment-v0.1.md`). For one process it assesses Law Zero, process fit, data, risk and autonomy, organizational AI maturity, total cost (economic and human), lock-in and sourcing (external or local model, buy or make), return of value (not only economic), change impact, and derives a verdict (proceed, remove the blockers, not advised), the application model and a stepwise roadmap that a skill or an agent can propose; a blocked adoption always comes with an unblocking plan, a discouraged one with the reason and the alternative. The verdict is given for each part of the process. Lock-in is assessed as a debt (risk scenarios, conditions for a positive debt, remediation plan), and a lean balance checks that adoption does not create new indirect needs or muda, with Unused Talent always read on its own. Profile only, no composite index yet. Compatible with DLF v2.4 and Operating Guide v1.4; no change to the framework text.
-- **Output language rules (2026-12-22):** the four Lean Advisor packages and the AI Readiness Assessment now carry explicit language rules inspired by ASD-STE100 (Simplified Technical English), adapted to Italian and English. They apply to questions, assessments, results, plans and operational instructions. The canonical texts of the other assets do not change.
+Draft for the author's review. It becomes a release only when the author approves it. The last stable version is DLF v2.4 (release v2.4.1).
+
+| Asset | Version | Was | Compatible with |
+|---|---|---|---|
+| Digital Lean Framework (master) | 2.5 (draft) | 2.4 | — |
+| Operating Guide | 1.5 (draft) | 1.4 | DLF v2.5 |
+| DLI Assessment | 2.5 (draft) | 2.4 | DLF v2.5 · Operating Guide v1.5 |
+| Muda Checklist | 2.4 (draft) | 2.3 | DLF v2.5 |
+| Sprint Kaizen | 2.3 (draft) | 2.2 | DLF v2.5 |
+| Law Zero Workflow | 2.2 (draft) | 2.1 | DLF v2.5 |
+| AI Readiness Assessment | 0.2 (draft) | 0.1 | DLF v2.5 · Operating Guide v1.5 |
+| Lean Advisor skill (Claude, Gemini; IT and EN) | — | — | DLF v2.5 |
+
+**Changed**
+
+- **Language of all the assets:** the texts now follow the language rules of the DLF, inspired by ASD-STE100 and adapted to Italian. One idea per sentence, active voice, one term per concept, instructions that start with the verb, acronyms explained at first use. Section numbers, DLI formula, weights and thresholds do not change. Concepts change only where "Clarified content" says so.
+- **Version notes removed from the body of the texts:** the history of each asset is only in this changelog.
+- **AI Readiness linked to the framework:** the master (Sez 2.4) and the Operating Guide (Sez 6.4 and 7) now point to the AI Readiness Assessment. It is a path of the AI Adoption track, not a sixth mode of the Lean Advisor.
+- **Lean Advisor packages:** regenerated with the new texts.
+
+**Fixed**
+
+- **Operating Guide Sez 2.8, IT Service Request example:** the step times add up to 40.2 hours, not 48. Flow Ratio: 2.9% (was 2.5%). DLI: 32.5 (was 32.4).
+- **Operating Guide Sez 2.8, "after 3 sprints" estimate:** the Flow Ratio is now consistent with a WIP of 22 (Little's Law): 5.7% (was 35%). DLI: 47.5 (was 56.3). The state stays "Struggling" and the process has not reached the Ocean quadrant yet.
+- **DLI Assessment, Step 3:** correct numbers for Motion (#5), Transport (#7), Unused Talent (#8) and Perfection Trap (#9) in the map from inefficiency sources to muda.
+- **Muda Checklist:** Motion and Transport are now in the canonical order in the summary map.
+- **Master, cross-references:** the reachable frontier is in Sez 7.5.2 (was 10.6, which does not exist). In the glossary, Andon and Stop the line point to Sez 9.1 and Customer proximity to Sez 10.1.1.
+- **DLI Assessment, Step 0:** the text now says five questions (0A-0E), not four.
+
+**Clarified content** (the DLI formula, weights and thresholds do not change)
+
+- **Master Sez 4.2, service communication:** it is value only if it does not replace the fix of the process. The table and one glossary entry classified it as muda, against the note in the same section and Sez 9.2.
+- **Master Sez 7.1, Little's Law:** Cycle Time is the average interval between two completed units, not the processing time of one unit. The formula does not change. Example, levers, measurement steps and glossaries updated.
+- **Master Sez 7.3, variability example:** one person instead of five, so utilization is 80% (it was 16%) and variability does create a queue.
+- **Two warnings in Step 2 (new):** group averages can hide two problems. The Method warning is raised when people do the same type of work in different ways. The Root cause warning is raised when the requests come from problems generated upstream. If a warning is raised, at least one of the three interventions of Step 5 acts on its cause. The warnings do not enter the DLI formula. They compare methods, not people. Master Sez 7.1, 7.3 and 11.7, Operating Guide Sez 2.3 and 2.6, DLI Assessment Steps 2 and 5, Lean Advisor.
+- **AI Adoption track (Master Sez 1, 9.1, 10.4.3 and 12.4; Operating Guide Sez 6.4):** AI accelerates processes and opens new opportunities; it does not only remove repetitive work. Three value levers: efficiency, profitability, productivity, plus the ethical optimization of costs (reskill, not kill). STREAM looks for opportunities in four places. FLOW has one path for each purpose.
+- **Human in the loop and andon:** the person has five roles (directs, decides, validates, intervenes, improves). The andon is how AI calls the person: it covers only the role "intervenes". Without its five elements, the maximum autonomy is A1.
+- **AI Readiness, less flattening:** Step 1 divides the cases into families and always shows the five factors and the limiting one.
+- **AI Readiness, lock-in:** internal lock-in on few experts is assessed apart from external lock-in. Rulesets and memory stay outside the model and the tool.
+- **AI Readiness, sustainability test:** if people do repetitive tasks by hand to save tokens, the cost is not sustainable. It is a blocker and a case of Unused Talent.
+- **AI Readiness, adoption in debt (new verdict):** a proven event (market, key person leaving, supplier, volumes, rules) can justify a start before the organization is ready. It needs five conditions, a what-if with three scenarios, an expected DLI trajectory and a payback plan. The person who signs is not the person who proposes. Top management can sign the ordinary waiver. For the riskier rules, a decision body accepts the risk in writing (maximum waiver) and starts strict monitoring of performance and payback. Laws, contracts and the rights of people are never waived.
+- **AI Readiness, no AI index:** the number is the contribution of AI to the DLI (DLI after minus DLI before), always read with its components and the main metric. The DLI formula does not change.
+- **A framework to reason, not a decision tree (DLF Sec 3.3, all texts and skills):** three types of rule: constraints (laws, contracts, rights of people), common method (formulas, definitions, evidence) and guidance (thresholds, priorities, levels, verdicts). A person can choose differently from guidance if they write the fact, the reason, the accepted risk and the review signal. Uncertain data becomes an assumption with a range. Every output has a space for nuances. A missing target quadrant no longer stops the assessment. A sprint can start with minimum flow visibility. In AI Readiness, the first matching verdict is a proposal. Autonomy, andon, data and high-impact start stay as protections with a maximum waiver.
+- **Full review of the texts against the "reason, not decision tree" principle:**
+  - A missing target quadrant or unclear boundaries no longer stop the assessment. Both can be provisional assumptions, with a person who confirms them. Boundaries are confirmed before Step 4, the target before Step 5. Master Sez 7.5.4, Operating Guide and DLI Assessment Steps 0A and 0B, Lean Advisor.
+  - Master Sez 11.7 explains how the criteria work together: see, choose, order, compare, reason. One intervention can answer more than one criterion. Muda with an indirect need are preferred when the effect is equal; Step 5 decides the order.
+  - Minimum flow visibility (three numbers by hand) is now also in Master Sez 9.3 and 11.7.
+  - Flow Ratio: the texts state the convention already used in the calculation. All processing time counts, also work that adds no value. Formula and results do not change.
+  - Flow Ratio target: no fixed 50% for every process. The target depends on the baseline and the reachable frontier.
+  - Complexity Score: 0 is the minimum also in the Master. Use the same benchmark in every recalculation.
+  - Sprint Kaizen: planning declares the physical lever and the matrix movement; the retrospective includes the Lean Test. The Operating Guide lists the same eight principles and the same retrospective questions. With fewer than 3 sprints, Test 2 is "too early".
+  - The map from sources to muda is the same in all texts (Perfection Trap and Overproduction added to Master Sez 8.1). It is typical, not automatic.
+  - Operating Guide Sez 2.8: the example shows one assumption with a range and one nuance. Built-in quality is "downstream", not "mixed".
+  - Reports and sprint cards have fields for nuances, assumptions and choices that differ from guidance.
+  - AI Readiness: "blocker" and "constraint" are now two separate terms. The gate, sustainability and lean balance rules are normally blockers, as guidance.
+- **AI Readiness, what-if and reskilling plan:** Step 7 compares scenarios on time, bottleneck, net cost, capacity, satisfaction after closure and break-even, with the Tier 1 example. It is a tool to reason, not a decision tree: uncertain numbers become assumptions with a range and a check in the pilot, and nuances have their own space. Step 8 makes "reskill, not kill" part of the roadmap: new role, path, budget and dates for internal people. For outsourced work, it asks for a supplier exit plan. It does not block the pilot.
+- **AI Readiness, risk map:** a probability and impact grid for case families and events.
+- **Pareto (80-20):** it chooses the candidate causes before the priority rule (bottleneck, WIP, variability). DLI Assessment Step 5, Operating Guide Sez 5, Sprint Kaizen, AI Readiness Step 10.
+- **MTTR:** the texts say each time if it is the time to respond or to restore.
+- **First action of a sprint:** if there is no flow dashboard, introducing it comes first; the physical lever (bottleneck, WIP, variability) comes right after. This was already in Master Sez 11.7. The DLI Assessment, the Operating Guide and the Lean Advisor now say it wherever they state the rule.
+- **Operating Guide Sez 2.6:** the intervention plan and the DLI Report now include flow visibility (Pillar 5) and the dominant source of inefficiency, as in Master Sez 11.
+- **Operating Guide Sez 2.8:** the example starts with the flow dashboard. The WIP cap is 3 tickets per analyst (was 10, above the current average of 5). Intervention 1 adds a built-in quality gate: a completeness check of the ticket at triage. WIP and waiting times of the single steps are declared illustrative.
+- **Operating Guide Sez 4.3:** the Monday stand-up includes the check of the flow dashboard, as in Sprint Kaizen.
+- **Operating Guide, duration of the assessment:** 4.5-6.5 hours in 3 sessions (was 4-6 hours in 2-3 sessions), equal to the sum of Steps 0-5. The Sprint Planning (1 hour) is counted apart. Session 1 includes Step 0E.
+- **Reachable frontier with high variability:** the examples now say about 65, inside the 60-70 range of the rule (they said 75).
+- **Wording:** the Waste Score is a sum, not a weighted average. Wrong counts removed in Master Sez 11.7 and 12. The Sprint Kaizen stand-up has 3 questions per person and 2 team checks. A repeated paragraph removed from the DLI Assessment, Step 5.
+
+**Not updated yet**
+
+- The PDF editions in `pdf/it/` still hold the v2.4 texts.
+- `CITATION.cff` still points to v2.4, the last stable version.
+
+**Already published after v2.4.1**
+
+- **AI Readiness Assessment v0.1, draft (2026-12-21):** new operational asset of the AI Adoption track, Italian only (`framework/it/`). For one process it assesses Law Zero, process fit, data, risk and autonomy, organizational AI maturity, total cost (economic and human), lock-in and sourcing (external or local model, buy or make), return of value (not only economic), change impact, and derives a verdict (proceed, remove the blockers, not advised), the application model and a stepwise roadmap that a skill or an agent can propose; a blocked adoption always comes with an unblocking plan, a discouraged one with the reason and the alternative. The verdict is given for each part of the process. Lock-in is assessed as a debt (risk scenarios, conditions for a positive debt, remediation plan), and a lean balance checks that adoption does not create new indirect needs or muda, with Unused Talent always read on its own. Profile only, no composite index yet. Compatible with DLF v2.4 and Operating Guide v1.4; no change to the framework text.
+- **Output language rules (2026-12-22):** the four Lean Advisor packages and the AI Readiness Assessment now carry explicit language rules inspired by ASD-STE100 (Simplified Technical English), adapted to Italian and English. They apply to questions, assessments, results, plans and operational instructions.
 - **AI Readiness in the Lean Advisor (2026-12-22):** the four packages now guide the AI Readiness Assessment (draft v0.1) as a path of the AI Adoption track, not as a sixth mode. Added: the reference text, the report template and the English terminology.
-- **Known erratum, to be fixed in the next Operating Guide release:** in the IT Service Request example (Operating Guide v1.4 Sez 2.8, also copied in the skills) the step times add up to about 40 hours, not 48, and the "after 3 sprints" Flow Ratio (35%) is not consistent with a WIP of about 22 (Little's Law).
 - **DLF on a page deprecated (2026-12-19):** the one-page summary in `docs/` (EN and IT) had fallen behind the framework text and is no longer maintained. GitHub Pages now shows only a notice that points to this repository; the links in the READMEs are removed. No change to the framework text.
 
 ## DLF v2.4.1 — packaging fix (2026-10-26)

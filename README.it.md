@@ -6,6 +6,8 @@ Il Digital Lean Framework applica il lean thinking ai processi umani e digitali 
 
 Il DLF è un **framework di applicazione del lean thinking, non una nuova scuola di pensiero**. Porta l'intera verticale lean (valori → principi → metodi → strumenti) nel lavoro digitale e dà al practitioner un modo per verificare che la verticale tenga. Se uno strumento non risale a un principio e a un valore, è teatro lean.
 
+Il DLF è un framework per ragionare, non un albero delle decisioni: rende visibili fatti, ipotesi e conseguenze, poi decide la persona.
+
 🇬🇧 [Read in English](README.md)
 
 ---
@@ -29,17 +31,19 @@ Il DLF è un **framework di applicazione del lean thinking, non una nuova scuola
 
 | Asset | Versione | File |
 |---|---|---|
-| Digital Lean Framework | 2.4 | [framework/it/digital-lean-framework-v2.4.md](framework/it/digital-lean-framework-v2.4.md) |
-| Guida Operativa | 1.4 | [framework/it/guida-operativa-v1.4.md](framework/it/guida-operativa-v1.4.md) |
-| Assessment DLI | 2.4 | [framework/it/assessment-dli-v2.4.md](framework/it/assessment-dli-v2.4.md) |
-| Muda Checklist | 2.3 | [framework/it/muda-checklist-v2.3.md](framework/it/muda-checklist-v2.3.md) |
-| Sprint Kaizen | 2.2 | [framework/it/sprint-kaizen-v2.2.md](framework/it/sprint-kaizen-v2.2.md) |
-| Workflow Legge Zero | 2.1 | [framework/it/legge-zero-workflow-v2.1.md](framework/it/legge-zero-workflow-v2.1.md) |
-| AI Readiness Assessment (bozza) | 0.1 | [framework/it/ai-readiness-assessment-v0.1.md](framework/it/ai-readiness-assessment-v0.1.md) |
-| Lean Advisor (Claude, IT / EN) | DLF 2.4 | [skills/claude](skills/claude) |
-| Lean Advisor (Gemini Gem, IT / EN) | DLF 2.4 | [skills/gemini](skills/gemini) |
+| Digital Lean Framework | 2.5 (bozza) | [framework/it/digital-lean-framework-v2.5.md](framework/it/digital-lean-framework-v2.5.md) |
+| Guida Operativa | 1.5 (bozza) | [framework/it/guida-operativa-v1.5.md](framework/it/guida-operativa-v1.5.md) |
+| Assessment DLI | 2.5 (bozza) | [framework/it/assessment-dli-v2.5.md](framework/it/assessment-dli-v2.5.md) |
+| Muda Checklist | 2.4 (bozza) | [framework/it/muda-checklist-v2.4.md](framework/it/muda-checklist-v2.4.md) |
+| Sprint Kaizen | 2.3 (bozza) | [framework/it/sprint-kaizen-v2.3.md](framework/it/sprint-kaizen-v2.3.md) |
+| Workflow Legge Zero | 2.2 (bozza) | [framework/it/legge-zero-workflow-v2.2.md](framework/it/legge-zero-workflow-v2.2.md) |
+| AI Readiness Assessment (bozza) | 0.2 | [framework/it/ai-readiness-assessment-v0.2.md](framework/it/ai-readiness-assessment-v0.2.md) |
+| Lean Advisor (Claude, IT / EN) | DLF 2.5 (bozza) | [skills/claude](skills/claude) |
+| Lean Advisor (Gemini Gem, IT / EN) | DLF 2.5 (bozza) | [skills/gemini](skills/gemini) |
 
-Le edizioni PDF, con le figure, sono in [pdf/it/](pdf/it/).
+Le versioni segnate "bozza" sono in revisione. L'ultima versione stabile è il DLF v2.4, nella release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1).
+
+Le edizioni PDF, con le figure, sono in [pdf/it/](pdf/it/). Contengono ancora i testi della v2.4.
 
 Slide: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), 41 slide di presentazione del DLF v2.4, in inglese.
 

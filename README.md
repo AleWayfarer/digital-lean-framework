@@ -6,6 +6,8 @@ The Digital Lean Framework applies lean thinking to the human and digital proces
 
 DLF is an **application layer for lean thinking, not a new school of thought**. It carries the full lean vertical (values → principles → methods → tools) into digital work, and it gives practitioners a way to check that the vertical holds. If a tool cannot be traced back to a principle and a value, it is lean theater.
 
+DLF is a framework to reason with, not a decision tree: it makes facts, assumptions and consequences visible, then people decide.
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 ---
@@ -43,15 +45,17 @@ digital-lean-framework/
 
 | Asset | Version | Purpose |
 |---|---|---|
-| Digital Lean Framework | 2.4 | Manifesto, architecture, pillars, principles, DLI, application by track |
-| Operating Guide | 1.4 | Step-by-step application: assessment, sprints, Law Zero workflow, muda checklist |
-| DLI Assessment | 2.4 | Step 0 → Step 6 assessment path, DLI formulas and thresholds |
-| Muda Checklist | 2.3 | Diagnostic questions, scoring and indirect needs for the 9 muda |
-| Sprint Kaizen | 2.2 | Rituals, templates and the Lean Test |
-| Law Zero Workflow | 2.1 | Decision workflow with three paths (A: not digitized · B: remediation · C: human processes) |
-| AI Readiness Assessment | 0.1 (draft, Italian only) | AI Adoption track: how ready a process is for AI and which application model fits, with cost, lock-in, return of value, change impact and roadmap |
+| Digital Lean Framework | 2.5 (draft) | Manifesto, architecture, pillars, principles, DLI, application by track |
+| Operating Guide | 1.5 (draft) | Step-by-step application: assessment, sprints, Law Zero workflow, muda checklist |
+| DLI Assessment | 2.5 (draft) | Step 0 → Step 6 assessment path, DLI formulas and thresholds |
+| Muda Checklist | 2.4 (draft) | Diagnostic questions, scoring and indirect needs for the 9 muda |
+| Sprint Kaizen | 2.3 (draft) | Rituals, templates and the Lean Test |
+| Law Zero Workflow | 2.2 (draft) | Decision workflow with three paths (A: not digitized · B: remediation · C: human processes) |
+| AI Readiness Assessment | 0.2 (draft, Italian only) | AI Adoption track: how ready a process is for AI and which application model fits, with cost, lock-in, return of value, change impact and roadmap |
 
-PDF editions with figures: [pdf/it/](pdf/it/). The English PDF editions will follow.
+Versions marked "draft" are under review. The last stable version is DLF v2.4, in release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1).
+
+PDF editions with figures: [pdf/it/](pdf/it/). They still hold the v2.4 texts. The English PDF editions will follow.
 
 Slides: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), a 41-slide introduction to DLF v2.4 in English.
 
