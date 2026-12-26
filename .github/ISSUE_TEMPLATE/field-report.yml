@@ -47,4 +47,4 @@ body:
     id: version
     attributes:
       label: DLF version used
-      placeholder: "v2.4"
+      placeholder: "v2.5"

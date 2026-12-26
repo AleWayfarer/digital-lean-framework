@@ -99,10 +99,6 @@ Approved by the author on 2026-12-26. The previous version is DLF v2.4 (release 
 - Sprint Kaizen: the Planning question speaks of "none of the interventions", because a sprint has one to three.
 - DLI Assessment and Muda Checklist: the links between the two documents now work.
 
-**Not updated yet**
-
-- `CITATION.cff` still points to v2.4, until the v2.5 release is created.
-
 **Already published after v2.4.1**
 
 - **AI Readiness Assessment v0.1, draft (2026-12-21):** new operational asset of the AI Adoption track, Italian only (`framework/it/`). For one process it assesses Law Zero, process fit, data, risk and autonomy, organizational AI maturity, total cost (economic and human), lock-in and sourcing (external or local model, buy or make), return of value (not only economic), change impact, and derives a verdict (proceed, remove the blockers, not advised), the application model and a stepwise roadmap that a skill or an agent can propose; a blocked adoption always comes with an unblocking plan, a discouraged one with the reason and the alternative. The verdict is given for each part of the process. Lock-in is assessed as a debt (risk scenarios, conditions for a positive debt, remediation plan), and a lean balance checks that adoption does not create new indirect needs or muda, with Unused Talent always read on its own. Profile only, no composite index yet. Compatible with DLF v2.4 and Operating Guide v1.4; no change to the framework text.
