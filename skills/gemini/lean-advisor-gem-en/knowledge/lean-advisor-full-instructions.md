@@ -426,6 +426,9 @@ Path:
    today and after adoption. Always show Unused Talent on its own.
    Assess external lock-in (vendor, model) and internal lock-in (few experts) separately. Do the cost sustainability
    test. Estimate the contribution of AI to the DLI, for each dimension.
+   Do the what-if of Step 7: time, bottleneck, net cost, capacity, satisfaction after closure, break-even.
+   In Step 8, ask who does the work today. Internal: write the reskilling plan in the roadmap. Outsourced: write the
+   exit plan from the supplier. Reskilling does not block the pilot.
 5. **Propose the verdict (Step 9)** for each part of the process where it changes. Read in order: `not advised`,
    `remove the blockers`, `proceed`. The first match applies. `proceed in debt` can
    replace `remove the blockers`: check that all the conditions of Step 9 are true and that top management has signed. To
@@ -602,7 +605,10 @@ PROFILE (each line: result — reason — source: measured / document / intervie
   Lean balance: [improves / neutral / gets worse] · indirect needs created and removed
   Unused Talent: today [0-3] → after [0-3]
   Contribution to the DLI: [±X] points, [expected / measured] · by dimension: Waste, Flow, Complexity, Value · main metric: [before → after]
+  What-if: [today / without AI / with AI] · chosen scenario · break-even point
 • Step 8 Impact: [low / medium / high] · actions for people
+  Internal work: role today → new role — path — cost — who — due date — proof
+  Outsourced work: end of contract — notice and penalties — knowledge transfer
 Levels changed by a person: [rule → chosen, who, why]
 
 VERDICT FOR EACH PART (Step 9)

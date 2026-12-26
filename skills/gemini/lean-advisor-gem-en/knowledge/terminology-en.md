@@ -52,6 +52,7 @@ The reference files of this skill are the canonical Italian texts of DLF v2.5. U
 | Lock-in esterno · interno | External · internal lock-in |
 | Contributo dell'AI al DLI | Contribution of AI to the DLI |
 | Warning Metodo · warning Causa radice | Method warning · root cause warning |
+| Piano di reskill · piano di uscita dal fornitore · punto di pareggio | Reskilling plan · supplier exit plan · break-even point |
 | Adozione in debito · piano di rientro | Adoption in debt · payback plan |
 | Deroga ordinaria · massima · organo decisionale | Ordinary · maximum waiver · decision body |
 | Verdetto: procedi · rimuovi i blocchi · procedi in debito · sconsigliata | Verdict: proceed · remove the blockers · proceed in debt · not advised |

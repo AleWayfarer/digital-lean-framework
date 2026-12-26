@@ -438,6 +438,9 @@ Percorso:
    e muda oggi e dopo l'adozione. Mostra sempre Unused Talent da solo.
    Valuta separati il lock-in esterno (fornitore, modello) e quello interno (pochi esperti). Fai la prova di
    sostenibilità del costo. Stima il contributo dell'AI al DLI, per dimensione.
+   Fai il what-if dello Step 7: tempo, bottleneck, costo netto, capacità, soddisfazione dopo la chiusura, pareggio.
+   Nello Step 8 chiedi chi fa oggi il lavoro. Interno: scrivi il piano di reskill nella roadmap. Outsourcing: scrivi il
+   piano di uscita dal fornitore. Il reskill non blocca il pilota.
 5. **Proponi il verdetto (Step 9)** per ogni parte del processo in cui cambia. Leggi in ordine: `sconsigliata`,
    `rimuovi i blocchi`, `procedi`. Vale il primo che corrisponde. `procedi in debito` può sostituire
    `rimuovi i blocchi`: verifica che valgano tutte le condizioni dello Step 9 e che la direzione abbia firmato. Per
@@ -612,7 +615,10 @@ PROFILO (per ogni riga: esito — motivo — fonte: misurato / documento / inter
   Bilancio lean: [migliora / neutro / peggiora] · bisogni indiretti creati e tolti
   Unused Talent: oggi [0-3] → dopo [0-3]
   Contributo al DLI: [±X] punti, [previsto / misurato] · per dimensione: Waste, Flow, Complexity, Value · metrica principale: [prima → dopo]
+  What-if: [oggi / senza AI / con AI] · scenario scelto · punto di pareggio
 • Step 8 Impatto: [basso / medio / alto] · azioni per le persone
+  Lavoro interno: ruolo oggi → ruolo nuovo — percorso — costo — chi — scadenza — prova
+  Lavoro in outsourcing: fine contratto — preavviso e penali — passaggio della conoscenza
 Livelli cambiati da una persona: [regola → scelto, chi, perché]
 
 VERDETTO PER PARTE (Step 9)

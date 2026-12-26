@@ -306,6 +306,7 @@ di risorse (Sez 4.3) vale anche per l'energia delle persone.
 | Costruzione | Integrazione con i sistemi, preparazione dei dati, prompt e flussi, test |
 | Esercizio | Monitoraggio, aggiornamento dei modelli, manutenzione dei flussi, supporto |
 | Validazione umana | Ore delle persone che controllano l'output (spesso la voce più sottovalutata) |
+| Riqualificazione | Formazione, affiancamento e ore delle persone interne che cambiano ruolo (Step 8) |
 | Uscita | Quanto costerebbe cambiare soluzione (si collega allo Step 6) |
 
 **Prova di sostenibilità.** Chiediti: "Il costo regge se le persone usano l'AI dove serve davvero?". Se il conto torna
@@ -440,6 +441,7 @@ specifico'" (DLF Sez 12.4). Il ritorno non è per forza economico.
 - **Confronto con il costo totale.** Il ritorno si legge contro il costo dello Step 5, umano compreso. Il ritorno
   economico (ROI) si calcola quando ha senso, ma non è l'unico criterio.
 - **Costi ottimizzati in modo etico.** Il tempo liberato serve a riqualificare le persone (reskill), non a eliminarle.
+  Non è un freno all'adozione: è una parte del piano (Step 8).
 - **Costo di restare fermi.** Se i concorrenti si muovono, si stima anche quanto costa non adottare, con la fonte.
 - **Una metrica principale.** Una sola metrica decide se il gradino ha funzionato; le altre accompagnano.
 
@@ -514,8 +516,43 @@ dimensioni e la metrica principale, per esempio il throughput time.
 
  Se il processo è nuovo, non c'è un "prima": il primo DLI fa da baseline.
 
+### What-if: confronta gli scenari
+
+Prima di scegliere, confronta almeno tre scenari: oggi, soluzione senza AI, soluzione con AI. Un solo criterio inganna:
+l'AI può rendere poco sul tempo e molto sul costo, o il contrario. Per ogni scenario scrivi:
+
+| Criterio | Domanda |
+|---|---|
+| Tempo | Quanto cambia il throughput time? |
+| Collo di bottiglia | Il lavoro che arriva al bottleneck cala, resta uguale o cresce? |
+| Costo netto | Quanto si risparmia dopo token, validazione, manutenzione, uscita e riqualificazione? |
+| Capacità | Quali casi nuovi si possono gestire? Chi li chiude? |
+| Soddisfazione | Cosa dice il cliente dopo la chiusura? Quanti casi si riaprono? |
+| Punto di pareggio | Quanti errori o passaggi in più azzerano il risparmio? |
+
+**Attenzione alla soddisfazione percepita.** Una risposta immediata piace anche quando non risolve. Misurala dopo la
+chiusura, insieme a casi risolti al primo contatto e casi riaperti.
+
+**Esempio: l'AI al posto del Tier 1** (richieste IT, Guida Operativa Sez 2.8). Vale per un ticket che oggi attende
+l'approvazione ma è sotto soglia. È il caso migliore: AI immediata e senza errori.
+
+| Scenario | Tempo totale | Variazione | Flow Ratio |
+|---|---|---|---|
+| Oggi | 40.2 ore | – | 2.9% |
+| AI al posto del Tier 1 | 36.8 ore | -8% | 2.3% |
+| Solo regola: niente manager sotto soglia | 22.1 ore | -45% | 4.9% |
+| Regola + AI al posto del Tier 1 | 18.7 ore | -53% | 4.0% |
+
+- **Tempo:** la leva è la regola, perché il bottleneck è l'approvazione. L'AI da sola rende poco.
+- **Costo:** il lavoro interno è di 55 minuti a ticket. Un risparmio ipotetico del 20% vale 11 minuti. Un passaggio al
+  Tier 2 ne vale 30. A parità di costo orario, un passaggio in più ogni 3 ticket circa azzera il risparmio.
+- **Capacità:** i casi nuovi che l'AI chiude da sola sono guadagno reale. Quelli che finiscono al Tier 2 allungano la coda.
+- **Decisione:** applica prima la regola. Poi avvia il pilota sui casi nuovi e sul triage. Sostituisci il Tier 1 quando
+  risparmio netto, passaggi al Tier 2 e riaperture reggono per due sprint. Cosa succede alle persone è nello Step 8.
+
 **Esito:** ritorno atteso (basso, medio, alto) con metrica principale, baseline e soglia di successo; bilancio lean con i
-bisogni indiretti creati e tolti; punteggio di Unused Talent oggi e dopo; contributo al DLI, per dimensione.
+bisogni indiretti creati e tolti; punteggio di Unused Talent oggi e dopo; contributo al DLI, per dimensione; what-if con lo
+scenario scelto e il punto di pareggio.
 
 ---
 
@@ -533,7 +570,31 @@ Leadership & People (DLF Sez 12.3).
 | Responsabilità | Chi risponde dell'output quando l'AI sbaglia? |
 | Comunicazione | Come e quando lo si dice, con quale coinvolgimento di chi fa il lavoro? |
 
-**Esito:** livello di impatto (basso, medio, alto) e le azioni per le persone che entrano nella roadmap
+### Piano di reskill
+
+"Reskill, non kill" non è uno slogan e non è un freno. È una voce della roadmap, con budget e scadenze. Il primo passo è
+capire chi fa oggi il lavoro che l'AI prende:
+
+| Chi fa il lavoro | Cosa fare | Effetto sul costo |
+|---|---|---|
+| **Fornitore esterno (outsourcing)** | Non serve un piano di reskill. Pianifica l'uscita: durata del contratto, preavviso, penali e passaggio della conoscenza | Risparmio di cassa, dalla fine del contratto |
+| **Personale interno** | Scrivi il piano di reskill insieme alla roadmap | All'inizio è capacità liberata. Diventa denaro quando assorbe la crescita, evita assunzioni o riduce costi esterni |
+
+**Per ogni ruolo interno che cambia, scrivi:**
+
+| Campo | Contenuto |
+|---|---|
+| Ruolo di oggi | Attività che passano all'AI e numero di persone |
+| Ruolo nuovo | Lavoro di maggior valore, concordato con le persone. Esempi: eccezioni, cause radice, risposta all'andon, livello superiore |
+| Percorso | Competenze da acquisire, formazione, affiancamento |
+| Costo e responsabile | Ore e budget, inclusi nello Step 5. Chi ne risponde |
+| Scadenza | Allineata al gradino della roadmap che cambia il ruolo |
+| Prova | La persona svolge il ruolo nuovo in autonomia |
+
+**Regola:** il pilota può partire mentre il piano si completa. Il gradino che toglie il lavoro alle persone interne parte
+solo quando ruolo nuovo, budget e date sono definiti.
+
+**Esito:** livello di impatto (basso, medio, alto), piano di reskill o piano di uscita dal fornitore, e le azioni per le persone che entrano nella roadmap
 (coinvolgimento, formazione, ruoli e responsabilità, tempi di adozione).
 
 ---
@@ -621,7 +682,8 @@ Se basta una soluzione senza AI, come un sostituto, un altro fornitore o una reg
 5. **Decisione firmata.** Chi risponde del business firma la decisione, la data di revisione e la soglia di uscita. **Chi
    firma non è chi propone**, a nessun livello di deroga.
 
-**What-if: giustifica il debito.** Confronta almeno tre scenari sugli stessi mesi:
+**What-if: giustifica il debito.** Usa i criteri dello Step 7. In più, confronta il costo di almeno tre scenari sugli
+stessi mesi:
 
 | Scenario | Costo da stimare |
 |---|---|
@@ -764,7 +826,7 @@ La roadmap è una scala di gradini, ognuno con un'iniziativa piccola, una metric
 |---|---|---|---|
 | 0 | Semplificazione pre-AI (Sprint Kaizen), se lo Step 0 non è passato | DLI, Flow Ratio | Step 0 passato |
 | 1 | Pilota sul modello raccomandato, su 1-2 casi d'uso (da A0 se l'impatto è alto, regola 7) | Metrica dello Step 7 | Soglia di successo raggiunta per due sprint e bilancio lean misurato che migliora |
-| 2 | Estensione al processo intero, con i dispositivi Jidoka | Metrica dello Step 7 netta dei bisogni indiretti | Anomalie sotto soglia, persone formate |
+| 2 | Estensione al processo intero, con i dispositivi Jidoka | Metrica dello Step 7 netta dei bisogni indiretti | Anomalie sotto soglia, persone formate, piano di reskill avviato |
 | 3 | Gradino di autonomia successivo, se rischio e maturità lo ammettono | Metrica dello Step 7 e tasso di intervento umano | Nuova valutazione degli Step 3-4 |
 
 Ogni gradino è un ciclo di Sprint Kaizen con il Lean Test (DLF Sez 3.6): l'iniziativa deve risalire a un principio e a
@@ -815,8 +877,8 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 | Step 4 — Maturità | 0-3 e gap principali |
 | Step 5 — Costo totale | Economico (fascia, 12 mesi) · prova di sostenibilità · umano (basso, medio, alto) |
 | Step 6 — Lock-in | Esterno e interno, ciascuno basso · medio · alto, con il fattore che limita · scelta sui due assi · rischio e scenario peggiore · `non rilevante` / `debito positivo` / `debito da ridurre` / `debito non accettabile`, con data di revisione e soglia di uscita; se cambiato: livello della regola, chi ha deciso, motivo |
-| Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato |
-| Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
+| Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato · what-if: scenari, scelta e punto di pareggio |
+| Step 8 — Impatto | Basso · medio · alto, azioni per le persone · lavoro esterno: piano di uscita · lavoro interno: piano di reskill |
 | Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `procedi in debito` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
 | Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito, con evento, what-if, traiettoria attesa del DLI, livello di deroga, chi ha proposto, chi ha firmato, data di fine e soglia di stop |
 
@@ -845,6 +907,7 @@ peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque
 | **Conoscenza in una testa sola** | Solo un esperto sa fare o controllare il lavoro | Lock-in interno (Step 6): standard e seconda persona autonoma |
 | **Memoria prigioniera** | Regole e memoria vivono solo dentro lo strumento | Ruleset e memoria fuori dal modello e dallo strumento (Step 10) |
 | **Chi propone si approva da solo** | La stessa persona propone e firma il debito | Chi firma non è chi propone (Step 9) |
+| **Reskill a parole** | Il principio è dichiarato, ma mancano ruolo nuovo, budget e date | Piano di reskill (Step 8) nella roadmap |
 | **Urgenza senza prova** | "Lo fanno tutti" basta per partire | Condizioni dell'adozione in debito (Step 9) |
 | **Debito senza rientro** | L'adozione in debito non ha scadenze o budget | Piano di rientro (Step 10); senza, non si parte |
 | **Media che nasconde** | Un solo livello per tutto il processo | Famiglie di casi e profilo dei fattori (Step 1) |

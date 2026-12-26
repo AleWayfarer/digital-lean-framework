@@ -1069,7 +1069,7 @@ Questa sezione contiene le guide rapide per applicare il DLF v2.5 ai 4 operation
 | --- | --- |
 | **Unità di flusso** | Processo da accelerare o nuova capacità da creare |
 | **Bisogno diretto** | Risparmio di tempo, qualità decisionale, riduzione carico cognitivo, capacità che oggi manca |
-| **Leve di valore** | Efficienza, profittabilità, produttività. In più, ottimizzazione etica dei costi: le persone si riqualificano (reskill), non si eliminano |
+| **Leve di valore** | Efficienza, profittabilità, produttività. In più, ottimizzazione etica dei costi: le persone interne si riqualificano (reskill) con un piano nella roadmap; per il lavoro in outsourcing si pianifica l'uscita dal fornitore |
 | **Dove cercare** | Lavoro a basso valore cognitivo; cose che oggi non possiamo fare; potenziale fermo per scalabilità o efficienza; processi non profittevoli per sprechi interni |
 | **Bisogni indiretti tipici** | Validazione manuale degli output AI, training continuo agli utenti, gestione delle eccezioni |
 | **Catena interna** | Data → Preprocessing → Modello → Output → Validazione umana → Uso operativo |

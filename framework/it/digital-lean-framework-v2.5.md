@@ -31,7 +31,7 @@ Il DLF si applica a 4 operational tracks specialistici (gli ambiti operativi) + 
 
 **Leadership & People:** Lo sviluppo delle persone come processo lean: formazione, coaching, succession, decision-making, governance, dinamiche organizzative. L'unità di flusso è il bisogno formativo o decisionale che diventa competenza applicata o decisione presa. Il valore si misura nel comportamento cambiato, non nella soddisfazione del corso.
 
-**AI Adoption:** L'uso dell'AI per accelerare i processi e per aprire nuove opportunità, secondo il principio "process before model" (il processo prima del modello). Comprende prompt engineering, model deployment, AI workflow automation, agent orchestration. Non serve solo a togliere il lavoro ripetitivo. Agisce su tre leve: efficienza, profittabilità e produttività. A queste si aggiunge l'ottimizzazione etica dei costi: le persone si riqualificano, non si eliminano (reskill, non kill). L'unità di flusso è il processo da accelerare o la nuova capacità da creare. L'AI è il più potente acceleratore disponibile, ma anche il più pericoloso amplificatore di complessità. Per questo il DLF stabilisce che vada applicata solo dopo aver pulito il processo. L'unica eccezione è l'adozione in debito, con un piano di rientro (Sez 12.4).
+**AI Adoption:** L'uso dell'AI per accelerare i processi e per aprire nuove opportunità, secondo il principio "process before model" (il processo prima del modello). Comprende prompt engineering, model deployment, AI workflow automation, agent orchestration. Non serve solo a togliere il lavoro ripetitivo. Agisce su tre leve: efficienza, profittabilità e produttività. A queste si aggiunge l'ottimizzazione etica dei costi: le persone si riqualificano, non si eliminano (reskill, non kill), con un piano che fa parte dell'adozione. L'unità di flusso è il processo da accelerare o la nuova capacità da creare. L'AI è il più potente acceleratore disponibile, ma anche il più pericoloso amplificatore di complessità. Per questo il DLF stabilisce che vada applicata solo dopo aver pulito il processo. L'unica eccezione è l'adozione in debito, con un piano di rientro (Sez 12.4).
 
 Messi insieme, questi 4 tracks specialistici rendono il DLF applicabile anche a un transversal layer, che sta sopra di loro:
 
@@ -1163,7 +1163,7 @@ Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transve
 - **Profittabilità:** margine più alto, o processi che tornano a rendere.
 - **Produttività:** più risultati di valore con la stessa squadra.
 
-A queste si aggiunge l'ottimizzazione etica dei costi: il tempo liberato serve a riqualificare le persone, non a eliminarle (reskill, non kill). Restano valide le misure di ore risparmiate, qualità decisionale e carico cognitivo. Non "abbiamo l'AI" ma "l'AI produce questo risultato misurabile su questo processo specifico".
+A queste si aggiunge l'ottimizzazione etica dei costi: il tempo liberato serve a riqualificare le persone, non a eliminarle (reskill, non kill). Non è un freno: è una parte del piano di adozione, con ruoli nuovi, budget e date. Se il lavoro è in outsourcing, si pianifica l'uscita dal fornitore. Restano valide le misure di ore risparmiate, qualità decisionale e carico cognitivo. Non "abbiamo l'AI" ma "l'AI produce questo risultato misurabile su questo processo specifico".
 
 **STREAM:** cerca le opportunità in quattro punti:
 
