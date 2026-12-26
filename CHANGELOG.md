@@ -23,6 +23,7 @@ Approved by the author on 2026-12-26. The previous version is DLF v2.4 (release 
 - **Version notes removed from the body of the texts:** the history of each asset is only in this changelog.
 - **AI Readiness linked to the framework:** the master (Sez 2.4) and the Operating Guide (Sez 6.4 and 7) now point to the AI Readiness Assessment. It is a path of the AI Adoption track, not a sixth mode of the Lean Advisor.
 - **Lean Advisor packages:** regenerated with the new texts.
+- **DLF on a page removed from the Claude packages:** the one-page summary v2.4 (`dlf-on-a-page*.html`), deprecated on 2026-12-19, is no longer in `references/`. The skills did not use it.
 
 **Fixed**
 
