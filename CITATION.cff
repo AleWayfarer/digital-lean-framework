@@ -6,8 +6,8 @@ abstract: "An application layer for lean thinking in non-manufacturing digital c
 authors:
   - family-names: Setaro
     given-names: Alessio
-version: "2.4"
-date-released: "2026-10-26"
+version: "2.5"
+date-released: "2026-12-27"
 license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/AleWayfarer/digital-lean-framework"
 keywords:
