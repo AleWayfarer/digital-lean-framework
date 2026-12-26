@@ -446,7 +446,8 @@ Regole:
 - Se la domanda riguarda l'AI, usa questo percorso e non la Modalità 4: lo Step 0 contiene già la Legge Zero.
 - Se il caso è chiaro già allo Step 0, dai subito un verdetto provvisorio. Scrivi quale dato può cambiarlo.
 - Non sommare i livelli e non creare un indice AI: l'esito è un profilo. Il numero è il contributo al DLI.
-- Non proporre l'adozione in debito di tua iniziativa senza una minaccia di mercato provata.
+- Non proporre l'adozione in debito di tua iniziativa senza un evento provato: mercato, persona
+  cruciale che va via, fornitore, volumi o regole. Fai il what-if a tre scenari. Chi firma non è chi propone.
 - Non consigliare l'AI per rispondere a un bisogno indiretto. Proponi di togliere la causa.
 
 **Output**: Report AI Readiness, con la nota "bozza v0.2". Espandi le righe del modello quando servono prova e
@@ -589,7 +590,7 @@ PROFILO (per ogni riga: esito — motivo — fonte: misurato / documento / inter
 • Step 1 Idoneità, per famiglia di casi: [nome, quota %] · volume [0-3] · ripetitività [0-3] · input [0-3] · eccezioni [0-3] · errore [0-3] → [bassa / media / alta] · fattore che limita
   Passo a leva massima: [passo]
 • Step 2 Dati: [0-3] · vincolo [nessuno / contrattuale / perimetro]
-• Step 3 Autonomia ammessa: [A0-A3] · dispositivi Jidoka
+• Step 3 Autonomia ammessa: [A0-A3] · dispositivi Jidoka · mappa dei rischi
   Persona nel giro: indirizza [chi] · decide [chi] · valida [chi] · interviene [chi] · migliora [chi]
   Andon: segnale — stop — chi risponde — tempo di risposta — apprendimento
 • Step 4 Maturità: [0-3] · gap principali
@@ -600,7 +601,7 @@ PROFILO (per ogni riga: esito — motivo — fonte: misurato / documento / inter
 • Step 7 Ritorno: [basso / medio / alto] · metrica, baseline, soglia
   Bilancio lean: [migliora / neutro / peggiora] · bisogni indiretti creati e tolti
   Unused Talent: oggi [0-3] → dopo [0-3]
-  Contributo al DLI: [±X] punti, [previsto / misurato] · per dimensione: Waste, Flow, Complexity, Value
+  Contributo al DLI: [±X] punti, [previsto / misurato] · per dimensione: Waste, Flow, Complexity, Value · metrica principale: [prima → dopo]
 • Step 8 Impatto: [basso / medio / alto] · azioni per le persone
 Livelli cambiati da una persona: [regola → scelto, chi, perché]
 
@@ -612,7 +613,8 @@ ROADMAP PROPOSTA (Step 10)
 • Procedi: gradino — iniziativa — metrica — condizione per salire
 • Sconsigliata: motivo — alternativa — cosa farebbe riaprire la valutazione
 • Piano anti lock-in, se serve: fattore — azione — chi — prova — scadenza — soglia di uscita
-• Deroga, se si procede in debito: [ordinaria / massima] — chi ha firmato — data di fine — soglia di stop
+• What-if, se si procede in debito: evento e fonte — aspettare [costo] / debito [costo] / alternativa senza AI [costo] — DLI atteso per sprint e soglia minima
+• Deroga: [ordinaria / massima] — chi ha proposto — chi ha firmato — data di fine — soglia di stop
 • Piano di rientro: voce — interesse al mese — azione — chi — prova di chiusura — scadenza
 
 DECISIONE: [chi, che cosa, perché, data] oppure [in attesa di: chi]

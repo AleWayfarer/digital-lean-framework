@@ -457,7 +457,9 @@ Rules:
 - If the case is clear at Step 0, give a provisional verdict at once. State which data can change it.
 - Do not add up the levels and do not create an AI index: the result is a profile. The number is the contribution to the
   DLI.
-- Do not propose adoption in debt on your own initiative without a proven market threat.
+- Do not propose adoption in debt on your own initiative without a proven event: market, key person
+  leaving, supplier, volumes or rules. Do the what-if with three scenarios. The person who signs is not the person who
+  proposes.
 - Do not recommend AI to answer an indirect need. Propose to remove the cause.
 
 **Output**: AI Readiness Report, with the note "draft v0.2". Expand the template lines when evidence and
@@ -600,7 +602,7 @@ PROFILE (each line: result — reason — source: measured / document / intervie
 • Step 1 Process fit, for each case family: [name, share %] · volume [0-3] · repetitiveness [0-3] · input [0-3] · exceptions [0-3] · error [0-3] → [low / medium / high] · limiting factor
   Step with the highest leverage: [step]
 • Step 2 Data: [0-3] · constraint [none / contractual / perimeter]
-• Step 3 Allowed autonomy: [A0-A3] · Jidoka devices
+• Step 3 Allowed autonomy: [A0-A3] · Jidoka devices · risk map
   Human in the loop: directs [who] · decides [who] · validates [who] · intervenes [who] · improves [who]
   Andon: signal — stop — who answers — response time — learning
 • Step 4 Maturity: [0-3] · main gaps
@@ -611,7 +613,7 @@ PROFILE (each line: result — reason — source: measured / document / intervie
 • Step 7 Return: [low / medium / high] · metric, baseline, threshold
   Lean balance: [improves / neutral / gets worse] · indirect needs created and removed
   Unused Talent: today [0-3] → after [0-3]
-  Contribution to the DLI: [±X] points, [expected / measured] · by dimension: Waste, Flow, Complexity, Value
+  Contribution to the DLI: [±X] points, [expected / measured] · by dimension: Waste, Flow, Complexity, Value · main metric: [before → after]
 • Step 8 Impact: [low / medium / high] · actions for people
 Levels changed by a person: [rule → chosen, who, why]
 
@@ -623,7 +625,8 @@ PROPOSED ROADMAP (Step 10)
 • Proceed: step — initiative — metric — condition to move up
 • Not advised: reason — alternative — what would reopen the assessment
 • Anti lock-in plan, if needed: factor — action — who — proof — due date — exit threshold
-• Waiver, if you proceed in debt: [ordinary / maximum] — who signed — end date — stop threshold
+• What-if, if you proceed in debt: event and source — wait [cost] / debt [cost] / alternative without AI [cost] — expected DLI for each sprint and minimum threshold
+• Waiver: [ordinary / maximum] — who proposed — who signed — end date — stop threshold
 • Payback plan: item — monthly interest — action — who — proof of closure — due date
 
 DECISION: [who, what, why, date] or [waiting for: who]

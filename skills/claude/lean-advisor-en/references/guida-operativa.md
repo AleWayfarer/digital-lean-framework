@@ -1078,7 +1078,7 @@ Questa sezione contiene le guide rapide per applicare il DLF v2.5 ai 4 operation
 | **Persona nel giro** | Cinque ruoli: indirizza, decide, valida, interviene, migliora. Per "interviene" dichiara l'andon: segnale, stop, chi risponde, tempo di risposta, apprendimento |
 | **Primo passo** | Scegli lo scopo: accelerare un processo o aprire un'opportunità. Mappa i candidati nei quattro punti di "Dove cercare" e scegli con il Pareto. Identifica il bottleneck o il limite. Semplifica il processo PRIMA di introdurre l'AI. Esegui l'AI Readiness Assessment (bozza) sul processo. Avvia un pilota su 1-2 use case |
 | **Metrica chiave** | Impatto reale dell'AI su metriche concrete vs aspettative; contributo al DLI (DLI dopo meno DLI prima) |
-| **Se non puoi aspettare** | Adozione in debito: solo con minaccia di mercato provata, perimetro limitato, budget, firma della direzione e piano di rientro (AI Readiness Assessment, Step 9 e 10) |
+| **Se non puoi aspettare** | Adozione in debito: solo con un evento provato (mercato, persona cruciale, fornitore, volumi, regole), what-if, perimetro limitato, budget, firma di chi non ha proposto e piano di rientro (AI Readiness Assessment, Step 9 e 10) |
 
 ## 6.5 Digital Transformation Programs
 

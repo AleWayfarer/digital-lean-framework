@@ -113,7 +113,8 @@ l'adozione in debito (Step 9).
 
 **Dividi prima i casi in famiglie.** Una media sul processo intero nasconde le differenze. Esempio: l'80% delle
 richieste è standard e il 20% è unico. Valutate insieme danno un livello intermedio che non descrive nessuna delle due.
-Per ogni famiglia scrivi la quota di casi e valuta i cinque fattori.
+Crea da 2 a 4 famiglie. Dividi dove cambia la regola, il rischio o chi decide. Per ogni famiglia scrivi la quota di casi e
+valuta i cinque fattori.
 
 | Fattore | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -206,6 +207,29 @@ serve la persona nel giro, e più serve poter fermare l'AI quando devia.
 | **A2 — Esecuzione supervisionata** | L'AI agisce, la persona controlla a campione e sulle anomalie | Errore recuperabile, anomaly detection attiva, stop-the-line possibile |
 | **A3 — Esecuzione autonoma** | L'AI agisce da sola entro confini definiti | Errore a basso costo e subito visibile, monitoraggio continuo, rollback |
 
+### Mappa dei rischi
+
+La mappa mostra a colpo d'occhio dove serve più protezione. Metti nella griglia ogni famiglia di casi (Step 1) e ogni
+evento che può fermare il processo.
+
+| Probabilità | Impatto basso | Impatto medio | Impatto alto |
+|---|---|---|---|
+| **Alta** | Osserva | Riduci | Agisci subito |
+| **Media** | Accetta | Osserva | Riduci |
+| **Bassa** | Accetta | Accetta | Prepara un piano |
+
+Eventi da considerare sempre:
+
+- l'AI sbaglia e nessuno se ne accorge;
+- una persona cruciale lascia il team e il suo carico va gestito;
+- un fornitore chiude, cambia prezzo o ritira una funzione;
+- un concorrente cambia le attese dei clienti;
+- i volumi crescono più della capacità;
+- cambia una regola o una legge.
+
+Per ogni voce in "Riduci", "Agisci subito" o "Prepara un piano" scrivi l'azione, chi la fa e la data. Per il lock-in usa
+la stessa mappa con gli scenari dello Step 6.
+
 ### La persona nel giro (human in the loop)
 
 Human in the loop vuol dire che una persona ha un ruolo attivo nel lavoro dell'AI. Non è solo controllo delle anomalie.
@@ -246,7 +270,7 @@ Dichiara cinque elementi:
 sbagliate: mantieni il controllo a campione. L'AI può sbagliare senza avere dubbi: il segnale non può dipendere solo da
 lei.
 
-**Esito:** livello massimo di autonomia ammesso dal rischio, ruoli della persona, i cinque elementi dell'andon e gli
+**Esito:** mappa dei rischi, livello massimo di autonomia ammesso dal rischio, ruoli della persona, i cinque elementi dell'andon e gli
 altri dispositivi Jidoka richiesti (monitoraggio dell'output, soglie, validazione umana).
 
 ---
@@ -481,7 +505,14 @@ L'AI non ha un indice suo. Il suo effetto si legge nel DLI del processo, con la 
 
 Calcola prima e dopo con gli stessi confini di processo. Scrivi il contributo per dimensione: il totale può nascondere un
 peggioramento. Se nello stesso periodo ci sono stati altri interventi, dichiarali: il contributo è una stima. Prima del
-pilota è una previsione, dopo è una misura. Se il processo è nuovo, non c'è un "prima": il primo DLI fa da baseline.
+pilota è una previsione, dopo è una misura.
+
+**Leggi sempre i componenti, non solo il totale.** Più il DLI sale, più ogni punto costa: vicino alla perfezione la curva
+diventa asintotica. Anche un miglioramento grande può muovere poco l'indice. Il Flow Ratio può perfino scendere: se l'AI
+toglie lavoro oltre all'attesa, cala anche il tempo a valore. Per questo scrivi accanto al contributo le quattro
+dimensioni e la metrica principale, per esempio il throughput time.
+
+ Se il processo è nuovo, non c'è un "prima": il primo DLI fa da baseline.
 
 **Esito:** ritorno atteso (basso, medio, alto) con metrica principale, baseline e soglia di successo; bilancio lean con i
 bisogni indiretti creati e tolti; punteggio di Unused Talent oggi e dopo; contributo al DLI, per dimensione.
@@ -556,7 +587,7 @@ autonomia. Ogni parte riceve uno di questi verdetti; se uno step dà esiti diver
 |---|---|---|
 | `procedi` | Nessun vincolo aperto, ritorno che regge il costo, bilancio lean che non peggiora | Roadmap di adozione (Step 10) |
 | `rimuovi i blocchi` | L'AI avrebbe senso, ma uno o più vincoli oggi la fermano e si possono togliere | Piano di sblocco, poi roadmap (Step 10) |
-| `procedi in debito` | Il verdetto sarebbe `rimuovi i blocchi` (o `sconsigliata`, solo con deroga massima), ma aspettare mette a rischio la presenza sul mercato e valgono tutte le condizioni qui sotto | Piano di rientro insieme alla roadmap (Step 10) |
+| `procedi in debito` | Il verdetto sarebbe `rimuovi i blocchi` (o `sconsigliata`, solo con deroga massima), ma aspettare mette a rischio il mercato o la continuità del processo e valgono tutte le condizioni qui sotto | Piano di rientro insieme alla roadmap (Step 10) |
 | `sconsigliata` | Vale almeno un motivo della tabella "Adozione sconsigliata" (Step 10) | Motivo, alternativa, condizione per riaprire |
 
 I verdetti si leggono in quest'ordine: prima `sconsigliata`, poi `rimuovi i blocchi`, poi `procedi`. Vale il primo che
@@ -566,19 +597,44 @@ processo, con un responsabile e una scadenza; se manca, è un blocco.
 
 ### Adozione in debito: quando non si può aspettare
 
-A volte i concorrenti adottano l'AI e chi aspetta esce dal mercato. In questo caso si può partire anche se non si è
-pronti. Si accettano debito e inefficienza iniziali, perché costano meno dell'uscita dal mercato. Non è una scorciatoia:
-è una decisione scritta, con un piano di rientro.
+A volte un evento obbliga a muoversi prima di essere pronti. Aspettare metterebbe a rischio il mercato o la continuità del
+processo. In questo caso si può partire: si accettano debito e inefficienza iniziali, perché costano meno del fermo. Non è
+una scorciatoia: è una decisione scritta, con un piano di rientro.
+
+| Evento | Esempio |
+|---|---|
+| Mercato | I concorrenti adottano l'AI e i clienti si spostano |
+| Persone | Una persona cruciale va via e il suo carico va gestito |
+| Fornitori | Un fornitore chiude o ritira il servizio |
+| Volumi | Le richieste crescono più della capacità |
+| Regole | Una norma nuova impone tempi o controlli che oggi non si reggono |
+
+Se basta una soluzione senza AI, come un sostituto, un altro fornitore o una regola, scegli quella.
 
 **Condizioni che la abilitano** (servono tutte):
 
-1. **Minaccia provata.** C'è un fatto con una fonte: clienti persi, gare perse, offerta di un concorrente. La paura di
-   restare indietro non basta.
-2. **Aspettare costa di più.** Il costo di restare fermi è stimato e supera il costo del debito.
+1. **Evento provato.** C'è un fatto con una fonte: gare perse, dimissioni, chiusura di un fornitore. La paura di restare
+   indietro non basta.
+2. **Aspettare costa di più.** Il what-if qui sotto lo dimostra con i numeri.
 3. **Perimetro limitato.** Si parte da poche famiglie di casi, con una via d'uscita.
 4. **Debito finanziato.** Persone e budget per il rientro sono assegnati prima di partire.
-5. **Decisione della direzione.** Chi risponde del business firma la decisione, la data di revisione e la soglia di
-   uscita.
+5. **Decisione firmata.** Chi risponde del business firma la decisione, la data di revisione e la soglia di uscita. **Chi
+   firma non è chi propone**, a nessun livello di deroga.
+
+**What-if: giustifica il debito.** Confronta almeno tre scenari sugli stessi mesi:
+
+| Scenario | Costo da stimare |
+|---|---|
+| **Aspettare** | Perdita recuperabile: solo la parte che l'AI può davvero evitare, non tutta la perdita |
+| **Adottare in debito** | Avvio + interessi di ogni mese + costo del rientro |
+| **Alternativa senza AI** | Costo della soluzione + perdita che resta |
+
+**Regola:** il debito è giustificato se costa meno di aspettare e meno dell'alternativa. Ripeti il conto con un'ipotesi
+prudente: metà del beneficio e un rientro più lungo del 50%. Se con questa ipotesi il debito non regge, riduci il
+perimetro o rinuncia.
+
+**Traiettoria attesa.** All'inizio il DLI può scendere: fa parte del debito. Prima di partire scrivi il DLI atteso per
+ogni sprint, i suoi componenti e la soglia minima sotto cui ci si ferma.
 
 **Chi può derogare, e a cosa.** Le deroghe hanno due livelli. Valgono tutte per un tempo definito.
 
@@ -678,7 +734,7 @@ Una riga per ogni regola derogata e per ogni bisogno secondario di sostegno:
 **Regole del rientro:**
 
 1. A ogni Sprint Kaizen, almeno un intervento riduce il debito.
-2. A ogni Review si controllano interessi, scadenze e contributo al DLI.
+2. A ogni Review si controllano interessi, scadenze e DLI rispetto alla traiettoria attesa.
 3. Il perimetro non si estende finché il debito non cala.
 4. Con la deroga massima il controllo è settimanale, non solo alla Review.
 5. Se una scadenza salta, chi ha firmato la deroga decide entro lo sprint successivo: ridurre il perimetro, fermare o rifinanziare.
@@ -755,14 +811,14 @@ misurato da una stima. Ogni esito può essere `non valutato`.
 | Step 0 — Legge Zero | AI oggi: `assente` / `già nel processo` / `parte del prodotto` · scopo: `accelerare` / `aprire un'opportunità` · `passa` / `non passa` e azione lean richiesta |
 | Step 1 — Idoneità | Per ogni famiglia di casi: quota, cinque fattori 0-3, fattore che limita, bassa · media · alta. Poi il passo a leva massima; se cambiata: livello della regola, chi ha deciso, motivo |
 | Step 2 — Dati | Qualità 0-3 · vincolo `nessuno` / `contrattuale` / `perimetro` |
-| Step 3 — Autonomia ammessa | A0-A3 · ruoli della persona · cinque elementi dell'andon · altri dispositivi Jidoka |
+| Step 3 — Autonomia ammessa | Mappa dei rischi · A0-A3 · ruoli della persona · cinque elementi dell'andon · altri dispositivi Jidoka |
 | Step 4 — Maturità | 0-3 e gap principali |
 | Step 5 — Costo totale | Economico (fascia, 12 mesi) · prova di sostenibilità · umano (basso, medio, alto) |
 | Step 6 — Lock-in | Esterno e interno, ciascuno basso · medio · alto, con il fattore che limita · scelta sui due assi · rischio e scenario peggiore · `non rilevante` / `debito positivo` / `debito da ridurre` / `debito non accettabile`, con data di revisione e soglia di uscita; se cambiato: livello della regola, chi ha deciso, motivo |
 | Step 7 — Ritorno | Basso · medio · alto, metrica principale, baseline, soglia · bilancio lean `migliora` / `neutro` / `peggiora`, bisogni indiretti creati e tolti, Unused Talent oggi e dopo · contributo al DLI per dimensione, previsto o misurato |
 | Step 8 — Impatto | Basso · medio · alto, azioni per le persone |
 | Step 9 — Verdetto e modello | Per ogni parte: `procedi` / `rimuovi i blocchi` / `procedi in debito` / `sconsigliata` · interazione × dove gira × sourcing, alternative scartate |
-| Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito, con livello di deroga, chi ha firmato, data di fine e soglia di stop |
+| Step 10 — Roadmap | Per ogni parte: piano di sblocco, gradini di adozione, o motivo, alternativa e condizione per riaprire · piano anti lock-in, se richiesto · piano di rientro, se si procede in debito, con evento, what-if, traiettoria attesa del DLI, livello di deroga, chi ha proposto, chi ha firmato, data di fine e soglia di stop |
 
 ---
 
@@ -788,6 +844,7 @@ peggio (Step 7). Così il risultato dell'AI si confronta con quello di qualunque
 | **Risparmio sui token** | Le persone fanno a mano compiti ripetitivi perché l'AI costa troppo | Prova di sostenibilità (Step 5): modello più piccolo, regola fissa, meno passaggi |
 | **Conoscenza in una testa sola** | Solo un esperto sa fare o controllare il lavoro | Lock-in interno (Step 6): standard e seconda persona autonoma |
 | **Memoria prigioniera** | Regole e memoria vivono solo dentro lo strumento | Ruleset e memoria fuori dal modello e dallo strumento (Step 10) |
+| **Chi propone si approva da solo** | La stessa persona propone e firma il debito | Chi firma non è chi propone (Step 9) |
 | **Urgenza senza prova** | "Lo fanno tutti" basta per partire | Condizioni dell'adozione in debito (Step 9) |
 | **Debito senza rientro** | L'adozione in debito non ha scadenze o budget | Piano di rientro (Step 10); senza, non si parte |
 | **Media che nasconde** | Un solo livello per tutto il processo | Famiglie di casi e profilo dei fattori (Step 1) |

@@ -1151,7 +1151,7 @@ Il DLF si applica a 4 operational tracks specialistici (12.1-12.4) e a 1 transve
 
 **Legge Zero:** non partire dall'AI per cercare un problema da risolvere. Parti dal processo, identifica il muda, semplifica, e solo dopo valuta se l'AI accelera. Se l'obiettivo è una nuova opportunità, parti da ciò che vuoi rendere possibile e disegna il processo semplice da subito. Per l'AI la Legge Zero vale nella sua versione più severa. L'AI mal applicata produce infatti risultati che assomigliano a un successo (output prodotto, automazione visibile), mentre amplifica la complessità sottostante.
 
-**Eccezione: l'adozione in debito.** A volte i concorrenti si muovono e aspettare mette a rischio la presenza sul mercato. In questo caso si può partire anche senza essere pronti. Si accettano debito e inefficienza iniziali, perché costano meno dell'uscita dal mercato. Servono una minaccia provata, un perimetro limitato, un budget, la firma della direzione e un piano di rientro con scadenze. Per le deroghe più rischiose serve un organo decisionale che accetta il rischio per iscritto e attiva un monitoraggio stringente su prestazioni e rientro. Leggi, contratti e diritti delle persone non si derogano. La Legge Zero non è cancellata: è rimandata, con una data (AI Readiness Assessment, Step 9 e 10).
+**Eccezione: l'adozione in debito.** A volte un evento obbliga a muoversi prima di essere pronti: i concorrenti avanzano, una persona cruciale va via, un fornitore chiude. Si accettano debito e inefficienza iniziali, se costano meno di aspettare. Servono un evento provato, un what-if che giustifica il debito, un perimetro limitato, un budget, la firma della direzione e un piano di rientro con scadenze. Chi firma non è chi propone. Per le deroghe più rischiose serve un organo decisionale che accetta il rischio per iscritto e attiva un monitoraggio stringente su prestazioni e rientro. Leggi, contratti e diritti delle persone non si derogano. La Legge Zero non è cancellata: è rimandata, con una data (AI Readiness Assessment, Step 9 e 10).
 
 **Catena cliente-fornitore interno:** data → preprocessing → modello → output → validazione umana → uso operativo. Ogni step è cliente del precedente. Dati sporchi (step 1) generano bisogni indiretti a cascata lungo tutta la catena. Sono validazione manuale, gestione delle eccezioni, training continuo agli utenti che imparano a "non fidarsi dell'AI".
 
@@ -1184,7 +1184,7 @@ Per ogni punto chiediti quale limite ferma il risultato. Se il processo esiste, 
 
 Tra più candidati, parti dai pochi con l'effetto maggiore (Pareto). La massima leva è l'AI sul bottleneck, se l'attività bottleneck è cognitiva e ripetibile. Applica il Pillar 5 (Jidoka digitale): monitoring real-time dell'output AI, anomaly detection sulla qualità delle risposte, stop-the-line automatico quando l'output devia dai pattern attesi. Dichiara i ruoli della persona nel giro e l'andon con cui l'AI la chiama (Sez 9.1). Tieni regole e memoria fuori dal modello e dallo strumento, in formati aperti: così puoi cambiare l'uno o l'altro.
 
-**KAIZEN:** misura l'impatto reale dell'AI su metriche concrete e il suo contributo al DLI: DLI dopo l'adozione meno DLI prima. La formula del DLI non cambia. Itera ogni 2 settimane.
+**KAIZEN:** misura l'impatto reale dell'AI su metriche concrete e il suo contributo al DLI: DLI dopo l'adozione meno DLI prima. La formula del DLI non cambia. Leggi sempre i componenti: vicino alla perfezione l'indice diventa asintotico e si muove poco. Itera ogni 2 settimane.
 
 ## 12.5 Digital Transformation Programs
 
