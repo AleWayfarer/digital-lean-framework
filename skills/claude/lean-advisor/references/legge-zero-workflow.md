@@ -1,7 +1,6 @@
 ---
 asset: legge-zero-workflow
 version: 2.2
-status: bozza
 compatible-with: DLF v2.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0

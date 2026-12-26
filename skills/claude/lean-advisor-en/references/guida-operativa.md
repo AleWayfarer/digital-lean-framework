@@ -1,6 +1,6 @@
 # Digital Lean Framework — Guida Operativa
 
-**Versione 1.5 (bozza)** · Dicembre 2026 · Allineata a DLF v2.5 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
+**Versione 1.5** · Dicembre 2026 · Allineata a DLF v2.5 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
 
 *Meno complessità, più risultati.* — Il manuale che spiega come applicare il DLF.
 
@@ -1100,7 +1100,7 @@ Questa sezione contiene le guide rapide per applicare il DLF v2.5 ai 4 operation
 | **Quadrante target tipico** | Dipende dall'use case; tipicamente Oceano per AI critica, Isole per AI ad alto volume e basso valore unitario |
 | **Bottleneck tipico** | Step cognitivo ripetibile non automatizzato. Se l'AI non agisce sul bottleneck, non muove il throughput. Per un'opportunità nuova: il limite che oggi la rende impossibile |
 | **Persona nel giro** | Cinque ruoli: indirizza, decide, valida, interviene, migliora. Per "interviene" dichiara l'andon: segnale, stop, chi risponde, tempo di risposta, apprendimento |
-| **Primo passo** | Scegli lo scopo: accelerare un processo o aprire un'opportunità. Mappa i candidati nei quattro punti di "Dove cercare" e scegli con il Pareto. Identifica il bottleneck o il limite. Semplifica il processo PRIMA di introdurre l'AI. Esegui l'AI Readiness Assessment (bozza) sul processo. Avvia un pilota su 1-2 use case |
+| **Primo passo** | Scegli lo scopo: accelerare un processo o aprire un'opportunità. Mappa i candidati nei quattro punti di "Dove cercare" e scegli con il Pareto. Identifica il bottleneck o il limite. Semplifica il processo PRIMA di introdurre l'AI. Esegui l'AI Readiness Assessment sul processo. Avvia un pilota su 1-2 use case |
 | **Metrica chiave** | Impatto reale dell'AI su metriche concrete vs aspettative; contributo al DLI (DLI dopo meno DLI prima) |
 | **Se non puoi aspettare** | Adozione in debito: solo con un evento provato (mercato, persona cruciale, fornitore, volumi, regole), what-if, perimetro limitato, budget, firma di chi non ha proposto e piano di rientro (AI Readiness Assessment, Step 9 e 10) |
 
@@ -1138,7 +1138,7 @@ Le modalità sono 5. La Matrice di Efficienza, la catena interna, la frontiera r
 | **4. Legge Zero** | Stai per scegliere una tecnologia o metodologia | Guida nel workflow a 3 percorsi, con check su bisogni diretti | Decision Record strutturato |
 | **5. DLI Calculator** | Hai i dati e vuoi calcolare il DLI | Raccoglie dati, calcola, interpreta. Raccoglie WIP/bottleneck/variabilità per orientare lo Step 5. Raccoglie anche quadrante attuale e target per il layer matrice | DLI Scorecard + leve fisiche + posizionamento matrice |
 
-**Percorso AI Readiness (bozza).** Per il track AI Adoption il Lean Advisor guida anche l'AI Readiness Assessment. È un percorso di track, non una sesta modalità. Propone un verdetto per ogni parte del processo, una roadmap e una decisione sul lock-in.
+**Percorso AI Readiness.** Per il track AI Adoption il Lean Advisor guida anche l'AI Readiness Assessment. È un percorso di track, non una sesta modalità. Propone un verdetto per ogni parte del processo, una roadmap e una decisione sul lock-in.
 
 ## 7.2 Come iniziare una sessione
 

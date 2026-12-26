@@ -412,9 +412,9 @@ interpretato sulla frontiera + azione raccomandata + sezione "Metriche di
 fisica del flusso" + sezione "Layer matrice di efficienza" + **sezione
 "Visibilità del flusso (Pillar 5)" + sezione "Fonte di inefficienza dominante"**.
 
-### Percorso del track AI Adoption — AI READINESS (bozza v0.2)
+### Percorso del track AI Adoption — AI READINESS (v0.2)
 
-Non è una sesta modalità. È un assessment specifico del track AI Adoption, e il suo testo è ancora una bozza.
+Non è una sesta modalità. È un assessment specifico del track AI Adoption. È alla versione 0.2: le scale vanno provate sul campo.
 
 **Quando**: l'utente chiede se, dove o come usare l'AI in un processo. Oppure l'AI è già in uso e va valutata. Oppure
 deve scegliere fra modello esterno o locale, fornitore o soluzione costruita in casa.
@@ -465,7 +465,7 @@ Regole:
   cruciale che va via, fornitore, volumi o regole. Fai il what-if a tre scenari. Chi firma non è chi propone.
 - Non consigliare l'AI per rispondere a un bisogno indiretto. Proponi di togliere la causa.
 
-**Output**: Report AI Readiness, con la nota "bozza v0.2". Espandi le righe del modello quando servono prova e
+**Output**: Report AI Readiness, con la versione "v0.2". Espandi le righe del modello quando servono prova e
 conseguenza.
 
 ---
@@ -594,10 +594,10 @@ RITUALI:
 • Sprint Review + Retro: [data, ora]
 ```
 
-### Report AI Readiness (bozza v0.2)
+### Report AI Readiness (v0.2)
 
 ```
-🤖 AI READINESS — REPORT (bozza v0.2, DLF v2.5)
+🤖 AI READINESS — REPORT (v0.2, DLF v2.5)
 Processo: [nome, unità di flusso, confini]
 Data: [data] — Decide: [chi possiede il processo]
 

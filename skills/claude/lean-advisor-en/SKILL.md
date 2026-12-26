@@ -423,9 +423,9 @@ interpreted on the frontier + recommended action + sections "Flow physics
 metrics", "Efficiency matrix layer", "Flow visibility (Pillar 5)", "Dominant
 source of inefficiency".
 
-### AI Adoption track path — AI READINESS (draft v0.2)
+### AI Adoption track path — AI READINESS (v0.2)
 
-This is not a sixth mode. It is a specific assessment of the AI Adoption track, and its text is still a draft.
+This is not a sixth mode. It is a specific assessment of the AI Adoption track. It is at version 0.2: the scales still need field tests.
 
 **When**: the user asks if, where or how to use AI in a process. Or AI is already in use and must be assessed. Or the
 user must choose between an external or local model, a vendor or an in-house solution.
@@ -478,7 +478,7 @@ Rules:
   proposes.
 - Do not recommend AI to answer an indirect need. Propose to remove the cause.
 
-**Output**: AI Readiness Report, with the note "draft v0.2". Expand the template lines when evidence and
+**Output**: AI Readiness Report, with the version "v0.2". Expand the template lines when evidence and
 consequence are needed.
 
 ---
@@ -607,10 +607,10 @@ RITUALS:
 • Sprint Review + Retro: [date, time]
 ```
 
-### AI Readiness Report (draft v0.2)
+### AI Readiness Report (v0.2)
 
 ```
-🤖 AI READINESS — REPORT (draft v0.2, DLF v2.5)
+🤖 AI READINESS — REPORT (v0.2, DLF v2.5)
 Process: [name, flow unit, boundaries]
 Date: [date] — Decision owner: [who owns the process]
 

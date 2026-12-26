@@ -2,19 +2,19 @@
 
 Versioning: the master framework drives the baseline version. Each operational asset carries its own version and declares the master version it is compatible with.
 
-## DLF v2.5 — draft, not released yet
+## DLF v2.5 — December 2026
 
-Draft for the author's review. It becomes a release only when the author approves it. The last stable version is DLF v2.4 (release v2.4.1).
+Approved by the author on 2026-12-26. The previous version is DLF v2.4 (release v2.4.1).
 
 | Asset | Version | Was | Compatible with |
 |---|---|---|---|
-| Digital Lean Framework (master) | 2.5 (draft) | 2.4 | — |
-| Operating Guide | 1.5 (draft) | 1.4 | DLF v2.5 |
-| DLI Assessment | 2.5 (draft) | 2.4 | DLF v2.5 · Operating Guide v1.5 |
-| Muda Checklist | 2.4 (draft) | 2.3 | DLF v2.5 |
-| Sprint Kaizen | 2.3 (draft) | 2.2 | DLF v2.5 |
-| Law Zero Workflow | 2.2 (draft) | 2.1 | DLF v2.5 |
-| AI Readiness Assessment | 0.2 (draft) | 0.1 | DLF v2.5 · Operating Guide v1.5 |
+| Digital Lean Framework (master) | 2.5 | 2.4 | — |
+| Operating Guide | 1.5 | 1.4 | DLF v2.5 |
+| DLI Assessment | 2.5 | 2.4 | DLF v2.5 · Operating Guide v1.5 |
+| Muda Checklist | 2.4 | 2.3 | DLF v2.5 |
+| Sprint Kaizen | 2.3 | 2.2 | DLF v2.5 |
+| Law Zero Workflow | 2.2 | 2.1 | DLF v2.5 |
+| AI Readiness Assessment | 0.2 | 0.1 | DLF v2.5 · Operating Guide v1.5 |
 | Lean Advisor skill (Claude, Gemini; IT and EN) | — | — | DLF v2.5 |
 
 **Changed**
@@ -74,7 +74,7 @@ Draft for the author's review. It becomes a release only when the author approve
 **Not updated yet**
 
 - The PDF editions in `pdf/it/` still hold the v2.4 texts.
-- `CITATION.cff` still points to v2.4, the last stable version.
+- `CITATION.cff` still points to v2.4, until the v2.5 release is created.
 
 **Already published after v2.4.1**
 

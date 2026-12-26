@@ -1,7 +1,6 @@
 ---
 asset: muda-checklist
 version: 2.4
-status: bozza
 compatible-with: DLF v2.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
@@ -13,7 +12,7 @@ Guida operativa per l'assessment dei 9 Muda Digitali del DLF (muda: spreco). Per
 domande diagnostiche, segnali, scoring 0-3, metriche quantitative, **bisogno indiretto associato**, **fonte di
 inefficienza tipica**.
 
-**Cosa cambia in v2.4** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretto l'ordine di Motion e
+**Cosa cambia in v2.4**: testo riscritto con le regole di linguaggio del DLF. Corretto l'ordine di Motion e
 Transport nella mappatura muda → fonte. Punteggi, domande e metriche non cambiano. La storia delle versioni è nel
 [CHANGELOG](../../CHANGELOG.md).
 

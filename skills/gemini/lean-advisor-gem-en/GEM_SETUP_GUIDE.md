@@ -15,7 +15,7 @@ lean-advisor-gem-en/
     ├── muda-checklist.md             (canonical Italian text)
     ├── sprint-kaizen.md              (canonical Italian text)
     ├── legge-zero-workflow.md        (canonical Italian text)
-    └── ai-readiness-assessment.md    (canonical Italian text, draft v0.2)
+    └── ai-readiness-assessment.md    (canonical Italian text, v0.2)
 ```
 
 The Gem answers in English and renders the Italian canonical texts through `terminology-en.md`.

@@ -1,6 +1,6 @@
 # Digital Lean Framework — Pillar e Principi Operativi
 
-**Versione 2.5 (bozza)** · Dicembre 2026 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
+**Versione 2.5** · Dicembre 2026 · Autore: [Alessio Setaro](https://www.linkedin.com/in/alessiosetaro/)
 
 *Meno complessità, più risultati.*
 
@@ -172,9 +172,9 @@ La **Guida Operativa DLF** è il "come fare": traduce i pillar e i principi del 
 
 - la checklist completa dei muda.
 
-**Documenti satellite:** *muda-checklist*, *assessment-dli*, *sprint-kaizen*, *legge-zero-workflow*. Completano il toolkit operativo. In bozza: *ai-readiness-assessment*, per il track AI Adoption.
+**Documenti satellite:** *muda-checklist*, *assessment-dli*, *sprint-kaizen*, *legge-zero-workflow*. Completano il toolkit operativo. Per il track AI Adoption c'è anche *ai-readiness-assessment*.
 
-**Skill digitale.** La **skill Lean Advisor** è l'advisor digitale del framework. In dialogo guidato con il practitioner, conduce assessment DLI, muda scan (ricerca dei muda), sprint planning e percorsi della Legge Zero. Guida anche il percorso AI Readiness, ancora in bozza. È il framework reso interattivo: si usa in tempo reale durante un assessment o uno sprint.
+**Skill digitale.** La **skill Lean Advisor** è l'advisor digitale del framework. In dialogo guidato con il practitioner, conduce assessment DLI, muda scan (ricerca dei muda), sprint planning e percorsi della Legge Zero. Guida anche il percorso AI Readiness. È il framework reso interattivo: si usa in tempo reale durante un assessment o uno sprint.
 
 **Separazione di ruoli: il framework definisce i principi, la guida operativa li applica.** Il DLF (questo documento) stabilisce cosa il framework *è*: valori, pillar, principi, metriche, lente diagnostica. La Guida Operativa stabilisce come si *applica*: workflow, step, template, checklist.
 

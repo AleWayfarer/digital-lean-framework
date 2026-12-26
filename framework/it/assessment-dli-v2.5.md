@@ -1,7 +1,6 @@
 ---
 asset: assessment-dli
 version: 2.5
-status: bozza
 compatible-with: DLF v2.5 · Guida Operativa v1.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
@@ -16,7 +15,7 @@ gli step in ordine. Non saltarne nessuno in silenzio: se uno step non serve, scr
 prove restano uguali per tutti. Soglie, priorità e azioni sono indicazioni: puoi scegliere altro, se scrivi fatto, motivo,
 rischio accettato e segnale di revisione (DLF Sez 3.3). Un dato incerto è un'ipotesi con una fascia, non un blocco.
 
-**Cosa cambia in v2.5** (bozza): testo riscritto con le regole di linguaggio del DLF. Corretti i numeri di quattro muda
+**Cosa cambia in v2.5**: testo riscritto con le regole di linguaggio del DLF. Corretti i numeri di quattro muda
 nella mappa muda → fonte dello Step 3. Step 0-6, formula del DLI e soglie non
 cambiano. Soglie e priorità sono dichiarate come indicazioni. La storia delle versioni è nel
 [CHANGELOG](../../CHANGELOG.md).

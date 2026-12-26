@@ -15,7 +15,7 @@ lean-advisor-gem/
     ├── muda-checklist.md
     ├── sprint-kaizen.md
     ├── legge-zero-workflow.md
-    ├── ai-readiness-assessment.md            (bozza v0.2)
+    ├── ai-readiness-assessment.md            (v0.2)
     └── guida-operativa.md
 ```
 

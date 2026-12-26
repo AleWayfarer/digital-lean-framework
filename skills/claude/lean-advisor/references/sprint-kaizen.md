@@ -1,7 +1,6 @@
 ---
 asset: sprint-kaizen
 version: 2.3
-status: bozza
 compatible-with: DLF v2.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
@@ -12,7 +11,7 @@ license: CC BY-NC-ND 4.0
 Il miglioramento non è un progetto — è un'abitudine.
 Il DLF struttura il Kaizen (miglioramento continuo) in sprint di 2 settimane con rituali definiti.
 
-**Cosa cambia in v2.3** (bozza): testo riscritto con le regole di linguaggio del DLF. Rituali e metriche non cambiano. Il
+**Cosa cambia in v2.3**: testo riscritto con le regole di linguaggio del DLF. Rituali e metriche non cambiano. Il
 planning dichiara anche leva fisica e movimento sulla matrice. La retrospettiva include il Lean Test. Erano già nel DLF e
 nella Guida Operativa. La storia delle versioni è nel [CHANGELOG](https://github.com/AleWayfarer/digital-lean-framework/blob/main/CHANGELOG.md).
 

@@ -1,13 +1,12 @@
 ---
 asset: ai-readiness-assessment
 version: 0.2
-status: bozza
 compatible-with: DLF v2.5 · Guida Operativa v1.5
 author: Alessio Setaro
 license: CC BY-NC-ND 4.0
 ---
 
-# AI Readiness Assessment — Bozza (v0.2)
+# AI Readiness Assessment (v0.2)
 
 Asset operativo del track **AI Adoption** del DLF. Serve a rispondere a due domande su **un processo**:
 
@@ -15,7 +14,7 @@ Asset operativo del track **AI Adoption** del DLF. Serve a rispondere a due doma
 2. **Qual è il modello di applicazione dell'AI più adatto?** Conversazionale, AI in un passo del flusso, agentico;
    modello di frontiera o locale; fornitore esterno o soluzione costruita in casa. E con quale roadmap ci si arriva.
 
-> **Stato: bozza v0.2.** Il percorso e le scale sono una prima proposta, da provare sul campo prima di diventare
+> **Versione 0.2.** Il percorso e le scale sono una prima proposta, da provare sul campo prima di diventare
 > stabili. Non c'è un indice AI: la v0.2 produce un **profilo** per dimensione, una decisione motivata e il
 > contributo dell'AI al DLI (vedi "Nessun indice AI: il contributo al DLI").
 
