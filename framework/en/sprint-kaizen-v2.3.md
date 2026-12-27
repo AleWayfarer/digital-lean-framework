@@ -100,7 +100,8 @@ For each intervention:
 - "Where is the flow dashboard for this sprint? (Link, dashboard, physical board)"
 - "Which anomaly detection threshold is active? On which metric (WIP, throughput time, throughput)?"
 - "If none of the interventions moves a quality gate (quality check) from 'downstream' to 'built-in', why?"
-- If there is no flow dashboard, normally the first intervention of the sprint is to introduce it. If the case is urgent, the
+- If there is no flow dashboard, normally the first action of the sprint is to introduce it. It comes before the three
+  interventions and does not count as one of them. If the case is urgent, the
   minimum visibility is enough (principle 6). *Sprint without flow visibility = blind JIT.*
 
 ### Sprint Planning Output:

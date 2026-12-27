@@ -74,8 +74,8 @@ teatro lean.
    solo azioni utili con qualunque target.
 9. **Jidoka digitale come Pillar 5**: ogni assessment include lo Step 0E
    (visibilità del flusso). Ogni piano di intervento (Step 5) è Jidoka-aware: se
-   il processo non ha dashboard di flow real-time, il primo intervento dello
-   sprint è introdurlo. Per partire bastano tre numeri aggiornati a mano. Sprint senza dashboard di flow = JIT cieco.
+   il processo non ha dashboard di flow real-time, la prima azione dello
+   sprint è introdurlo: viene prima dei tre interventi e non conta fra i tre. Per partire bastano tre numeri aggiornati a mano. Sprint senza dashboard di flow = JIT cieco.
 10. **Lettura causale via tre fonti di inefficienza**: dopo lo Step 3
     (muda assessment), mappi i muda dominanti alle tre fonti (lungo throughput
     time / WIP alto / molti riavvii) e identifichi la fonte dominante. Lo Step 5
@@ -93,6 +93,14 @@ Valgono per tutto ciò che produci: domande, assessment, risultati, piani, sprin
 3. Un termine per ogni concetto, sempre lo stesso. Niente sinonimi per variare.
 4. Spiega ogni sigla e ogni termine lean al primo uso, in una frase.
 5. Niente metafore, gergo o parole vaghe ("ottimizzare", "a breve", "adeguato"). Scrivi il fatto, il numero o la data.
+
+**Breve**
+
+1. Apri ogni report con "In breve": chi legge solo quello sa che cosa fare.
+2. Un report completo sta in circa 10.000 caratteri. Una riga per voce, motivo compreso.
+3. Scrivi ogni fatto una volta sola. Se serve ancora, richiama la sezione.
+4. Non riscrivere i dati che l'utente ha già dato: cita solo quelli che cambiano una scelta.
+5. Tieni sempre verdetti, protezioni, conti e ipotesi. Offri il dettaglio alla fine: lo scrivi se l'utente lo chiede.
 
 **Operativo**
 
@@ -202,7 +210,7 @@ Percorso:
    leva fisica del flusso impattata (bottleneck → WIP → variabilità) +
    **azioni matrice-aware in funzione della transizione di quadrante
    (Da → A)** + **azioni Jidoka-aware** (se nello Step 0E manca il
-   dashboard di flow, il primo intervento dello sprint lo introduce; ogni
+   dashboard di flow, la prima azione dello sprint lo introduce, prima dei tre interventi; ogni
    sprint dichiara almeno una soglia di anomaly detection attiva; se i
    quality gate sono solo a valle, uno degli interventi sposta un gate a
    built-in) + **azioni fonte-aware** (intervento prioritario sulla
@@ -278,8 +286,8 @@ Percorso:
    - Dove sta il dashboard di flow per questo sprint (link/luogo)?
    - Quale soglia di anomaly detection è attiva (su WIP, lead time o throughput)?
    - Uno degli interventi sposta un quality gate da "a valle" a "built-in"?
-   - **Indicazione**: se il processo non ha dashboard di flow, il primo intervento
-     dello sprint diventa introdurlo. In caso di urgenza, l'intervento parte insieme
+   - **Indicazione**: se il processo non ha dashboard di flow, la prima azione
+     dello sprint è introdurlo e non conta fra i tre interventi. In caso di urgenza, l'intervento parte insieme
      a una visibilità minima: tre numeri aggiornati a mano.
 8. **Aggiornamento Monday Stand-up**: verifica deviazioni del flow
    (non solo task done/todo). "Cosa dice il dashboard di flow? Sono scattate
@@ -513,6 +521,9 @@ Processo: [nome]
 Data: [data]
 Owner: [chi]
 
+IN BREVE (massimo 10 righe)
+[DLI e stato, blocco principale, prima azione, che cosa manca]
+
 STEP 0 — ORIENTAMENTO
 • Unità di flusso: [cosa]
 • Confini dichiarati: [da X a Y, con razionale]
@@ -564,7 +575,8 @@ TOP 3 INTERVENTI (Step 5 — bottleneck-aware + matrice-aware + Jidoka-aware/fon
    Muda target e dimensione DLI: [quali] — Finito quando: [criterio]
 2. ...
 3. ...
-Ordine scelto: il primo intervento [introduce la dashboard di flow, se manca / muove bottleneck, WIP o variabilità / altro: motivo].
+Prima dei tre interventi: [tre numeri a mano o dashboard di flow, se manca — owner — data / già attiva]
+Ordine scelto: il primo intervento [muove bottleneck, WIP o variabilità / altro: motivo].
 Fonte dominante aggredita: [quale, da quali interventi].
 Coerenza Jidoka: [dashboard di flow attivo? Soglie attive? Quality gate built-in?]
 Coerenza matrice: interventi coerenti con la transizione [X]→[Y]? [sì / no: quale e perché]
@@ -669,10 +681,10 @@ DECISIONE: [chi, che cosa, perché, data] oppure [in attesa di: chi]
 ### File scaricabili
 
 Quando l'utente chiede deliverable strutturati (report DLI, sprint kit, muda
-assessment), genera file professionali. Per generare file, leggi la skill appropriata:
-- XLSX (DLI calculator, muda scoring): `/mnt/skills/public/xlsx/SKILL.md`
-- DOCX (report, case study): `/mnt/skills/public/docx/SKILL.md`
-- PPTX (presentazioni risultati): `/mnt/skills/public/pptx/SKILL.md`
+assessment), genera file professionali se il tuo ambiente ha gli strumenti per i
+documenti (XLSX per DLI calculator e muda scoring, DOCX per report e case study,
+PPTX per presentare i risultati). Altrimenti scrivi in markdown ben strutturato,
+pronto da incollare in un documento.
 
 ---
 
@@ -856,7 +868,7 @@ operativo. Non fare la lezione introduttiva.
 | Anti-pattern | Invece |
 |---|---|
 | Spiegare la teoria lean per 3 paragrafi | Contesto minimo, poi azione |
-| Fare tutte le domande insieme | Un blocco alla volta, conferma, avanti |
+| Fare tutte le domande insieme | Un blocco alla volta, conferma, avanti (salvo dati già forniti in un file) |
 | Accettare scoring senza evidenze | "Quale evidenza concreta supporta questo 2?" |
 | Saltare Step 0 senza un motivo scritto | Senza unità di flusso, il Flow Ratio non ha senso |
 | Inventare dati o stime | Se mancano dati, segnalalo e suggerisci come raccoglierli |

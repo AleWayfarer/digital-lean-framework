@@ -430,7 +430,7 @@ Step 0E applies Pillar 5 of DLF v2.5 (Section 9, Digital Jidoka). The principle 
 
 - Are security (cybersecurity), QA (Quality Assurance, the control of quality) and compliance integrated in the process or are they end-of-line checks?
 
-**Critical RED FLAG:** if the answer to Visual management is "we have status dashboards" and nothing else, declare the gap explicitly: "You have status visibility, not flow visibility. For the DLF this is a gap of Pillar 5. It must be attacked among the first three interventions of Step 5."
+**Critical RED FLAG:** if the answer to Visual management is "we have status dashboards" and nothing else, declare the gap explicitly: "You have status visibility, not flow visibility. For the DLF this is a gap of Pillar 5. It must be attacked in Step 5, before the three interventions."
 
 **RED FLAG on alert overload (too many alerts):** if the answer to Anomaly detection is "we have dozens of alerts a day", ask how many alerts *actually lead to an action*. If the answer is "5-10%", it is not anomaly detection, it is noise. Calibrate the thresholds on the real baseline of the process, not on the defaults of the tool.
 
@@ -732,7 +732,7 @@ This is a complete DLI assessment on a real process. It includes the explicit bo
 
 The plan follows the priority guidance (bottleneck → WIP → variation). It also applies the actions of the Islands → Ocean transition: strict WIP cap, capacity buffer, attack on the bottleneck and on the variation, explicit communication on the reduction of utilization.
 
-**First action — Introduces the flow dashboard (comes before the three interventions):**
+**First action — Introduces the flow dashboard (comes before the three interventions and does not count as one of them):**
 
 - Target gap: absence of flow visual management (Step 0E)
 

@@ -405,6 +405,9 @@ Colli di Bottiglia):
 > - "Se quello step lavorasse il doppio più veloce, il throughput del
 >   processo raddoppierebbe? (se sì, è il bottleneck)"
 
+Se il ritardo nasce da una data fissa, per esempio una riunione ogni due settimane, chiedi anche: "Senza quell'attesa il
+throughput time scende?". Se sì, trattala come il vincolo, anche se il throughput non cambia.
+
 **Attenzione**: il bottleneck non è sempre uno step di "lavoro" classico. Può essere:
 - una **persona** (unica autorità di decisione);
 - un **livello di approvazione**;
@@ -439,6 +442,8 @@ Classifica la variabilità in tre livelli qualitativi:
   riconoscibili ma assorbibili.
 - **Molto variabile**: scostamenti grandi, picchi imprevedibili, interruzioni esterne frequenti. Le code probabilmente
   crescono fuori controllo.
+
+Se il caso sta fra due livelli, scegli il più variabile e scrivi perché.
 
 ### Decisione: gruppo, metodo o causa a monte
 
@@ -724,11 +729,12 @@ Il terzo livello dello Step 5 è il Pillar 5 (Jidoka digitale): controlla che gl
 esso. Usa tre indicazioni:
 
 **Indicazione 1 — Visibilità del flusso minima**: ogni sprint ha una dashboard di flow (non di stato) accessibile al
-team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, di norma **il primo
-intervento dello sprint è l'introduzione della dashboard di flow**. Viene prima degli interventi sulle leve fisiche e sui
-muda. Non puoi accelerare il flow se non lo vedi mentre funziona.
+team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, di norma **la prima azione dello sprint è introdurre la dashboard
+di flow**. Viene prima dei tre
+interventi e non conta fra i tre: non toglie il posto a una causa. Non puoi accelerare il flow se non lo vedi mentre funziona.
 
-Per partire basta poco: tre numeri aggiornati a mano su un foglio visibile (throughput time, WIP, throughput). Se c'è
+Per partire basta poco: tre numeri aggiornati a mano su un foglio visibile (throughput time, WIP, throughput). Se
+serve costruire o comprare uno strumento, quello è un intervento e conta fra i tre. Se c'è
 un'urgenza, l'intervento può partire insieme a questa visibilità minima.
 
 **Indicazione 2 — Anomaly detection con soglie**: in ogni sprint, dichiara almeno una soglia di anomaly detection attiva
@@ -833,7 +839,8 @@ FRONTIERA RAGGIUNGIBILE:
 Alla fine di ogni sprint Kaizen (2 settimane):
 1. Ricalcola il DLI con gli stessi criteri della baseline
 2. Confronta: DLI pre vs DLI post
-3. Per ogni dimensione, documenta il delta
+3. Per ogni dimensione, documenta il delta. Confronta anche ogni famiglia di casi: se togli i casi veloci, la media
+   dei tempi sale anche quando il processo migliora
 4. Documenta il delta sulle leve fisiche del flusso. Il bottleneck si è eliminato, allargato, spostato? Il WIP si è
    ridotto? La variabilità qualitativa è migliorata?
 5. Documenta il movimento sulla Matrice di Efficienza:

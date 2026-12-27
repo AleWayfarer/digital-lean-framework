@@ -244,7 +244,8 @@ Eventi da considerare sempre:
 - i volumi crescono più della capacità;
 - cambia una regola o una legge.
 
-Per ogni voce in "Riduci", "Agisci subito" o "Prepara un piano" scrivi l'azione, chi la fa e la data. Per il lock-in usa
+Per ogni voce in "Riduci", "Agisci subito" o "Prepara un piano" scrivi l'azione, chi la fa e la data. Se la probabilità non è nota, usa la riga "Media",
+scrivi `non valutato` e chi può dirlo. Se un evento non riguarda il processo, scrivi `non pertinente`. Per il lock-in usa
 gli scenari e la scala dello Step 6.
 
 ### La persona nel giro (human in the loop)
@@ -341,7 +342,8 @@ fissa o meno passaggi.
 | Competenze | Quali competenze si perdono se l'AI fa il lavoro (rischio di de-skilling)? |
 | Senso del lavoro | Il ruolo resta riconoscibile e con un valore che la persona sente suo? |
 
-**Esito:** costo economico stimato (con fascia di incertezza), prova di sostenibilità superata o no, e costo umano (basso, medio, alto) con la motivazione.
+**Esito:** costo economico stimato (con fascia di incertezza), prova di sostenibilità superata o no, e costo umano con la motivazione: basso se nessun fattore
+peggiora, medio se almeno uno peggiora ma un'azione con una data lo recupera, alto se almeno uno peggiora e non c'è un'azione che lo recupera.
 Un costo umano alto non è un veto, ma entra nello Step 8 e nella roadmap.
 
 ---
@@ -382,6 +384,7 @@ Se gli esperti non lavorano con uno standard, il turnover porta via la conoscenz
 warning Metodo è acceso, valuta sempre questi fattori.
 
 **Come si ricava il livello**, per ciascuno dei due: alto se almeno un fattore è a 3, medio se il massimo è 2, basso se nessuno supera 1.
+Se un fattore non è noto, chiedi il dato al fornitore: finché manca, il livello è almeno medio e la decisione è `debito da ridurre`.
 Il livello si può cambiare motivandolo ("Decide la persona").
 
 ### Il lock-in come debito
@@ -511,6 +514,9 @@ Se l'AI è già in uso, il confronto è fra prima dell'AI e oggi. Se il dato di 
 
 ### Contributo dell'AI al DLI
 
+Un contributo negativo al DLI non cambia da solo il bilancio lean. Scrivilo fra gli argomenti contrari al verdetto e
+misuralo nel pilota.
+
 L'AI non ha un indice suo. Il suo effetto si legge nel DLI del processo, con la formula invariata:
 
 **Contributo AI = DLI dopo l'adozione − DLI prima dell'adozione**
@@ -553,7 +559,7 @@ blocca l'analisi: si scrive come ipotesi e si guarda quanto pesa. Per ogni numer
 | Campo | Contenuto |
 |---|---|
 | Natura | Lordo, netto o non noto · misura, stima o ipotesi |
-| Fascia | Valore prudente, atteso e ottimista |
+| Fascia | Valore prudente, atteso e ottimista. Se un valore non ha una fonte, scrivi `non noto` |
 | Peso | La scelta cambia tra il valore prudente e quello ottimista? |
 | Verifica | Come e quando il pilota lo misura, e chi lo fa |
 
@@ -587,7 +593,8 @@ l'approvazione ma è sotto soglia. È il caso migliore: AI immediata e senza err
 - **Decisione:** applica prima la regola. Poi avvia il pilota sui casi nuovi e sul triage. Sostituisci il Tier 1 quando
   risparmio netto, passaggi al Tier 2 e riaperture reggono per due sprint. Cosa succede alle persone è nello Step 8.
 
-**Esito:** ritorno atteso (basso, medio, alto) con metrica principale, baseline e soglia di successo; bilancio lean con i
+**Esito:** ritorno atteso (alto se supera il costo anche con i valori prudenti, medio se lo supera solo con quelli attesi,
+basso se non lo supera; se non è economico, lo motiva chi possiede il processo) con metrica principale, baseline e soglia di successo; bilancio lean con i
 bisogni indiretti creati e tolti; punteggio di Unused Talent oggi e dopo; contributo al DLI, per dimensione; what-if con lo
 scenario scelto e il punto di pareggio.
 
@@ -631,7 +638,8 @@ capire chi fa oggi il lavoro che l'AI prende:
 **Regola:** il pilota può partire mentre il piano si completa. Il gradino che toglie il lavoro alle persone interne parte
 solo quando ruolo nuovo, budget e date sono definiti.
 
-**Esito:** livello di impatto (basso, medio, alto), piano di reskill o piano di uscita dal fornitore, e le azioni per le persone che entrano nella roadmap
+**Esito:** livello di impatto (basso se cambia solo lo strumento, medio se cambiano i compiti ma non il ruolo, alto se cambia
+il ruolo o si toglie lavoro a qualcuno, anche in outsourcing), piano di reskill o piano di uscita dal fornitore, e le azioni per le persone che entrano nella roadmap
 (coinvolgimento, formazione, ruoli e responsabilità, tempi di adozione).
 
 ---

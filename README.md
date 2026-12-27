@@ -38,8 +38,8 @@ digital-lean-framework/
 ├── pdf/                     PDF editions with figures (it/, en/)
 ├── talks/                   Slides: "Lean Digital: The Next Step" (EN, 41 slides)
 ├── skills/
-│   ├── claude/              Lean Advisor skill for Claude (lean-advisor-en, lean-advisor)
-│   └── gemini/              Lean Advisor as a Gemini Gem (EN, IT)
+│   ├── claude/              Lean Advisor skill for Claude and Gemini (lean-advisor-en, lean-advisor)
+│   └── gemini/              How to install the skill in Gemini
 ├── CHANGELOG.md · CITATION.cff · LICENSE.md
 ```
 
@@ -65,7 +65,7 @@ Slides: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step
 
 The Lean Advisor is an operational AI companion that walks a practitioner through a DLI assessment, a muda scan, a Sprint Kaizen, a Law Zero decision, or a DLI calculation, one step at a time and always against the framework text.
 
-Available in English and Italian, for Claude (custom skill) and Gemini (Gem). Install instructions in [skills/README.md](skills/README.md).
+Available in English and Italian, as one skill for Claude and Gemini. Install instructions in [skills/README.md](skills/README.md).
 
 
 ## License

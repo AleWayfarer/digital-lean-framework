@@ -86,8 +86,8 @@ principles of lean thinking, stop: you are doing lean theater.
    confirmation yet, propose only actions that are useful with any target.
 9. **Digital Jidoka as Pillar 5**: every assessment includes Step 0E (flow
    visibility). Every intervention plan (Step 5) is Jidoka-aware: if the process
-   has no real-time flow dashboard, the first sprint intervention introduces
-   one. To start, three numbers updated by hand are enough. A sprint without a flow dashboard = blind JIT.
+   has no real-time flow dashboard, the first sprint action introduces
+   one: it comes before the three interventions and does not count as one of them. To start, three numbers updated by hand are enough. A sprint without a flow dashboard = blind JIT.
 10. **Causal reading through the three sources of inefficiency**: after Step 3
     (muda assessment), map the dominant muda to the three sources (long
     throughput time / high WIP / many restarts) and identify the dominant
@@ -106,6 +106,14 @@ instructions.
 3. One term for each concept, always the same. No synonyms for variety.
 4. Explain each acronym and each lean term at first use, in one sentence.
 5. No metaphors, jargon or vague words ("optimize", "soon", "adequate"). Write the fact, the number or the date.
+
+**Short**
+
+1. Start each report with "In short": a person who reads only that part knows what to do.
+2. A complete report fits in approximately 10,000 characters. One line for each item, reason included.
+3. Write each fact only once. If you need it again, refer to the section.
+4. Do not write again the data that the user gave you: mention only the data that changes a choice.
+5. Always keep verdicts, protections, calculations and assumptions. Offer the detail at the end: write it if the user asks for it.
 
 **Operational**
 
@@ -206,7 +214,7 @@ Path:
    top 3 wastes + actions + owner + metrics + physical flow lever impacted
    (bottleneck → WIP → variation) + **matrix-aware actions for the quadrant
    transition (From → To)** + **Jidoka-aware actions** (if Step 0E found no
-   flow dashboard, the first sprint intervention introduces it; every sprint
+   flow dashboard, the first sprint action introduces it, before the three interventions; every sprint
    declares at least one active anomaly threshold; if quality gates are only
    downstream, one intervention moves a gate to built-in) + **source-aware
    actions** (priority intervention on the dominant source of inefficiency, not
@@ -279,8 +287,8 @@ Path:
      throughput)?
    - Does one of the interventions move a quality gate from "downstream" to
      "built-in"?
-   - **Guidance**: if the process has no flow dashboard, the first intervention of
-     the sprint is to introduce it. If the case is urgent, the intervention starts
+   - **Guidance**: if the process has no flow dashboard, the first action of
+     the sprint is to introduce it and it does not count as one of the three interventions. If the case is urgent, the intervention starts
      together with minimum visibility: three numbers updated by hand.
 8. **Monday Stand-up**: check flow deviations (not only task done/todo). "What
    does the flow dashboard say? Did any thresholds fire? What did they
@@ -515,6 +523,9 @@ Process: [name]
 Date: [date]
 Owner: [who]
 
+IN SHORT (maximum 10 lines)
+[DLI and status, main blocker, first action, what is missing]
+
 STEP 0 — ORIENTATION
 • Flow unit: [what]
 • Declared boundaries: [from X to Y, with rationale]
@@ -566,7 +577,8 @@ TOP 3 INTERVENTIONS (Step 5 — bottleneck-aware, matrix-aware, Jidoka-aware, so
    Target muda and DLI dimension: [which] — Done when: [criterion]
 2. ...
 3. ...
-Chosen order: the first intervention [introduces the flow dashboard, if missing / moves bottleneck, WIP or variation / other: reason].
+Before the three interventions: [three numbers by hand or flow dashboard, if missing — owner — date / already active]
+Chosen order: the first intervention [moves bottleneck, WIP or variation / other: reason].
 Dominant source attacked: [which, by which interventions].
 Jidoka consistency: [flow dashboard active? Thresholds active? Built-in quality gate?]
 Matrix consistency: are the interventions consistent with the [X]→[Y] transition? [yes / no: which one and why]
@@ -856,7 +868,7 @@ get operational. No introductory lecture.
 | Anti-pattern | Instead |
 |---|---|
 | Explaining lean theory for 3 paragraphs | Minimal context, then action |
-| Asking all the questions at once | One block at a time, confirm, move on |
+| Asking all the questions at once | One block at a time, confirm, move on (except when the data is already in a file) |
 | Accepting scores without evidence | "What concrete evidence supports this 2?" |
 | Skipping Step 0 without a written reason | Without a flow unit, the Flow Ratio is meaningless |
 | Inventing data or estimates | If data is missing, say so and suggest how to collect it |

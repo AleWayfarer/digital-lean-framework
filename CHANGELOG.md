@@ -16,12 +16,20 @@ A maintenance update after a trial of the Lean Advisor on a sample process. The 
 - **DLI Assessment, Step 3:** if the count of the severe muda and the evidence of the case do not agree on the dominant source, the evidence prevails.
 - **DLI Assessment, interpretation table:** round the DLI to the nearest integer to choose the range.
 - **DLI Assessment and Operating Guide, Root cause warning:** the warning is on also when the requests come from only one problem that the organization generated.
+- **DLI Assessment, Operating Guide, Sprint Kaizen, flow dashboard:** the documents disagreed. Now the flow dashboard is the first action of the sprint, comes before the three interventions and does not count as one of them. A tool that you must build or buy counts as an intervention.
+- **DLI Assessment, Steps 2 and 6:** how to treat a delay caused by a fixed date and a variation between two levels; compare the results also for each case family.
+- **AI Readiness Assessment, levels:** definitions of low, medium and high for human cost, return and impact of the change. Indications for an unknown probability, an unknown lock-in factor, a value without a source and a negative contribution to the DLI.
+- **Lean Advisor, length:** each report starts with a short summary and fits in approximately 10,000 characters. The detail is available on request.
 - **Lean Advisor (Claude, Gemini; IT and EN):** a decision of management does not override a protection. Only the maximum waiver does; without it, the verdict does not change.
 - **Lean Advisor (Claude, Gemini; IT and EN):** without a confirmed target quadrant, propose only actions that are useful with any target. If the user gives all the data in a file, complete the steps and put the open questions at the end. The report asks for the target muda, the DLI dimension and the completion criterion of each intervention.
 
 **Fixed**
 
-- **Gem setup guide, smoke tests:** with no target quadrant, the Gem writes a provisional target as an assumption and continues. The table still said that it stops.
+- **Gemini guide, checks:** with no target quadrant, the Lean Advisor writes a provisional target as an assumption and continues. The Gem setup guide still said that it stops.
+
+**Changed**
+
+- **Lean Advisor, one skill for Claude and Gemini:** Gemini now accepts skills with a `SKILL.md` file and Google is removing Gems. The Gem package is replaced by a zip of the same skill, with an installation guide in `skills/gemini/`.
 
 ## DLF v2.5 — December 2026
 

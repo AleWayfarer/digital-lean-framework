@@ -244,7 +244,8 @@ Events to always consider:
 - volumes grow more than capacity;
 - a rule or a law changes.
 
-For each item in "Reduce", "Act immediately" or "Prepare a plan", write the action, who does it and the date. For lock-in, use
+For each item in "Reduce", "Act immediately" or "Prepare a plan", write the action, who does it and the date. If the probability is not known, use the "Medium" row, write
+`not assessed` and who can answer. If an event does not concern the process, write `not relevant`. For lock-in, use
 the scenarios and the scale of Step 6.
 
 ### The human in the loop
@@ -341,7 +342,8 @@ rule or fewer steps.
 | Skills | Which skills are lost if the AI does the work (risk of de-skilling)? |
 | Meaning of the work | Does the role stay recognizable, with a value that the person feels as their own? |
 
-**Result:** estimated economic cost (with a range of uncertainty), sustainability test passed or not, and human cost (low, medium, high) with the reason.
+**Result:** estimated economic cost (with a range of uncertainty), sustainability test passed or not, and human cost with the reason: low if no factor gets
+worse, medium if at least one gets worse but an action with a date recovers it, high if at least one gets worse and no action recovers it.
 A high human cost is not a veto, but it enters Step 8 and the roadmap.
 
 ---
@@ -382,6 +384,7 @@ If the experts do not work with a standard, turnover takes the knowledge away. I
 Assessment, always assess these factors.
 
 **How to find the level**, for each of the two: high if at least one factor is at 3, medium if the maximum is 2, low if none is above 1.
+If a factor is not known, ask the supplier: until the data arrives, the level is at least medium and the decision is `debt to reduce`.
 You can change the level if you give the reason ("The person decides").
 
 ### Lock-in as debt
@@ -511,6 +514,9 @@ If AI is already in use, the comparison is between before AI and today. If the e
 
 ### Contribution of AI to the DLI
 
+A negative contribution to the DLI does not change the lean balance by itself. Write it with the arguments against the verdict
+and measure it in the pilot.
+
 AI does not have its own index. Its effect is read in the DLI of the process, with the formula unchanged:
 
 **AI contribution = DLI after adoption − DLI before adoption**
@@ -553,7 +559,7 @@ block the analysis: write it as an assumption and look at how much it weighs. Fo
 | Field | Content |
 |---|---|
 | Nature | Gross, net or not known · measure, estimate or assumption |
-| Range | Prudent, expected and optimistic value |
+| Range | Prudent, expected and optimistic value. If a value has no source, write `not known` |
 | Weight | Does the choice change between the prudent value and the optimistic value? |
 | Check | How and when the pilot measures it, and who does it |
 
@@ -587,7 +593,8 @@ for approval but is below the threshold. It is the best case: AI that is immedia
 - **Decision:** apply the rule first. Then start the pilot on the new cases and on triage. Replace Tier 1 when
   net saving, handoffs to Tier 2 and reopened cases hold for two sprints. What happens to the people is in Step 8.
 
-**Result:** expected return (low, medium, high) with main metric, baseline and success threshold; lean balance with the
+**Result:** expected return (high if it exceeds the cost also with the prudent values, medium if it exceeds it only with the
+expected values, low if it does not; if it is not economic, the process owner writes the reason) with main metric, baseline and success threshold; lean balance with the
 indirect needs created and removed; Unused Talent score today and after; contribution to the DLI, for each dimension; what-if with the
 chosen scenario and the break-even point.
 
@@ -631,7 +638,8 @@ to understand who does today the work that the AI takes:
 **Rule:** the pilot can start while the plan is being completed. The adoption step that takes work away from internal people starts
 only when new role, budget and dates are defined.
 
-**Result:** level of impact (low, medium, high), reskilling plan or supplier exit plan, and the actions for people that enter the roadmap
+**Result:** level of impact (low if only the tool changes, medium if the tasks change but not the role, high if the role
+changes or work is taken away from someone, outsourced people included), reskilling plan or supplier exit plan, and the actions for people that enter the roadmap
 (involvement, training, roles and responsibilities, adoption times).
 
 ---

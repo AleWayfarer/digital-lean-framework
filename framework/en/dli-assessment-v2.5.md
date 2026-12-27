@@ -405,6 +405,9 @@ Bottlenecks):
 > - "If that step worked twice as fast, would the throughput of the
 >   process double? (if yes, it is the bottleneck)"
 
+If the delay comes from a fixed date, for example a meeting every two weeks, also ask: "Without that wait, does the
+throughput time decrease?". If yes, treat it as the constraint, even if the throughput does not change.
+
 **Caution**: the bottleneck is not always a classic "work" step. It can be:
 - a **person** (the only decision authority);
 - an **approval level**;
@@ -439,6 +442,8 @@ Classify the variation into three qualitative levels:
   that you can recognize but also absorb.
 - **Highly variable**: large deviations, unpredictable peaks, frequent external interruptions. The queues probably
   grow out of control.
+
+If the case is between two levels, choose the more variable one and write why.
 
 ### Decision: group, method or upstream cause
 
@@ -725,10 +730,11 @@ it. Use three guidance points:
 
 **Guidance 1 — Minimum flow visibility**: each sprint has a flow dashboard (not a status dashboard) that the
 operational team can access. Check the dominant gap of Step 0E. If flow visual management is missing, normally **the first
-intervention of the sprint is to introduce the flow dashboard**. It comes before the interventions on the physical levers and on the
-muda. You cannot accelerate the flow if you do not see it while it works.
+action of the sprint is to introduce the flow dashboard**. It comes before the three interventions and does not count as one of them: it does
+not take the place of a cause. You cannot accelerate the flow if you do not see it while it works.
 
-A little is enough to start: three numbers updated by hand on a visible sheet (throughput time, WIP, throughput). If the
+A little is enough to start: three numbers updated by hand on a visible sheet (throughput time, WIP, throughput). If
+you must build or buy a tool, that is an intervention and it counts as one of the three. If the
 case is urgent, the intervention can start together with this minimum visibility.
 
 **Guidance 2 — Anomaly detection with thresholds**: in each sprint, declare at least one active anomaly detection threshold
@@ -833,7 +839,8 @@ REACHABLE FRONTIER:
 At the end of each Sprint Kaizen (2 weeks):
 1. Recalculate the DLI with the same criteria as the baseline
 2. Compare: DLI pre vs DLI post
-3. For each dimension, document the delta
+3. For each dimension, document the delta. Also compare each case family: if you remove the fast cases, the average time
+   increases even when the process improves
 4. Document the delta on the physical flow levers. Was the bottleneck eliminated, widened, moved? Did the WIP
    go down? Did the qualitative variation improve?
 5. Document the movement on the Efficiency Matrix:
