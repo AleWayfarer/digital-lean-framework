@@ -117,7 +117,7 @@ and looks like a success (DLF Sec. 12.4).
 | Is the direct need clear (time, decision quality, cognitive load, new capability)? | Go back to VALUE: without a clear need it is AI washing |
 | Would the problem remain even without AI, that is, is there a problem before the technology? | AI may be a solution in search of a problem: find the problem before you continue |
 
-**A "no" opens a question, it does not close the path.** Ask how much it weighs in this case and if it concerns the whole process or
+**A "no" opens a question, it does not close the path.** Propose the lean action at once, then complete the profile (Steps 1-10). Ask how much it weighs in this case and if it concerns the whole process or
 only one case family. One part can pass and another part can fail.
 
 **Result:** the starting situation, the purpose, and `pass` or `no pass` (with the lean action to do first). A
@@ -204,7 +204,7 @@ must read decides the constraint, not the average:
 |---|---|
 | Public | `none` |
 | Internal or personal | `contractual` |
-| Confidential | The organization decides, `contractual` or `perimeter`; until it decides, `perimeter` |
+| Confidential, including bank details | The organization decides, `contractual` or `perimeter`; until it decides, `perimeter` |
 | Secret or special category | `perimeter` |
 
 The constraint applies to every service that touches the data, including transcription and free plans: a plan that lets the
@@ -244,7 +244,8 @@ Events to always consider:
 - volumes grow more than capacity;
 - a rule or a law changes.
 
-For each item in "Reduce", "Act immediately" or "Prepare a plan", write the action, who does it and the date. For lock-in, use
+For each item in "Reduce", "Act immediately" or "Prepare a plan", write the action, who does it and the date. If the probability is not known, use the "Medium" row, write
+`not assessed` and who can answer. If an event does not concern the process, write `not relevant`. For lock-in, use
 the scenarios and the scale of Step 6.
 
 ### The human in the loop
@@ -341,7 +342,8 @@ rule or fewer steps.
 | Skills | Which skills are lost if the AI does the work (risk of de-skilling)? |
 | Meaning of the work | Does the role stay recognizable, with a value that the person feels as their own? |
 
-**Result:** estimated economic cost (with a range of uncertainty), sustainability test passed or not, and human cost (low, medium, high) with the reason.
+**Result:** estimated economic cost (with a range of uncertainty), sustainability test passed or not, and human cost with the reason: low if no factor gets
+worse, medium if at least one gets worse but an action with a date recovers it, high if at least one gets worse and no action recovers it.
 A high human cost is not a veto, but it enters Step 8 and the roadmap.
 
 ---
@@ -382,6 +384,7 @@ If the experts do not work with a standard, turnover takes the knowledge away. I
 Assessment, always assess these factors.
 
 **How to find the level**, for each of the two: high if at least one factor is at 3, medium if the maximum is 2, low if none is above 1.
+If a factor is not known, ask the supplier: until the data arrives, the level is at least medium and the decision is `debt to reduce`.
 You can change the level if you give the reason ("The person decides").
 
 ### Lock-in as debt
@@ -511,6 +514,9 @@ If AI is already in use, the comparison is between before AI and today. If the e
 
 ### Contribution of AI to the DLI
 
+A negative contribution to the DLI does not change the lean balance by itself. Write it with the arguments against the verdict
+and measure it in the pilot.
+
 AI does not have its own index. Its effect is read in the DLI of the process, with the formula unchanged:
 
 **AI contribution = DLI after adoption − DLI before adoption**
@@ -553,7 +559,7 @@ block the analysis: write it as an assumption and look at how much it weighs. Fo
 | Field | Content |
 |---|---|
 | Nature | Gross, net or not known · measure, estimate or assumption |
-| Range | Prudent, expected and optimistic value |
+| Range | Prudent, expected and optimistic value. If a value has no source, write `not known` |
 | Weight | Does the choice change between the prudent value and the optimistic value? |
 | Check | How and when the pilot measures it, and who does it |
 
@@ -587,7 +593,8 @@ for approval but is below the threshold. It is the best case: AI that is immedia
 - **Decision:** apply the rule first. Then start the pilot on the new cases and on triage. Replace Tier 1 when
   net saving, handoffs to Tier 2 and reopened cases hold for two sprints. What happens to the people is in Step 8.
 
-**Result:** expected return (low, medium, high) with main metric, baseline and success threshold; lean balance with the
+**Result:** expected return (high if it exceeds the cost also with the prudent values, medium if it exceeds it only with the
+expected values, low if it does not; if it is not economic, the process owner writes the reason) with main metric, baseline and success threshold; lean balance with the
 indirect needs created and removed; Unused Talent score today and after; contribution to the DLI, for each dimension; what-if with the
 chosen scenario and the break-even point.
 
@@ -631,7 +638,8 @@ to understand who does today the work that the AI takes:
 **Rule:** the pilot can start while the plan is being completed. The adoption step that takes work away from internal people starts
 only when new role, budget and dates are defined.
 
-**Result:** level of impact (low, medium, high), reskilling plan or supplier exit plan, and the actions for people that enter the roadmap
+**Result:** level of impact (low if only the tool changes, medium if the tasks change but not the role, high if the role
+changes or work is taken away from someone, outsourced people included), reskilling plan or supplier exit plan, and the actions for people that enter the roadmap
 (involvement, training, roles and responsibilities, adoption times).
 
 ---
@@ -735,7 +743,8 @@ If a solution without AI is enough, such as a replacement person, another suppli
 3. **Limited scope.** Start from few case families, with a way out.
 4. **Funded debt.** People and budget for the payback are assigned before you start.
 5. **Signed decision.** The person accountable for the business signs the decision, the review date and the exit threshold. **The person who
-   signs is not the person who proposes**, at any waiver level.
+   signs is not the person who proposes**, at any waiver level. If top management proposes, another body signs: the owners,
+   the board of directors or the risk committee.
 
 **What-if: justify the debt.** Use the criteria of Step 7. In addition, compare the cost of at least three scenarios over the
 same months:
@@ -758,8 +767,10 @@ each sprint, its components and the minimum threshold below which you stop.
 
 | Level | Who decides | What it can waive |
 |---|---|---|
-| **Ordinary waiver** | The top management accountable for the business | Law Zero gate (rule 1), except the clear need · process fit (rule 4) · return, cost and sustainability test (rule 5) · `debt to reduce`, with the written plan (rule 6) · lean balance `gets worse` (rule 8) |
+| **Ordinary waiver** | The top management accountable for the business; if it is the proposer, another body (condition 5) | Law Zero gate (rule 1), except the clear need · process fit (rule 4) · return, cost and sustainability test (rule 5) · `debt to reduce`, with the written plan (rule 6) · lean balance `gets worse` (rule 8) |
 | **Maximum waiver** | A decision body that accepts the risk in writing (for example board of directors or risk committee) | Also: allowed autonomy and andon (rule 2) · data quality and constraints decided by the organization (rule 3) · `debt not acceptable` (rule 6) · start from A0 with high impact (rule 7) · `not advised` verdict |
+
+A waiver level says who can sign. It does not replace the five conditions above: they are always necessary.
 
 Laws, contracts and the rights of people stay outside every waiver: no internal body can suspend them.
 
@@ -869,8 +880,9 @@ One row for each waived rule and for each secondary support need:
 | It answers a symptom | AI serves only an indirect need, for example the requests on the status of a ticket | Remove the cause, usually the wait |
 | Less is enough | A rule, a form or the elimination of the step gives the same result | That solution, with its metric |
 | The bottleneck stays human by choice | The decision must stay with a person (accountability, law, trust) | Reduce and group the decisions, do not automate them |
-| The cost is not recovered | Total cost, human cost included, above the return even with the simplest model | Change process |
+| The cost is not recovered | Total cost, human cost included, above the return even with the simplest model. If its price is not known, the cost is a blocker: `remove the blockers` | Change process |
 | The risk is not acceptable | Severe and irreversible error that the person cannot catch even at A0, or use forbidden by laws or contracts | Human process with better checks |
+| The requested autonomy exceeds the allowed one | A2 or A3 is requested from the start, and rules 2 and 3 allow less | The same part at the allowed level, with its own verdict |
 | The waste moves | Lean balance `gets worse` even after you redesign the use of AI | Remove the cause of the indirect need; leave people the work that makes them grow |
 | The blockers cannot be removed | It would take more time or money than the return is worth | Reassess at a date or at a written condition |
 

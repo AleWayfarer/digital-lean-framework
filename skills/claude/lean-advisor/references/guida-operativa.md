@@ -430,7 +430,7 @@ Lo Step 0E applica il Pillar 5 del DLF v2.5 (Sezione 9, Jidoka digitale). Il pri
 
 - La sicurezza (cybersecurity), il QA (Quality Assurance, il controllo di qualità) e la compliance sono integrati nel processo o sono controlli di fine corsa?
 
-**RED FLAG critico:** se la risposta a Visual management è "abbiamo dashboard di stato" e nient'altro, dichiara il gap esplicitamente: "Avete visibilità di stato, non di flow. Per il DLF questo è un gap del Pillar 5. Va aggredito tra i primi tre interventi dello Step 5."
+**RED FLAG critico:** se la risposta a Visual management è "abbiamo dashboard di stato" e nient'altro, dichiara il gap esplicitamente: "Avete visibilità di stato, non di flow. Per il DLF questo è un gap del Pillar 5. Va aggredito nello Step 5, prima dei tre interventi."
 
 **RED FLAG sull'alert overload (eccesso di avvisi):** se la risposta ad Anomaly detection è "abbiamo decine di alert al giorno", chiedi quanti alert portano *effettivamente a un'azione*. Se la risposta è "il 5-10%", non è anomaly detection, è rumore. Tara le soglie sulla baseline reale del processo, non sui default del tool.
 
@@ -535,7 +535,7 @@ Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2
 | **Domanda** | **Se la risposta è sì** | **Se la risposta è no** |
 | --- | --- | --- |
 | A parità di tipo di lavoro, le persone seguono lo stesso metodo e hanno tempi simili? | Usa il Cycle Time del gruppo e lavora sul gruppo. | Accendi il **warning Metodo**. Confronta i modi di lavorare, valuta Unused Talent (#8), poi definisci uno standard con il team. Se il metodo lo conosce una sola persona, segnala il lock-in interno: con il turnover la conoscenza si perde. |
-| Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro? | Accendi il **warning Causa radice**. Classifica le richieste per origine e cerca la causa a monte. | Lavora sul processo. |
+| Le richieste nascono da problemi che abbiamo generato noi, anche diversi tra loro? | Accendi il **warning Causa radice**. Classifica le richieste per origine e cerca la causa a monte. | Lavora sul processo. |
 
 I warning non entrano nella formula del DLI: orientano lo Step 5. Se mancano i dati per rispondere, scrivi "non valutato".
 
@@ -732,7 +732,7 @@ Questo è un assessment DLI completo su un processo reale. Include i confini esp
 
 Il piano segue l'indicazione di priorità (bottleneck → WIP → variabilità). Applica anche le azioni della transizione Isole → Oceano: cap WIP rigoroso, buffer di capacità, attacco al bottleneck e alla variabilità, comunicazione esplicita sulla riduzione dell'utilizzo.
 
-**Prima azione — Introduce la dashboard di flow (viene prima dei tre interventi):**
+**Prima azione — Introduce la dashboard di flow (viene prima dei tre interventi e non conta fra i tre):**
 
 - Gap target: assenza di visual management di flow (Step 0E)
 

@@ -117,7 +117,7 @@ e somiglia a un successo (DLF Sez 12.4).
 | Il bisogno diretto è chiaro (tempo, qualità decisionale, carico cognitivo, nuova capacità)? | Torna a VALUE: senza bisogno chiaro è AI washing |
 | Il problema resterebbe anche senza AI, cioè c'è un problema prima della tecnologia? | Forse l'AI è una soluzione in cerca di un problema: cerca il problema prima di continuare |
 
-**Un "no" apre una domanda, non chiude il percorso.** Chiedi quanto pesa in questo caso e se riguarda tutto il processo o
+**Un "no" apre una domanda, non chiude il percorso.** Proponi subito l'azione lean, poi completa il profilo (Step 1-10). Chiedi quanto pesa in questo caso e se riguarda tutto il processo o
 una sola famiglia di casi. Una parte può passare e un'altra no.
 
 **Esito:** la situazione di partenza, lo scopo, e `passa` oppure `non passa` (con l'azione lean da fare prima). Un
@@ -204,7 +204,7 @@ deve leggere, non la media:
 |---|---|
 | Pubblici | `nessuno` |
 | Interni o personali | `contrattuale` |
-| Riservati | Lo decide l'organizzazione, `contrattuale` o `perimetro`; finché non decide, `perimetro` |
+| Riservati, comprese le coordinate bancarie | Lo decide l'organizzazione, `contrattuale` o `perimetro`; finché non decide, `perimetro` |
 | Segreti o di categorie particolari | `perimetro` |
 
 Il vincolo vale per ogni servizio che tocca i dati, compresi trascrizione e piani gratuiti: un piano che permette al
@@ -244,7 +244,8 @@ Eventi da considerare sempre:
 - i volumi crescono più della capacità;
 - cambia una regola o una legge.
 
-Per ogni voce in "Riduci", "Agisci subito" o "Prepara un piano" scrivi l'azione, chi la fa e la data. Per il lock-in usa
+Per ogni voce in "Riduci", "Agisci subito" o "Prepara un piano" scrivi l'azione, chi la fa e la data. Se la probabilità non è nota, usa la riga "Media",
+scrivi `non valutato` e chi può dirlo. Se un evento non riguarda il processo, scrivi `non pertinente`. Per il lock-in usa
 gli scenari e la scala dello Step 6.
 
 ### La persona nel giro (human in the loop)
@@ -341,7 +342,8 @@ fissa o meno passaggi.
 | Competenze | Quali competenze si perdono se l'AI fa il lavoro (rischio di de-skilling)? |
 | Senso del lavoro | Il ruolo resta riconoscibile e con un valore che la persona sente suo? |
 
-**Esito:** costo economico stimato (con fascia di incertezza), prova di sostenibilità superata o no, e costo umano (basso, medio, alto) con la motivazione.
+**Esito:** costo economico stimato (con fascia di incertezza), prova di sostenibilità superata o no, e costo umano con la motivazione: basso se nessun fattore
+peggiora, medio se almeno uno peggiora ma un'azione con una data lo recupera, alto se almeno uno peggiora e non c'è un'azione che lo recupera.
 Un costo umano alto non è un veto, ma entra nello Step 8 e nella roadmap.
 
 ---
@@ -382,6 +384,7 @@ Se gli esperti non lavorano con uno standard, il turnover porta via la conoscenz
 warning Metodo è acceso, valuta sempre questi fattori.
 
 **Come si ricava il livello**, per ciascuno dei due: alto se almeno un fattore è a 3, medio se il massimo è 2, basso se nessuno supera 1.
+Se un fattore non è noto, chiedi il dato al fornitore: finché manca, il livello è almeno medio e la decisione è `debito da ridurre`.
 Il livello si può cambiare motivandolo ("Decide la persona").
 
 ### Il lock-in come debito
@@ -511,6 +514,9 @@ Se l'AI è già in uso, il confronto è fra prima dell'AI e oggi. Se il dato di 
 
 ### Contributo dell'AI al DLI
 
+Un contributo negativo al DLI non cambia da solo il bilancio lean. Scrivilo fra gli argomenti contrari al verdetto e
+misuralo nel pilota.
+
 L'AI non ha un indice suo. Il suo effetto si legge nel DLI del processo, con la formula invariata:
 
 **Contributo AI = DLI dopo l'adozione − DLI prima dell'adozione**
@@ -553,7 +559,7 @@ blocca l'analisi: si scrive come ipotesi e si guarda quanto pesa. Per ogni numer
 | Campo | Contenuto |
 |---|---|
 | Natura | Lordo, netto o non noto · misura, stima o ipotesi |
-| Fascia | Valore prudente, atteso e ottimista |
+| Fascia | Valore prudente, atteso e ottimista. Se un valore non ha una fonte, scrivi `non noto` |
 | Peso | La scelta cambia tra il valore prudente e quello ottimista? |
 | Verifica | Come e quando il pilota lo misura, e chi lo fa |
 
@@ -587,7 +593,8 @@ l'approvazione ma è sotto soglia. È il caso migliore: AI immediata e senza err
 - **Decisione:** applica prima la regola. Poi avvia il pilota sui casi nuovi e sul triage. Sostituisci il Tier 1 quando
   risparmio netto, passaggi al Tier 2 e riaperture reggono per due sprint. Cosa succede alle persone è nello Step 8.
 
-**Esito:** ritorno atteso (basso, medio, alto) con metrica principale, baseline e soglia di successo; bilancio lean con i
+**Esito:** ritorno atteso (alto se supera il costo anche con i valori prudenti, medio se lo supera solo con quelli attesi,
+basso se non lo supera; se non è economico, lo motiva chi possiede il processo) con metrica principale, baseline e soglia di successo; bilancio lean con i
 bisogni indiretti creati e tolti; punteggio di Unused Talent oggi e dopo; contributo al DLI, per dimensione; what-if con lo
 scenario scelto e il punto di pareggio.
 
@@ -631,7 +638,8 @@ capire chi fa oggi il lavoro che l'AI prende:
 **Regola:** il pilota può partire mentre il piano si completa. Il gradino che toglie il lavoro alle persone interne parte
 solo quando ruolo nuovo, budget e date sono definiti.
 
-**Esito:** livello di impatto (basso, medio, alto), piano di reskill o piano di uscita dal fornitore, e le azioni per le persone che entrano nella roadmap
+**Esito:** livello di impatto (basso se cambia solo lo strumento, medio se cambiano i compiti ma non il ruolo, alto se cambia
+il ruolo o si toglie lavoro a qualcuno, anche in outsourcing), piano di reskill o piano di uscita dal fornitore, e le azioni per le persone che entrano nella roadmap
 (coinvolgimento, formazione, ruoli e responsabilità, tempi di adozione).
 
 ---
@@ -735,7 +743,8 @@ Se basta una soluzione senza AI, come un sostituto, un altro fornitore o una reg
 3. **Perimetro limitato.** Si parte da poche famiglie di casi, con una via d'uscita.
 4. **Debito finanziato.** Persone e budget per il rientro sono assegnati prima di partire.
 5. **Decisione firmata.** Chi risponde del business firma la decisione, la data di revisione e la soglia di uscita. **Chi
-   firma non è chi propone**, a nessun livello di deroga.
+   firma non è chi propone**, a nessun livello di deroga. Se propone la direzione, firma un altro organo: la proprietà,
+   il consiglio di amministrazione o il comitato rischi.
 
 **What-if: giustifica il debito.** Usa i criteri dello Step 7. In più, confronta il costo di almeno tre scenari sugli
 stessi mesi:
@@ -758,8 +767,10 @@ ogni sprint, i suoi componenti e la soglia minima sotto cui ci si ferma.
 
 | Livello | Chi decide | A cosa può derogare |
 |---|---|---|
-| **Deroga ordinaria** | La direzione che risponde del business | Cancello della Legge Zero (regola 1), tranne il bisogno chiaro · idoneità (regola 4) · ritorno, costo e prova di sostenibilità (regola 5) · `debito da ridurre`, con il piano scritto (regola 6) · bilancio lean `peggiora` (regola 8) |
+| **Deroga ordinaria** | La direzione che risponde del business; se è lei a proporre, un altro organo (condizione 5) | Cancello della Legge Zero (regola 1), tranne il bisogno chiaro · idoneità (regola 4) · ritorno, costo e prova di sostenibilità (regola 5) · `debito da ridurre`, con il piano scritto (regola 6) · bilancio lean `peggiora` (regola 8) |
 | **Deroga massima** | Un organo decisionale che accetta il rischio per iscritto (per esempio consiglio di amministrazione o comitato rischi) | Anche: autonomia ammessa e andon (regola 2) · qualità dei dati e vincoli decisi dall'organizzazione (regola 3) · `debito non accettabile` (regola 6) · partenza da A0 con impatto alto (regola 7) · verdetto `sconsigliata` |
+
+Un livello di deroga dice chi può firmare. Non sostituisce le cinque condizioni qui sopra: servono sempre.
 
 Restano fuori da ogni deroga leggi, contratti e diritti delle persone: nessun organo interno può sospenderli.
 
@@ -869,8 +880,9 @@ Una riga per ogni regola derogata e per ogni bisogno secondario di sostegno:
 | Si risponde a un sintomo | L'AI serve solo un bisogno indiretto, per esempio le richieste sullo stato di un ticket | Togliere la causa, di solito l'attesa |
 | Basta meno | Una regola, un modulo o l'eliminazione del passo danno lo stesso risultato | Quella soluzione, con la sua metrica |
 | Il bottleneck resta umano per scelta | La decisione deve restare a una persona (responsabilità, legge, fiducia) | Ridurre e raggruppare le decisioni, non automatizzarle |
-| Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice | Cambiare processo |
+| Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice. Se il suo prezzo non è noto, il costo è un blocco: `rimuovi i blocchi` | Cambiare processo |
 | Il rischio non è accettabile | Errore grave e irreversibile che la persona non può intercettare nemmeno in A0, o uso vietato da leggi o contratti | Processo umano con controlli migliori |
+| L'autonomia chiesta supera quella ammessa | Si chiede A2 o A3 da subito, e le regole 2 e 3 ammettono meno | La stessa parte al livello ammesso, con un verdetto suo |
 | Lo spreco si sposta | Bilancio lean `peggiora` anche dopo aver ridisegnato l'uso dell'AI | Togliere la causa del bisogno indiretto; lasciare alle persone il lavoro che le fa crescere |
 | I blocchi non si tolgono | Servirebbe più tempo o denaro di quanto vale il ritorno | Rivalutare a una data o a una condizione scritta |
 

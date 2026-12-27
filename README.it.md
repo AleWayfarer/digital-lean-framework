@@ -38,8 +38,7 @@ Il DLF è un framework per ragionare, non un albero delle decisioni: rende visib
 | Sprint Kaizen | 2.3 | [framework/it/sprint-kaizen-v2.3.md](framework/it/sprint-kaizen-v2.3.md) |
 | Workflow Legge Zero | 2.2 | [framework/it/legge-zero-workflow-v2.2.md](framework/it/legge-zero-workflow-v2.2.md) |
 | AI Readiness Assessment | 0.2 | [framework/it/ai-readiness-assessment-v0.2.md](framework/it/ai-readiness-assessment-v0.2.md) |
-| Lean Advisor (Claude, IT / EN) | DLF 2.5 | [skills/claude](skills/claude) |
-| Lean Advisor (Gemini Gem, IT / EN) | DLF 2.5 | [skills/gemini](skills/gemini) |
+| Lean Advisor (Claude e Gemini, IT / EN) | DLF 2.5 | [skills/claude](skills/claude) · [guida per Gemini](skills/gemini) |
 
 Il DLF v2.5 è approvato dall'autore. La versione precedente, il DLF v2.4, è nella release [v2.4.1](https://github.com/AleWayfarer/digital-lean-framework/releases/tag/v2.4.1).
 

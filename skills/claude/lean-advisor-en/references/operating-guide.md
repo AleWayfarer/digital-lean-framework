@@ -430,7 +430,7 @@ Step 0E applies Pillar 5 of DLF v2.5 (Section 9, Digital Jidoka). The principle 
 
 - Are security (cybersecurity), QA (Quality Assurance, the control of quality) and compliance integrated in the process or are they end-of-line checks?
 
-**Critical RED FLAG:** if the answer to Visual management is "we have status dashboards" and nothing else, declare the gap explicitly: "You have status visibility, not flow visibility. For the DLF this is a gap of Pillar 5. It must be attacked among the first three interventions of Step 5."
+**Critical RED FLAG:** if the answer to Visual management is "we have status dashboards" and nothing else, declare the gap explicitly: "You have status visibility, not flow visibility. For the DLF this is a gap of Pillar 5. It must be attacked in Step 5, before the three interventions."
 
 **RED FLAG on alert overload (too many alerts):** if the answer to Anomaly detection is "we have dozens of alerts a day", ask how many alerts *actually lead to an action*. If the answer is "5-10%", it is not anomaly detection, it is noise. Calibrate the thresholds on the real baseline of the process, not on the defaults of the tool.
 
@@ -535,7 +535,7 @@ The group averages can hide two problems. Before you close Step 2, ask two quest
 | **Question** | **If the answer is yes** | **If the answer is no** |
 | --- | --- | --- |
 | For the same type of work, do people follow the same method and have similar times? | Use the Cycle Time of the group and work on the group. | Raise the **Method warning**. Compare the ways of working, assess Unused Talent (#8), then define a standard with the team. If only one person knows the method, flag the internal lock-in: with turnover, the knowledge is lost. |
-| Do the requests come from problems that we generated, different from each other? | Raise the **Root cause warning**. Classify the requests by origin and look for the upstream cause. | Work on the process. |
+| Do the requests come from problems that we generated, one or more than one? | Raise the **Root cause warning**. Classify the requests by origin and look for the upstream cause. | Work on the process. |
 
 The warnings do not enter the DLI formula: they steer Step 5. If the data to answer is missing, write "not assessed".
 
@@ -732,7 +732,7 @@ This is a complete DLI assessment on a real process. It includes the explicit bo
 
 The plan follows the priority guidance (bottleneck → WIP → variation). It also applies the actions of the Islands → Ocean transition: strict WIP cap, capacity buffer, attack on the bottleneck and on the variation, explicit communication on the reduction of utilization.
 
-**First action — Introduces the flow dashboard (comes before the three interventions):**
+**First action — Introduces the flow dashboard (comes before the three interventions and does not count as one of them):**
 
 - Target gap: absence of flow visual management (Step 0E)
 

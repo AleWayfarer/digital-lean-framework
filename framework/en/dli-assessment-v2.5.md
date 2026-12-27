@@ -288,6 +288,8 @@ Just in Time). It is one of the main reasons why lean initiatives fail.
 | Stop the line | Does the team have a declared power/duty to stop the delivery if the quality is not sufficient? And does the team exercise it in practice? | Declared + exercised / Declared but never exercised / Does not exist |
 | Built-in quality | Are the quality gates at the step (pre-merge, in pipeline, pre-deploy) or at the end of the process (final UAT, User Acceptance Test; audit afterward)? | Built-in / Mixed / Downstream |
 
+If nobody can answer a question, write `not assessed` and who can answer. Do not infer the level.
+
 Follow-up questions:
 - "If the flow deviates significantly *now*, would someone know in the next 5 minutes? 30 minutes? Tomorrow? Next week?"
 - "Are the existing dashboards fed for the operational team (action) or for management (status)? Test: if the dashboard disappeared, would the operational team lose the ability to intervene?"
@@ -296,7 +298,7 @@ Follow-up questions:
 
 **RED FLAG status vs flow dashboard**: if the answer to Visual Management is only "we have status dashboards",
 declare the gap explicitly: "You have visibility of status, not of flow. For the DLF this is a Pillar 5 gap.
-It must be addressed in the first three interventions of Step 5."
+It must be addressed in Step 5, before the three interventions."
 
 **RED FLAG alert overload**: if the user says "we have dozens of alerts a day", ask how many alerts really lead
 to an action. If the answer is "5-10%", it is not anomaly detection: it is noise. Calibrate the thresholds on the real baseline of the
@@ -403,6 +405,9 @@ Bottlenecks):
 > - "If that step worked twice as fast, would the throughput of the
 >   process double? (if yes, it is the bottleneck)"
 
+If the delay comes from a fixed date, for example a meeting every two weeks, also ask: "Without that wait, does the
+throughput time decrease?". If yes, treat it as the constraint, even if the throughput does not change.
+
 **Caution**: the bottleneck is not always a classic "work" step. It can be:
 - a **person** (the only decision authority);
 - an **approval level**;
@@ -438,6 +443,8 @@ Classify the variation into three qualitative levels:
 - **Highly variable**: large deviations, unpredictable peaks, frequent external interruptions. The queues probably
   grow out of control.
 
+If the case is between two levels, choose the more variable one and write why.
+
 ### Decision: group, method or upstream cause
 
 The group averages can hide two problems. Before you close Step 2, ask two questions.
@@ -448,7 +455,7 @@ The group averages can hide two problems. Before you close Step 2, ask two quest
   ways of working. Assess Unused Talent (#8) carefully in Step 3. Then define a standard with the team.
   If only one person knows the method, also flag the **internal lock-in**: with turnover, the knowledge is lost.
 
-**Question 2 — "Do the requests come from problems that we generated, different from each other?"**
+**Question 2 — "Do the requests come from problems that we generated, one or more than one?"**
 - **No**: work on the process.
 - **Yes**: raise the **Root cause warning**. The process can work well and treat only the symptom. Classify the
   requests by origin. Then look for the upstream cause, where the problem starts.
@@ -523,6 +530,7 @@ The map is typical, not automatic: check the association with the evidence of th
 
 The three sources are interconnected. A system that focuses only on resource efficiency tends to have all three
 together. Usually, however, *one is dominant*: the one that generates most of the severe muda observed.
+If the count and the evidence of the case do not agree, the evidence prevails: write which evidence and why.
 
 **Output Step 3:**
 ```
@@ -577,6 +585,8 @@ muda).
   - **Type B**: necessary but does not add value (compliance, governance, admin)
   - **Type C**: does not add value and is not necessary (pure waste)
 - Formula: (Type A activities / total activities) × 100
+- If the process owner classifies an activity differently from these definitions, use their data, also write the DLI with
+  the definition and ask for confirmation
 - Type C activities are immediate candidates for elimination
 
 ### <a name="formula"></a>Composite DLI Formula
@@ -591,7 +601,8 @@ Range: 0-100.
 ### <a name="interpretazione"></a>Interpretation Table
 
 The thresholds steer, they do not decide. Always read the four dimensions, the frontier and the context. Near a threshold,
-the direction is more important than the number.
+the direction is more important than the number. To choose the range, round the DLI to the nearest integer (0.5 rounds up):
+30.4 is in the first range, 30.5 is in the second.
 
 | DLI | Status | Typical action |
 |---|---|---|
@@ -721,10 +732,11 @@ it. Use three guidance points:
 
 **Guidance 1 — Minimum flow visibility**: each sprint has a flow dashboard (not a status dashboard) that the
 operational team can access. Check the dominant gap of Step 0E. If flow visual management is missing, normally **the first
-intervention of the sprint is to introduce the flow dashboard**. It comes before the interventions on the physical levers and on the
-muda. You cannot accelerate the flow if you do not see it while it works.
+action of the sprint is to introduce the flow dashboard**. It comes before the three interventions and does not count as one of them: it does
+not take the place of a cause. You cannot accelerate the flow if you do not see it while it works.
 
-A little is enough to start: three numbers updated by hand on a visible sheet (throughput time, WIP, throughput). If the
+A little is enough to start: three numbers updated by hand on a visible sheet (throughput time, WIP, throughput). If
+you must build or buy a tool, that is an intervention and it counts as one of the three. If the
 case is urgent, the intervention can start together with this minimum visibility.
 
 **Guidance 2 — Anomaly detection with thresholds**: in each sprint, declare at least one active anomaly detection threshold
@@ -829,7 +841,8 @@ REACHABLE FRONTIER:
 At the end of each Sprint Kaizen (2 weeks):
 1. Recalculate the DLI with the same criteria as the baseline
 2. Compare: DLI pre vs DLI post
-3. For each dimension, document the delta
+3. For each dimension, document the delta. Also compare each case family: if you remove the fast cases, the average time
+   increases even when the process improves
 4. Document the delta on the physical flow levers. Was the bottleneck eliminated, widened, moved? Did the WIP
    go down? Did the qualitative variation improve?
 5. Document the movement on the Efficiency Matrix:

@@ -288,6 +288,8 @@ Just in Time). È una delle cause principali per cui le iniziative lean fallisco
 | Stop the line | Il team ha potere/dovere dichiarato di fermare il delivery se la qualità non regge? E nei fatti viene esercitato? | Dichiarato + esercitato / Dichiarato ma mai esercitato / Non esiste |
 | Built-in quality | I quality gate sono al passo (pre-merge, in pipeline, pre-deploy) o a fine processo (UAT, User Acceptance Test, finale; audit a posteriori)? | Built-in / Misti / A valle |
 
+Se nessuno sa rispondere a una domanda, scrivi `non valutato` e chi può rispondere. Non dedurre il livello.
+
 Domande di approfondimento:
 - "Se il flow devia significativamente *adesso*, qualcuno lo saprebbe nei prossimi 5 minuti? 30 minuti? Domani? La settimana prossima?"
 - "Le dashboard esistenti sono alimentate per il team operativo (azione) o per il management (status)? Test: se la dashboard sparisse, il team operativo perderebbe la capacità di intervento?"
@@ -296,7 +298,7 @@ Domande di approfondimento:
 
 **RED FLAG dashboard di stato vs flow**: se la risposta a Visual Management è solo "abbiamo dashboard di stato",
 dichiara il gap in modo esplicito: "Avete visibilità di status, non di flow. Per il DLF questo è un gap del Pillar 5.
-Va affrontato tra i primi tre interventi dello Step 5."
+Va affrontato nello Step 5, prima dei tre interventi."
 
 **RED FLAG alert overload**: se l'utente dice "abbiamo decine di alert al giorno", chiedi quanti alert portano davvero
 a un'azione. Se la risposta è "il 5-10%", non è anomaly detection: è rumore. Tara le soglie sulla baseline reale del
@@ -403,6 +405,9 @@ Colli di Bottiglia):
 > - "Se quello step lavorasse il doppio più veloce, il throughput del
 >   processo raddoppierebbe? (se sì, è il bottleneck)"
 
+Se il ritardo nasce da una data fissa, per esempio una riunione ogni due settimane, chiedi anche: "Senza quell'attesa il
+throughput time scende?". Se sì, trattala come il vincolo, anche se il throughput non cambia.
+
 **Attenzione**: il bottleneck non è sempre uno step di "lavoro" classico. Può essere:
 - una **persona** (unica autorità di decisione);
 - un **livello di approvazione**;
@@ -438,6 +443,8 @@ Classifica la variabilità in tre livelli qualitativi:
 - **Molto variabile**: scostamenti grandi, picchi imprevedibili, interruzioni esterne frequenti. Le code probabilmente
   crescono fuori controllo.
 
+Se il caso sta fra due livelli, scegli il più variabile e scrivi perché.
+
 ### Decisione: gruppo, metodo o causa a monte
 
 Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2, poni due domande.
@@ -448,7 +455,7 @@ Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2
   modi di lavorare. Valuta con attenzione Unused Talent (#8) nello Step 3. Poi definisci uno standard con il team.
   Se il metodo lo conosce una sola persona, segnala anche il **lock-in interno**: con il turnover la conoscenza si perde.
 
-**Domanda 2 — "Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro?"**
+**Domanda 2 — "Le richieste nascono da problemi che abbiamo generato noi, anche diversi tra loro?"**
 - **No**: lavora sul processo.
 - **Sì**: accendi il **warning Causa radice**. Il processo può funzionare bene e curare solo il sintomo. Classifica le
   richieste per origine. Poi cerca la causa a monte, dove il problema nasce.
@@ -523,6 +530,7 @@ La mappa è tipica, non automatica: verifica l'associazione con le evidenze del 
 
 Le tre fonti sono interconnesse. Un sistema concentrato solo sulla resource efficiency tende ad averle tutte e tre
 insieme. Di solito, però, *una è dominante*: quella che genera la maggioranza dei muda gravi osservati.
+Se il conteggio e le prove del caso non coincidono, valgono le prove: scrivi quali e perché.
 
 **Output Step 3:**
 ```
@@ -577,6 +585,8 @@ muda).
   - **Tipo B**: necessaria ma non a valore (compliance, governance, admin)
   - **Tipo C**: non a valore e non necessaria (waste puro)
 - Formula: (attività Tipo A / totale attività) × 100
+- Se chi possiede il processo classifica un'attività in modo diverso da queste definizioni, usa il suo dato, scrivi anche il
+  DLI con la definizione e chiedi conferma
 - Le attività Tipo C sono candidati immediati per eliminazione
 
 ### <a name="formula"></a>Formula DLI Composito
@@ -591,7 +601,8 @@ Range: 0-100.
 ### <a name="interpretazione"></a>Tabella di Interpretazione
 
 Le soglie orientano, non decidono. Leggi sempre le quattro dimensioni, la frontiera e il contesto. Vicino a una soglia
-conta la direzione più del numero.
+conta la direzione più del numero. Per scegliere la fascia arrotonda il DLI all'intero più vicino (da 0,5 in su): 30,4 è
+nella prima fascia, 30,5 nella seconda.
 
 | DLI | Stato | Azione tipica |
 |---|---|---|
@@ -720,11 +731,12 @@ Il terzo livello dello Step 5 è il Pillar 5 (Jidoka digitale): controlla che gl
 esso. Usa tre indicazioni:
 
 **Indicazione 1 — Visibilità del flusso minima**: ogni sprint ha una dashboard di flow (non di stato) accessibile al
-team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, di norma **il primo
-intervento dello sprint è l'introduzione della dashboard di flow**. Viene prima degli interventi sulle leve fisiche e sui
-muda. Non puoi accelerare il flow se non lo vedi mentre funziona.
+team operativo. Controlla il gap dominante dello Step 0E. Se manca il visual management di flow, di norma **la prima azione dello sprint è introdurre la dashboard
+di flow**. Viene prima dei tre
+interventi e non conta fra i tre: non toglie il posto a una causa. Non puoi accelerare il flow se non lo vedi mentre funziona.
 
-Per partire basta poco: tre numeri aggiornati a mano su un foglio visibile (throughput time, WIP, throughput). Se c'è
+Per partire basta poco: tre numeri aggiornati a mano su un foglio visibile (throughput time, WIP, throughput). Se
+serve costruire o comprare uno strumento, quello è un intervento e conta fra i tre. Se c'è
 un'urgenza, l'intervento può partire insieme a questa visibilità minima.
 
 **Indicazione 2 — Anomaly detection con soglie**: in ogni sprint, dichiara almeno una soglia di anomaly detection attiva
@@ -829,7 +841,8 @@ FRONTIERA RAGGIUNGIBILE:
 Alla fine di ogni sprint Kaizen (2 settimane):
 1. Ricalcola il DLI con gli stessi criteri della baseline
 2. Confronta: DLI pre vs DLI post
-3. Per ogni dimensione, documenta il delta
+3. Per ogni dimensione, documenta il delta. Confronta anche ogni famiglia di casi: se togli i casi veloci, la media
+   dei tempi sale anche quando il processo migliora
 4. Documenta il delta sulle leve fisiche del flusso. Il bottleneck si è eliminato, allargato, spostato? Il WIP si è
    ridotto? La variabilità qualitativa è migliorata?
 5. Documenta il movimento sulla Matrice di Efficienza:
