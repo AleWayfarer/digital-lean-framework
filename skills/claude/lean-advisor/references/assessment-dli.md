@@ -288,6 +288,8 @@ Just in Time). È una delle cause principali per cui le iniziative lean fallisco
 | Stop the line | Il team ha potere/dovere dichiarato di fermare il delivery se la qualità non regge? E nei fatti viene esercitato? | Dichiarato + esercitato / Dichiarato ma mai esercitato / Non esiste |
 | Built-in quality | I quality gate sono al passo (pre-merge, in pipeline, pre-deploy) o a fine processo (UAT, User Acceptance Test, finale; audit a posteriori)? | Built-in / Misti / A valle |
 
+Se nessuno sa rispondere a una domanda, scrivi `non valutato` e chi può rispondere. Non dedurre il livello.
+
 Domande di approfondimento:
 - "Se il flow devia significativamente *adesso*, qualcuno lo saprebbe nei prossimi 5 minuti? 30 minuti? Domani? La settimana prossima?"
 - "Le dashboard esistenti sono alimentate per il team operativo (azione) o per il management (status)? Test: se la dashboard sparisse, il team operativo perderebbe la capacità di intervento?"
@@ -448,7 +450,7 @@ Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2
   modi di lavorare. Valuta con attenzione Unused Talent (#8) nello Step 3. Poi definisci uno standard con il team.
   Se il metodo lo conosce una sola persona, segnala anche il **lock-in interno**: con il turnover la conoscenza si perde.
 
-**Domanda 2 — "Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro?"**
+**Domanda 2 — "Le richieste nascono da problemi che abbiamo generato noi, anche diversi tra loro?"**
 - **No**: lavora sul processo.
 - **Sì**: accendi il **warning Causa radice**. Il processo può funzionare bene e curare solo il sintomo. Classifica le
   richieste per origine. Poi cerca la causa a monte, dove il problema nasce.
@@ -523,6 +525,7 @@ La mappa è tipica, non automatica: verifica l'associazione con le evidenze del 
 
 Le tre fonti sono interconnesse. Un sistema concentrato solo sulla resource efficiency tende ad averle tutte e tre
 insieme. Di solito, però, *una è dominante*: quella che genera la maggioranza dei muda gravi osservati.
+Se il conteggio e le prove del caso non coincidono, valgono le prove: scrivi quali e perché.
 
 **Output Step 3:**
 ```
@@ -591,7 +594,8 @@ Range: 0-100.
 ### <a name="interpretazione"></a>Tabella di Interpretazione
 
 Le soglie orientano, non decidono. Leggi sempre le quattro dimensioni, la frontiera e il contesto. Vicino a una soglia
-conta la direzione più del numero.
+conta la direzione più del numero. Per scegliere la fascia arrotonda il DLI all'intero più vicino (da 0,5 in su): 30,4 è
+nella prima fascia, 30,5 nella seconda.
 
 | DLI | Stato | Azione tipica |
 |---|---|---|

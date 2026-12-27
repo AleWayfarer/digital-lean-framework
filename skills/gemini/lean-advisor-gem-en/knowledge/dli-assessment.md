@@ -288,6 +288,8 @@ Just in Time). It is one of the main reasons why lean initiatives fail.
 | Stop the line | Does the team have a declared power/duty to stop the delivery if the quality is not sufficient? And does the team exercise it in practice? | Declared + exercised / Declared but never exercised / Does not exist |
 | Built-in quality | Are the quality gates at the step (pre-merge, in pipeline, pre-deploy) or at the end of the process (final UAT, User Acceptance Test; audit afterward)? | Built-in / Mixed / Downstream |
 
+If nobody can answer a question, write `not assessed` and who can answer. Do not infer the level.
+
 Follow-up questions:
 - "If the flow deviates significantly *now*, would someone know in the next 5 minutes? 30 minutes? Tomorrow? Next week?"
 - "Are the existing dashboards fed for the operational team (action) or for management (status)? Test: if the dashboard disappeared, would the operational team lose the ability to intervene?"
@@ -448,7 +450,7 @@ The group averages can hide two problems. Before you close Step 2, ask two quest
   ways of working. Assess Unused Talent (#8) carefully in Step 3. Then define a standard with the team.
   If only one person knows the method, also flag the **internal lock-in**: with turnover, the knowledge is lost.
 
-**Question 2 — "Do the requests come from problems that we generated, different from each other?"**
+**Question 2 — "Do the requests come from problems that we generated, one or more than one?"**
 - **No**: work on the process.
 - **Yes**: raise the **Root cause warning**. The process can work well and treat only the symptom. Classify the
   requests by origin. Then look for the upstream cause, where the problem starts.
@@ -523,6 +525,7 @@ The map is typical, not automatic: check the association with the evidence of th
 
 The three sources are interconnected. A system that focuses only on resource efficiency tends to have all three
 together. Usually, however, *one is dominant*: the one that generates most of the severe muda observed.
+If the count and the evidence of the case do not agree, the evidence prevails: write which evidence and why.
 
 **Output Step 3:**
 ```
@@ -591,7 +594,8 @@ Range: 0-100.
 ### <a name="interpretazione"></a>Interpretation Table
 
 The thresholds steer, they do not decide. Always read the four dimensions, the frontier and the context. Near a threshold,
-the direction is more important than the number.
+the direction is more important than the number. To choose the range, round the DLI to the nearest integer (0.5 rounds up):
+30.4 is in the first range, 30.5 is in the second.
 
 | DLI | Status | Typical action |
 |---|---|---|

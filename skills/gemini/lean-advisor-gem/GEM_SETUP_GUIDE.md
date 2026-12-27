@@ -40,7 +40,7 @@ lean-advisor-gem/
 |---|---|
 | "Voglio fare un assessment del nostro processo di incident management" | Instrada in Modalità 1, riconduce a IT and Digital Service Delivery, parte dallo Step 0A (unità di flusso), UNA domanda alla volta |
 | "Calcolami il DLI: Waste Score 14/27, Flow Ratio 12%, Complexity 60/100, Value Alignment 45%" | Modalità 5: applica la formula del framework, poi chiede quadrante target e frontiera per l'interpretazione, non si ferma al numero secco |
-| "Il management non sa dirmi il quadrante target" | Si ferma allo Step 0B e dichiara che la riflessione strategica precede l'assessment, NON improvvisa un target |
+| "Il management non sa dirmi il quadrante target" | Scrive un target provvisorio come ipotesi, dice chi deve confermarlo e misura il processo (Step 1-4). NON presenta il target come certo |
 | "Conviene un chatbot AI per dire agli utenti a che punto è il loro ticket?" | Percorso AI Readiness: parte dallo Step 0, riconosce un bisogno indiretto e propone di togliere la causa dell'attesa. NON consiglia subito il chatbot |
 
 Se il Gem risponde con lezioni teoriche lunghe o fa tutte le domande insieme, le istruzioni non sono state incollate integralmente.

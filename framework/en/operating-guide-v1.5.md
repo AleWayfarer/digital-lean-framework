@@ -535,7 +535,7 @@ The group averages can hide two problems. Before you close Step 2, ask two quest
 | **Question** | **If the answer is yes** | **If the answer is no** |
 | --- | --- | --- |
 | For the same type of work, do people follow the same method and have similar times? | Use the Cycle Time of the group and work on the group. | Raise the **Method warning**. Compare the ways of working, assess Unused Talent (#8), then define a standard with the team. If only one person knows the method, flag the internal lock-in: with turnover, the knowledge is lost. |
-| Do the requests come from problems that we generated, different from each other? | Raise the **Root cause warning**. Classify the requests by origin and look for the upstream cause. | Work on the process. |
+| Do the requests come from problems that we generated, one or more than one? | Raise the **Root cause warning**. Classify the requests by origin and look for the upstream cause. | Work on the process. |
 
 The warnings do not enter the DLI formula: they steer Step 5. If the data to answer is missing, write "not assessed".
 

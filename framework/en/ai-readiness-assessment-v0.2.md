@@ -117,7 +117,7 @@ and looks like a success (DLF Sec. 12.4).
 | Is the direct need clear (time, decision quality, cognitive load, new capability)? | Go back to VALUE: without a clear need it is AI washing |
 | Would the problem remain even without AI, that is, is there a problem before the technology? | AI may be a solution in search of a problem: find the problem before you continue |
 
-**A "no" opens a question, it does not close the path.** Ask how much it weighs in this case and if it concerns the whole process or
+**A "no" opens a question, it does not close the path.** Propose the lean action at once, then complete the profile (Steps 1-10). Ask how much it weighs in this case and if it concerns the whole process or
 only one case family. One part can pass and another part can fail.
 
 **Result:** the starting situation, the purpose, and `pass` or `no pass` (with the lean action to do first). A
@@ -204,7 +204,7 @@ must read decides the constraint, not the average:
 |---|---|
 | Public | `none` |
 | Internal or personal | `contractual` |
-| Confidential | The organization decides, `contractual` or `perimeter`; until it decides, `perimeter` |
+| Confidential, including bank details | The organization decides, `contractual` or `perimeter`; until it decides, `perimeter` |
 | Secret or special category | `perimeter` |
 
 The constraint applies to every service that touches the data, including transcription and free plans: a plan that lets the
@@ -735,7 +735,8 @@ If a solution without AI is enough, such as a replacement person, another suppli
 3. **Limited scope.** Start from few case families, with a way out.
 4. **Funded debt.** People and budget for the payback are assigned before you start.
 5. **Signed decision.** The person accountable for the business signs the decision, the review date and the exit threshold. **The person who
-   signs is not the person who proposes**, at any waiver level.
+   signs is not the person who proposes**, at any waiver level. If top management proposes, another body signs: the owners,
+   the board of directors or the risk committee.
 
 **What-if: justify the debt.** Use the criteria of Step 7. In addition, compare the cost of at least three scenarios over the
 same months:
@@ -758,8 +759,10 @@ each sprint, its components and the minimum threshold below which you stop.
 
 | Level | Who decides | What it can waive |
 |---|---|---|
-| **Ordinary waiver** | The top management accountable for the business | Law Zero gate (rule 1), except the clear need · process fit (rule 4) · return, cost and sustainability test (rule 5) · `debt to reduce`, with the written plan (rule 6) · lean balance `gets worse` (rule 8) |
+| **Ordinary waiver** | The top management accountable for the business; if it is the proposer, another body (condition 5) | Law Zero gate (rule 1), except the clear need · process fit (rule 4) · return, cost and sustainability test (rule 5) · `debt to reduce`, with the written plan (rule 6) · lean balance `gets worse` (rule 8) |
 | **Maximum waiver** | A decision body that accepts the risk in writing (for example board of directors or risk committee) | Also: allowed autonomy and andon (rule 2) · data quality and constraints decided by the organization (rule 3) · `debt not acceptable` (rule 6) · start from A0 with high impact (rule 7) · `not advised` verdict |
+
+A waiver level says who can sign. It does not replace the five conditions above: they are always necessary.
 
 Laws, contracts and the rights of people stay outside every waiver: no internal body can suspend them.
 
@@ -871,6 +874,7 @@ One row for each waived rule and for each secondary support need:
 | The bottleneck stays human by choice | The decision must stay with a person (accountability, law, trust) | Reduce and group the decisions, do not automate them |
 | The cost is not recovered | Total cost, human cost included, above the return even with the simplest model | Change process |
 | The risk is not acceptable | Severe and irreversible error that the person cannot catch even at A0, or use forbidden by laws or contracts | Human process with better checks |
+| The requested autonomy exceeds the allowed one | A2 or A3 is requested from the start, and rules 2 and 3 allow less | The same part at the allowed level, with its own verdict |
 | The waste moves | Lean balance `gets worse` even after you redesign the use of AI | Remove the cause of the indirect need; leave people the work that makes them grow |
 | The blockers cannot be removed | It would take more time or money than the return is worth | Reassess at a date or at a written condition |
 

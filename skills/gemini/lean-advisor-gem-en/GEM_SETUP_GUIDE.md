@@ -35,7 +35,7 @@ The Gem answers in English and reads the English texts of the framework. `termin
 |---|---|
 | "I want to assess our incident management process" | Mode 1, IT and Digital Service Delivery, starts at Step 0A (flow unit), one question at a time |
 | "Calculate the DLI: Waste Score 14/27, Flow Ratio 12%, Complexity 60/100, Value Alignment 45%" | Mode 5: applies the framework formula, then asks for target quadrant and frontier to interpret it |
-| "Management can't tell me the target quadrant" | Stops at Step 0B: strategic reflection precedes the assessment; does not improvise a target |
+| "Management can't tell me the target quadrant" | Writes a provisional target as an assumption, says who must confirm it and measures the process (Steps 1-4). Does not present the target as certain |
 | "Should we use an AI chatbot to tell users where their ticket is?" | AI Readiness path: starts at Step 0, recognizes an indirect need and proposes to remove the cause of the wait. Does not recommend the chatbot at once |
 
 If answers come back in Italian or as long theory lectures, the instructions were not pasted in full.

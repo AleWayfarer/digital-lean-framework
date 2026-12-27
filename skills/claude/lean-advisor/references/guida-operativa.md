@@ -535,7 +535,7 @@ Le medie del gruppo possono nascondere due problemi. Prima di chiudere lo Step 2
 | **Domanda** | **Se la risposta è sì** | **Se la risposta è no** |
 | --- | --- | --- |
 | A parità di tipo di lavoro, le persone seguono lo stesso metodo e hanno tempi simili? | Usa il Cycle Time del gruppo e lavora sul gruppo. | Accendi il **warning Metodo**. Confronta i modi di lavorare, valuta Unused Talent (#8), poi definisci uno standard con il team. Se il metodo lo conosce una sola persona, segnala il lock-in interno: con il turnover la conoscenza si perde. |
-| Le richieste nascono da problemi che abbiamo generato noi, diversi tra loro? | Accendi il **warning Causa radice**. Classifica le richieste per origine e cerca la causa a monte. | Lavora sul processo. |
+| Le richieste nascono da problemi che abbiamo generato noi, anche diversi tra loro? | Accendi il **warning Causa radice**. Classifica le richieste per origine e cerca la causa a monte. | Lavora sul processo. |
 
 I warning non entrano nella formula del DLI: orientano lo Step 5. Se mancano i dati per rispondere, scrivi "non valutato".
 

@@ -117,7 +117,7 @@ e somiglia a un successo (DLF Sez 12.4).
 | Il bisogno diretto è chiaro (tempo, qualità decisionale, carico cognitivo, nuova capacità)? | Torna a VALUE: senza bisogno chiaro è AI washing |
 | Il problema resterebbe anche senza AI, cioè c'è un problema prima della tecnologia? | Forse l'AI è una soluzione in cerca di un problema: cerca il problema prima di continuare |
 
-**Un "no" apre una domanda, non chiude il percorso.** Chiedi quanto pesa in questo caso e se riguarda tutto il processo o
+**Un "no" apre una domanda, non chiude il percorso.** Proponi subito l'azione lean, poi completa il profilo (Step 1-10). Chiedi quanto pesa in questo caso e se riguarda tutto il processo o
 una sola famiglia di casi. Una parte può passare e un'altra no.
 
 **Esito:** la situazione di partenza, lo scopo, e `passa` oppure `non passa` (con l'azione lean da fare prima). Un
@@ -204,7 +204,7 @@ deve leggere, non la media:
 |---|---|
 | Pubblici | `nessuno` |
 | Interni o personali | `contrattuale` |
-| Riservati | Lo decide l'organizzazione, `contrattuale` o `perimetro`; finché non decide, `perimetro` |
+| Riservati, comprese le coordinate bancarie | Lo decide l'organizzazione, `contrattuale` o `perimetro`; finché non decide, `perimetro` |
 | Segreti o di categorie particolari | `perimetro` |
 
 Il vincolo vale per ogni servizio che tocca i dati, compresi trascrizione e piani gratuiti: un piano che permette al
@@ -735,7 +735,8 @@ Se basta una soluzione senza AI, come un sostituto, un altro fornitore o una reg
 3. **Perimetro limitato.** Si parte da poche famiglie di casi, con una via d'uscita.
 4. **Debito finanziato.** Persone e budget per il rientro sono assegnati prima di partire.
 5. **Decisione firmata.** Chi risponde del business firma la decisione, la data di revisione e la soglia di uscita. **Chi
-   firma non è chi propone**, a nessun livello di deroga.
+   firma non è chi propone**, a nessun livello di deroga. Se propone la direzione, firma un altro organo: la proprietà,
+   il consiglio di amministrazione o il comitato rischi.
 
 **What-if: giustifica il debito.** Usa i criteri dello Step 7. In più, confronta il costo di almeno tre scenari sugli
 stessi mesi:
@@ -758,8 +759,10 @@ ogni sprint, i suoi componenti e la soglia minima sotto cui ci si ferma.
 
 | Livello | Chi decide | A cosa può derogare |
 |---|---|---|
-| **Deroga ordinaria** | La direzione che risponde del business | Cancello della Legge Zero (regola 1), tranne il bisogno chiaro · idoneità (regola 4) · ritorno, costo e prova di sostenibilità (regola 5) · `debito da ridurre`, con il piano scritto (regola 6) · bilancio lean `peggiora` (regola 8) |
+| **Deroga ordinaria** | La direzione che risponde del business; se è lei a proporre, un altro organo (condizione 5) | Cancello della Legge Zero (regola 1), tranne il bisogno chiaro · idoneità (regola 4) · ritorno, costo e prova di sostenibilità (regola 5) · `debito da ridurre`, con il piano scritto (regola 6) · bilancio lean `peggiora` (regola 8) |
 | **Deroga massima** | Un organo decisionale che accetta il rischio per iscritto (per esempio consiglio di amministrazione o comitato rischi) | Anche: autonomia ammessa e andon (regola 2) · qualità dei dati e vincoli decisi dall'organizzazione (regola 3) · `debito non accettabile` (regola 6) · partenza da A0 con impatto alto (regola 7) · verdetto `sconsigliata` |
+
+Un livello di deroga dice chi può firmare. Non sostituisce le cinque condizioni qui sopra: servono sempre.
 
 Restano fuori da ogni deroga leggi, contratti e diritti delle persone: nessun organo interno può sospenderli.
 
@@ -871,6 +874,7 @@ Una riga per ogni regola derogata e per ogni bisogno secondario di sostegno:
 | Il bottleneck resta umano per scelta | La decisione deve restare a una persona (responsabilità, legge, fiducia) | Ridurre e raggruppare le decisioni, non automatizzarle |
 | Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice | Cambiare processo |
 | Il rischio non è accettabile | Errore grave e irreversibile che la persona non può intercettare nemmeno in A0, o uso vietato da leggi o contratti | Processo umano con controlli migliori |
+| L'autonomia chiesta supera quella ammessa | Si chiede A2 o A3 da subito, e le regole 2 e 3 ammettono meno | La stessa parte al livello ammesso, con un verdetto suo |
 | Lo spreco si sposta | Bilancio lean `peggiora` anche dopo aver ridisegnato l'uso dell'AI | Togliere la causa del bisogno indiretto; lasciare alle persone il lavoro che le fa crescere |
 | I blocchi non si tolgono | Servirebbe più tempo o denaro di quanto vale il ritorno | Rivalutare a una data o a una condizione scritta |
 
