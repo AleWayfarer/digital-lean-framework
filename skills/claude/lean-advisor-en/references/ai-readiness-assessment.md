@@ -880,7 +880,7 @@ One row for each waived rule and for each secondary support need:
 | It answers a symptom | AI serves only an indirect need, for example the requests on the status of a ticket | Remove the cause, usually the wait |
 | Less is enough | A rule, a form or the elimination of the step gives the same result | That solution, with its metric |
 | The bottleneck stays human by choice | The decision must stay with a person (accountability, law, trust) | Reduce and group the decisions, do not automate them |
-| The cost is not recovered | Total cost, human cost included, above the return even with the simplest model | Change process |
+| The cost is not recovered | Total cost, human cost included, above the return even with the simplest model. If its price is not known, the cost is a blocker: `remove the blockers` | Change process |
 | The risk is not acceptable | Severe and irreversible error that the person cannot catch even at A0, or use forbidden by laws or contracts | Human process with better checks |
 | The requested autonomy exceeds the allowed one | A2 or A3 is requested from the start, and rules 2 and 3 allow less | The same part at the allowed level, with its own verdict |
 | The waste moves | Lean balance `gets worse` even after you redesign the use of AI | Remove the cause of the indirect need; leave people the work that makes them grow |

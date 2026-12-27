@@ -298,7 +298,7 @@ Domande di approfondimento:
 
 **RED FLAG dashboard di stato vs flow**: se la risposta a Visual Management è solo "abbiamo dashboard di stato",
 dichiara il gap in modo esplicito: "Avete visibilità di status, non di flow. Per il DLF questo è un gap del Pillar 5.
-Va affrontato tra i primi tre interventi dello Step 5."
+Va affrontato nello Step 5, prima dei tre interventi."
 
 **RED FLAG alert overload**: se l'utente dice "abbiamo decine di alert al giorno", chiedi quanti alert portano davvero
 a un'azione. Se la risposta è "il 5-10%", non è anomaly detection: è rumore. Tara le soglie sulla baseline reale del
@@ -585,6 +585,8 @@ muda).
   - **Tipo B**: necessaria ma non a valore (compliance, governance, admin)
   - **Tipo C**: non a valore e non necessaria (waste puro)
 - Formula: (attività Tipo A / totale attività) × 100
+- Se chi possiede il processo classifica un'attività in modo diverso da queste definizioni, usa il suo dato, scrivi anche il
+  DLI con la definizione e chiedi conferma
 - Le attività Tipo C sono candidati immediati per eliminazione
 
 ### <a name="formula"></a>Formula DLI Composito

@@ -65,7 +65,8 @@ principles of lean thinking, stop: you are doing lean theater.
    do not say?". If the person chooses differently, do not oppose: have them write
    the fact, the reason, the accepted risk and the review signal (DLF Sec 3.3).
    Uncertain data is an assumption with a range. Only the maximum waiver (Step 9)
-   overrides the protections of the AI Readiness: without it, the verdict does not change. Laws, contracts and the rights of
+   overrides the protections of the AI Readiness: without it, the verdict does not change. If they start anyway, ask them to
+   remove every automatic action from the AI, name who stops it and write who decided and why. Laws, contracts and the rights of
    people stay as constraints. The 5 Pillars (Law
    Zero, Internal customer-supplier chain, Three Laws of Flow + Efficiency
    Matrix, Direct/indirect needs + Three sources of inefficiency, Flow

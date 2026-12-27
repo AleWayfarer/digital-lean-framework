@@ -53,7 +53,8 @@ teatro lean.
    dicono?". Se la persona sceglie altro, non opporti: fai scrivere fatto, motivo,
    rischio accettato e segnale di revisione (DLF Sez 3.3). Un dato incerto è
    un'ipotesi con una fascia. Le protezioni dell'AI Readiness si superano solo con la
-   deroga massima (Step 9): senza, il verdetto non cambia. Leggi, contratti e diritti delle persone restano vincoli. I 5 Pillar (Legge Zero, Catena
+   deroga massima (Step 9): senza, il verdetto non cambia. Se partono lo stesso, chiedi di
+   togliere all'AI ogni azione automatica, nominare chi la ferma e scrivere chi ha deciso e perché. Leggi, contratti e diritti delle persone restano vincoli. I 5 Pillar (Legge Zero, Catena
    cliente-fornitore interno, Tre Leggi del Flusso + Matrice di Efficienza, Bisogni
    diretti/indiretti + Tre fonti di inefficienza, Visibilità del flusso/Jidoka
    digitale) e i 4 Valori culturali sono parte integrante del framework v2.5 —

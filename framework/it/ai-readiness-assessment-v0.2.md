@@ -880,7 +880,7 @@ Una riga per ogni regola derogata e per ogni bisogno secondario di sostegno:
 | Si risponde a un sintomo | L'AI serve solo un bisogno indiretto, per esempio le richieste sullo stato di un ticket | Togliere la causa, di solito l'attesa |
 | Basta meno | Una regola, un modulo o l'eliminazione del passo danno lo stesso risultato | Quella soluzione, con la sua metrica |
 | Il bottleneck resta umano per scelta | La decisione deve restare a una persona (responsabilità, legge, fiducia) | Ridurre e raggruppare le decisioni, non automatizzarle |
-| Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice | Cambiare processo |
+| Il costo non rientra | Costo totale, umano compreso, sopra il ritorno anche con il modello più semplice. Se il suo prezzo non è noto, il costo è un blocco: `rimuovi i blocchi` | Cambiare processo |
 | Il rischio non è accettabile | Errore grave e irreversibile che la persona non può intercettare nemmeno in A0, o uso vietato da leggi o contratti | Processo umano con controlli migliori |
 | L'autonomia chiesta supera quella ammessa | Si chiede A2 o A3 da subito, e le regole 2 e 3 ammettono meno | La stessa parte al livello ammesso, con un verdetto suo |
 | Lo spreco si sposta | Bilancio lean `peggiora` anche dopo aver ridisegnato l'uso dell'AI | Togliere la causa del bisogno indiretto; lasciare alle persone il lavoro che le fa crescere |

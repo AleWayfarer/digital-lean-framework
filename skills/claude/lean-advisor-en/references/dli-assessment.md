@@ -298,7 +298,7 @@ Follow-up questions:
 
 **RED FLAG status vs flow dashboard**: if the answer to Visual Management is only "we have status dashboards",
 declare the gap explicitly: "You have visibility of status, not of flow. For the DLF this is a Pillar 5 gap.
-It must be addressed in the first three interventions of Step 5."
+It must be addressed in Step 5, before the three interventions."
 
 **RED FLAG alert overload**: if the user says "we have dozens of alerts a day", ask how many alerts really lead
 to an action. If the answer is "5-10%", it is not anomaly detection: it is noise. Calibrate the thresholds on the real baseline of the
@@ -585,6 +585,8 @@ muda).
   - **Type B**: necessary but does not add value (compliance, governance, admin)
   - **Type C**: does not add value and is not necessary (pure waste)
 - Formula: (Type A activities / total activities) × 100
+- If the process owner classifies an activity differently from these definitions, use their data, also write the DLI with
+  the definition and ask for confirmation
 - Type C activities are immediate candidates for elimination
 
 ### <a name="formula"></a>Composite DLI Formula
