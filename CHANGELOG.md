@@ -22,6 +22,7 @@ A maintenance update after a trial of the Lean Advisor on a sample process. The 
 - **Lean Advisor, length:** each report starts with a short summary and fits in approximately 10,000 characters. The detail is available on request.
 - **Lean Advisor (Claude, Gemini; IT and EN):** a decision of management does not override a protection. Only the maximum waiver does; without it, the verdict does not change.
 - **Lean Advisor (Claude, Gemini; IT and EN):** without a confirmed target quadrant, propose only actions that are useful with any target. If the user gives all the data in a file, complete the steps and put the open questions at the end. The report asks for the target muda, the DLI dimension and the completion criterion of each intervention.
+- **Lean Advisor (IT and EN), estimates:** each saving shows the calculation and the average over all the cases. Each what-if scenario calculates the Flow Ratio again. Each judgment has only one level.
 
 **Fixed**
 
