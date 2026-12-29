@@ -36,6 +36,7 @@ digital-lean-framework/
 │   ├── it/                  Canonical edition (Italian): master framework, Operating Guide, 5 operational assets
 │   └── en/                  English edition: the same seven documents
 ├── pdf/                     PDF editions with figures (it/, en/)
+├── ebook/                   EPUB editions: the seven documents in one book (IT, EN)
 ├── talks/                   Slides: "Lean Digital: The Next Step" (EN, 41 slides)
 ├── skills/
 │   ├── claude/              Lean Advisor skill for Claude and Gemini (lean-advisor-en, lean-advisor)
@@ -58,6 +59,8 @@ The author has approved DLF v2.5. The previous version, DLF v2.4, is in release 
 The texts are in [framework/en/](framework/en/). The Italian edition in [framework/it/](framework/it/) is the canonical one.
 
 PDF editions with figures: [pdf/en/](pdf/en/) in English, [pdf/it/](pdf/it/) in Italian. They hold the v2.5 texts, plus the AI Readiness Assessment v0.2.
+
+EPUB editions, with the seven documents in one book: [English](ebook/DLF_v2.5_EN.epub), [Italian](ebook/DLF_v2.5_IT.epub). They hold the v2.5.1 texts, under the same license.
 
 Slides: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), a 41-slide introduction to DLF v2.4 in English.
 

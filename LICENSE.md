@@ -2,7 +2,7 @@
 
 **DLF — Digital Lean Framework** © 2026 Alessio Setaro
 
-All framework content in this repository (the documents in `framework/` and `docs/`, and the Lean Advisor instructions and knowledge files in `skills/`) is licensed under the
+All framework content in this repository (the documents in `framework/` and `docs/`, the EPUB editions in `ebook/`, and the Lean Advisor instructions and knowledge files in `skills/`) is licensed under the
 **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.
 
 Full legal code: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode

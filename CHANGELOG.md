@@ -28,6 +28,10 @@ A maintenance update after a trial of the Lean Advisor on a sample process. The 
 
 - **Gemini guide, checks:** with no target quadrant, the Lean Advisor writes a provisional target as an assumption and continues. The Gem setup guide still said that it stops.
 
+**Added**
+
+- **EPUB editions:** the seven documents in one book, in Italian and in English (`ebook/`). They hold the v2.5.1 texts, without changes.
+
 **Changed**
 
 - **Lean Advisor, one skill for Claude and Gemini:** Gemini now accepts skills with a `SKILL.md` file and Google is removing Gems. The Gem package is replaced by a zip of the same skill, with an installation guide in `skills/gemini/`.
