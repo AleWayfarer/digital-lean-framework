@@ -44,6 +44,8 @@ Il DLF v2.5 è approvato dall'autore. La versione precedente, il DLF v2.4, è ne
 
 Le edizioni PDF, con le figure, sono in [pdf/it/](pdf/it/). Contengono i testi della v2.5 e l'AI Readiness Assessment v0.2. I testi in inglese sono in [framework/en/](framework/en/), i PDF in inglese in [pdf/en/](pdf/en/).
 
+Le edizioni EPUB raccolgono i sette documenti in un solo ebook: [italiano](ebook/DLF_v2.5_IT.epub), [inglese](ebook/DLF_v2.5_EN.epub). Stessi testi e stessa licenza.
+
 Slide: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), 41 slide di presentazione del DLF v2.4, in inglese.
 
 ## Licenza
