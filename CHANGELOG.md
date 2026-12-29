@@ -30,7 +30,7 @@ A maintenance update after a trial of the Lean Advisor on a sample process. The 
 
 **Added**
 
-- **EPUB editions:** the seven documents in one book, in Italian and in English (`ebook/`). They hold the v2.5.1 texts, without changes.
+- **EPUB editions:** the seven documents in one book, in Italian and in English (`ebook/`). They hold the v2.5.1 texts, without changes. The cover is the one of the framework PDF.
 
 **Changed**
 
