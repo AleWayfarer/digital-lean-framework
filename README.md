@@ -60,7 +60,7 @@ The texts are in [framework/en/](framework/en/). The Italian edition in [framewo
 
 PDF editions with figures: [pdf/en/](pdf/en/) in English, [pdf/it/](pdf/it/) in Italian. They hold the v2.5 texts, plus the AI Readiness Assessment v0.2.
 
-EPUB editions, with the seven documents in one book: [English](ebook/DLF_v2.5_EN.epub), [Italian](ebook/DLF_v2.5_IT.epub). Same texts and same license.
+EPUB editions, with the seven documents in one book: [English](ebook/DLF_v2.5_EN.epub), [Italian](ebook/DLF_v2.5_IT.epub). They hold the v2.5.1 texts, under the same license.
 
 Slides: [Lean Digital: The Next Step](talks/dlf-pitch-lean-digital-the-next-step.pdf), a 41-slide introduction to DLF v2.4 in English.
 
